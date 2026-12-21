@@ -126,7 +126,7 @@ top_k = 5, 브랜드 제품 질문 18문항 / 조건 추천 11문항
 
 - O 루이까또즈는 뭘 잘 만들어? → 루이까또즈·프로필, 루이까또즈·제품, Louis Vuitton·제품특징, Louis Vuitton·개요, Louis Quatorze·프로필, Louis Quatorze·제품스펙, Chaumet·제품특징, Chaumet·제품, 캉골·제품특징
 - O 롱샴 대표 가방이 뭐야? → Louis Vuitton·프로필, Louis Vuitton·개요, Dior·제품특징, Dior·기타, Dolce & Gabbana·제품특징, Dolce & Gabbana·제품, Longchamp (company)·프로필, Longchamp (company)·제품특징, Kering·제품특징, Kering·역사
-- O 에르메스는 어떤 제품이 유명해? → Hermès·개요, Hermès·개요, Armani·제품특징, Uniqlo·기타, Dolce & Gabbana·제품특징, Dr. Martens·제품특징
+- O 에르메스는 어떤 제품이 유명해? → Hermès·개요, Hermès·개요, Armani·제품특징, Uniqlo·기타, Dr. Martens·제품특징, Comme des Garçons·제품특징, Comme des Garçons·개요
 - O 구찌 대표 제품 알려줘 → Gucci·개요, Gucci·프로필, Uniqlo·기타, Kering·기타, Kering·제품특징, Gap Inc.·제품특징, Comme des Garçons·제품특징, Comme des Garçons·기타
 - O 프라다 나일론 가방 특징은? → Prada·프로필, Prada·제품특징, BAGGU·프로필, BAGGU·제품스펙, Longchamp (company)·제품특징, Longchamp (company)·개요, 만다리나덕·제품특징, 만다리나덕·제품, Dior·제품특징, Dior·기타
 - O 버버리 트렌치코트가 유명한 이유는? → Burberry·제품특징, Burberry·개요, Uniqlo·제품특징, Uniqlo·기타, Vans·제품특징, Vans·역사, Abercrombie & Fitch·프로필, Abercrombie & Fitch·개요, Crocs·제품특징

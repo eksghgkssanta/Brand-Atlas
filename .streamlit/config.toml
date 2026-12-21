@@ -10,4 +10,8 @@ font = "sans serif"
 toolbarMode = "minimal"
 
 [server]
+fileWatcherType = "none"   # torch 모듈 감시로 인한 메모리·로그 낭비 방지
 runOnSave = false
+
+[browser]
+gatherUsageStats = false

@@ -761,7 +761,7 @@ with tab_src:
     s2.metric("벡터 DB 문서 조각", f"{atlas.ret.col.count():,}")
     s3.metric("제품 (공식몰)", f"{len(PRODUCTS)}")
     s4.metric("제품 스펙 미확인 칸", f"{n_unknown}")
-    st.markdown(f"""<div class='ba-card'><div class='head'><span>근거 유형</span><span>사용 원칙</span></div>
+    st.markdown("""<div class='ba-card'><div class='head'><span>근거 유형</span><span>사용 원칙</span></div>
 <div style='font-size:13.5px;line-height:1.85;margin-top:12px'>
 <b>위키백과 (CC BY-SA 4.0)</b> — 브랜드 국가·대표 제품·특징 서술. 영어·한국어 문서를 섹션 단위로 파싱, 500자·overlap 100자 청킹, multilingual-e5-small 임베딩.<br>
 <b>위키데이터 (CC0)</b> — 원산지 국가·창립연도·본사 도시·좌표·언어판 수.<br>
