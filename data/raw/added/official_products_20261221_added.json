@@ -1,0 +1,2712 @@
+{
+  "products": [
+    {
+      "brand": {
+        "name": "Piquadro",
+        "name_ko": "피콰드로",
+        "origin_country": "이탈리아",
+        "official_url": "https://www.piquadro.com/en-kr",
+        "history": {
+          "founded_year": 1987,
+          "founder": "Marco Palmieri",
+          "founded_place": "Riola di Vergato (Bologna), Italy",
+          "summary": "1987년 22세 공대생 Marco Palmieri가 다른 회사 제품을 대신 만드는 작은 가죽 공방으로 시작했다. 약 10년간 이탈리아 고급 브랜드의 하청 생산을 하다가 1998년 자체 브랜드 Piquadro를 출시했다. 2006년 Silla di Gaggio Montano에 본사를 열었고, 2007년 밀라노 증권거래소에 상장했다. 2017년 The Bridge, 2018년 Lancel을 인수했다.",
+          "timeline": [
+            {
+              "year": 1987,
+              "event": "Marco Palmieri(22세 공대생)가 제3자용 가죽 제품을 만드는 작은 회사로 창업"
+            },
+            {
+              "year": 1998,
+              "event": "10년간 고급 브랜드 하청 생산 후 자체 브랜드 Piquadro 출시"
+            },
+            {
+              "year": 2000,
+              "event": "밀라노 Via della Spiga에 첫 부티크 개점"
+            },
+            {
+              "year": 2004,
+              "event": "모스크바·바르셀로나를 시작으로 해외 진출"
+            },
+            {
+              "year": 2006,
+              "event": "Silla di Gaggio Montano에 본사 개소"
+            },
+            {
+              "year": 2007,
+              "event": "밀라노 증권거래소 상장"
+            },
+            {
+              "year": 2011,
+              "event": "토론토에 100번째 매장 개점, iPad 앱으로 맞춤 제작하는 수제 가죽 제품 Sartoria 출시"
+            },
+            {
+              "year": 2014,
+              "event": "런던 Regent Street에 첫 플래그십 스토어 개점"
+            },
+            {
+              "year": 2017,
+              "event": "The Bridge 인수"
+            },
+            {
+              "year": 2018,
+              "event": "Lancel 인수"
+            },
+            {
+              "year": 2025,
+              "event": "Ducati와 파트너십 시작"
+            },
+            {
+              "year": 2026,
+              "event": "Audi Revolut F1 Team 공식 러기지 파트너, 전 공정 이탈리아 생산 라인 Materia 출시"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Sartoria",
+              "origin": "2011년 출시. iPad 앱으로 사양을 정해 손으로 만드는 맞춤 가죽 제품"
+            },
+            {
+              "name": "Materia",
+              "origin": "2026년 출시. 공식 사이트 표기 'the first Piquadro line made entirely in Italy'"
+            },
+            {
+              "name": "Blue Square",
+              "origin": "미확인 (공식 사이트에 '25 years of blue square collection' 소개 링크만 있고 유래 설명 없음)"
+            }
+          ],
+          "source_urls": [
+            "https://www.piquadro.com/en/pages/dna",
+            "https://www.piquadro.com/cdn/shop/files/Company_Profile_15_October_2007_EN.pdf"
+          ],
+          "source_note": "공식 사이트(DNA 페이지, 공식 회사 소개 PDF) 내용을 한국어로 요약. 창립 장소는 2007년 공식 회사 소개 PDF 기준",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Water-Resistant Travel Laptop Backpack 15.6\" Oberon",
+        "sku": "CA7279W150-BLU",
+        "bag_type": "백팩",
+        "material": "Leather and fabric",
+        "lining": "100% polyester",
+        "dimensions_cm": "32 × 43 × 20",
+        "weight_g": 1380,
+        "strap": "",
+        "closure": "expansion zip for extra depth (여밈 방식 별도 표기 없음)",
+        "water_resistance": "Water-Resistant (제품명 표기, 등급 표기 없음)",
+        "warranty": "24 months for private customers; 36 months with PQ-Club registration",
+        "durability_claim": "",
+        "other_claims": "Capacity 38.0 L; one compartment for 15.6\" notebook; tablet holder (not removable); AirPods pocket; expansion system; travel compartment; eyeglasses holder; power bank pocket; induction-charging pockets; fixed badge holder; RFID protection",
+        "stock": "재고 있음",
+        "price": 487500,
+        "currency": "KRW",
+        "price_type": "판매가(부가세 포함)",
+        "original_price": null,
+        "url": "https://www.piquadro.com/en-kr/products/travel-laptop-backpack-15-6-ca7279w150?variant=58318161117532",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Piquadro",
+        "name_ko": "피콰드로",
+        "origin_country": "이탈리아",
+        "official_url": "https://www.piquadro.com/en-kr",
+        "history": {
+          "founded_year": 1987,
+          "founder": "Marco Palmieri",
+          "founded_place": "Riola di Vergato (Bologna), Italy",
+          "summary": "1987년 22세 공대생 Marco Palmieri가 다른 회사 제품을 대신 만드는 작은 가죽 공방으로 시작했다. 약 10년간 이탈리아 고급 브랜드의 하청 생산을 하다가 1998년 자체 브랜드 Piquadro를 출시했다. 2006년 Silla di Gaggio Montano에 본사를 열었고, 2007년 밀라노 증권거래소에 상장했다. 2017년 The Bridge, 2018년 Lancel을 인수했다.",
+          "timeline": [
+            {
+              "year": 1987,
+              "event": "Marco Palmieri(22세 공대생)가 제3자용 가죽 제품을 만드는 작은 회사로 창업"
+            },
+            {
+              "year": 1998,
+              "event": "10년간 고급 브랜드 하청 생산 후 자체 브랜드 Piquadro 출시"
+            },
+            {
+              "year": 2000,
+              "event": "밀라노 Via della Spiga에 첫 부티크 개점"
+            },
+            {
+              "year": 2004,
+              "event": "모스크바·바르셀로나를 시작으로 해외 진출"
+            },
+            {
+              "year": 2006,
+              "event": "Silla di Gaggio Montano에 본사 개소"
+            },
+            {
+              "year": 2007,
+              "event": "밀라노 증권거래소 상장"
+            },
+            {
+              "year": 2011,
+              "event": "토론토에 100번째 매장 개점, iPad 앱으로 맞춤 제작하는 수제 가죽 제품 Sartoria 출시"
+            },
+            {
+              "year": 2014,
+              "event": "런던 Regent Street에 첫 플래그십 스토어 개점"
+            },
+            {
+              "year": 2017,
+              "event": "The Bridge 인수"
+            },
+            {
+              "year": 2018,
+              "event": "Lancel 인수"
+            },
+            {
+              "year": 2025,
+              "event": "Ducati와 파트너십 시작"
+            },
+            {
+              "year": 2026,
+              "event": "Audi Revolut F1 Team 공식 러기지 파트너, 전 공정 이탈리아 생산 라인 Materia 출시"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Sartoria",
+              "origin": "2011년 출시. iPad 앱으로 사양을 정해 손으로 만드는 맞춤 가죽 제품"
+            },
+            {
+              "name": "Materia",
+              "origin": "2026년 출시. 공식 사이트 표기 'the first Piquadro line made entirely in Italy'"
+            },
+            {
+              "name": "Blue Square",
+              "origin": "미확인 (공식 사이트에 '25 years of blue square collection' 소개 링크만 있고 유래 설명 없음)"
+            }
+          ],
+          "source_urls": [
+            "https://www.piquadro.com/en/pages/dna",
+            "https://www.piquadro.com/cdn/shop/files/Company_Profile_15_October_2007_EN.pdf"
+          ],
+          "source_note": "공식 사이트(DNA 페이지, 공식 회사 소개 PDF) 내용을 한국어로 요약. 창립 장소는 2007년 공식 회사 소개 PDF 기준",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Men's Crossbody Bag with RFID Protection for iPad® mini (Wollem)",
+        "sku": "CA3084W129-BLU",
+        "bag_type": "크로스백",
+        "material": "Leather and fabric; outer fabric 100% polyester",
+        "lining": "100% polyester",
+        "dimensions_cm": "18 × 23 × 6",
+        "weight_g": 287,
+        "strap": "Sewn shoulder strap",
+        "closure": "",
+        "water_resistance": "water-resistant fabric (설명 표기, 등급 표기 없음)",
+        "warranty": "24 months for materials and manufacturing defects; 36 months with PQ-Club registration",
+        "durability_claim": "",
+        "other_claims": "One internal compartment; iPad mini holder (not removable); RFID protection; leather trim; internal pocket for AirTag or similar tracker",
+        "stock": "재고 있음",
+        "price": 187500,
+        "currency": "KRW",
+        "price_type": "판매가(부가세 포함)",
+        "original_price": null,
+        "url": "https://www.piquadro.com/en-kr/products/pocket-crossbody-bag-for-ipada-mini-ca3084w129?variant=46944625230172",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Mandarina Duck",
+        "name_ko": "만다리나덕",
+        "origin_country": "이탈리아",
+        "official_url": "https://mandarinaduck.com",
+        "history": {
+          "founded_year": 1977,
+          "founder": "Paolo Trento, Pietro Mannato",
+          "founded_place": "Bologna, Italy",
+          "summary": "1977년 볼로냐에서 Paolo Trento와 Pietro Mannato가 창립했다. 클래식 가죽과 무채색이 주류이던 시장에 가볍고 튼튼하며 발수되는 기술 소재와 선명한 색의 가방을 내놓았다. 브랜드 이름은 색이 화려하고 물에 강한 철새인 원앙(mandarin duck)에서 따왔다. 2011년 한국 이랜드 그룹에 인수되었다.",
+          "timeline": [
+            {
+              "year": 1977,
+              "event": "볼로냐에서 창립, 첫 라인 Utility 출시(고무 처리 소재, 발수·경량·내구성)"
+            },
+            {
+              "year": 1981,
+              "event": "충격 보호용 고무 프로파일과 골진 표면의 반경질 라인 Tank 출시"
+            },
+            {
+              "year": 1984,
+              "event": "구조를 겉으로 드러낸 라인 Sistema 출시, 볼로냐 상공 열기구 행사"
+            },
+            {
+              "year": 1987,
+              "event": "비즈니스 라인 Alphaduck 출시"
+            },
+            {
+              "year": 1988,
+              "event": "브랜드 첫 가죽 라인 Hera 출시"
+            },
+            {
+              "year": 1990,
+              "event": "무지갯빛 원단의 MD20 라인 출시"
+            },
+            {
+              "year": 2001,
+              "event": "Marcel Wanders 디자인 Murano Bag 출시"
+            },
+            {
+              "year": 2006,
+              "event": "Sony VAIO Europe와 노트북 가방 협업, Yohji Yamamoto와 Y's Mandarina 협업"
+            },
+            {
+              "year": 2011,
+              "event": "한국 이랜드 그룹에 인수"
+            },
+            {
+              "year": 2012,
+              "event": "볼로냐 플래그십 스토어 개점(Atelier Mendini)"
+            },
+            {
+              "year": 2013,
+              "event": "폴리카보네이트 여행가방 LOGODUCK 출시(2018년 LOGODUCK+로 개편)"
+            },
+            {
+              "year": 2016,
+              "event": "Pitti Uomo 90에서 Utility 백팩 재해석 프로젝트 공개"
+            },
+            {
+              "year": 2022,
+              "event": "45주년 기념 백팩 캡슐 컬렉션"
+            },
+            {
+              "year": 2025,
+              "event": "VAIA와 협업, 재활용 소재 MD COATED 라인을 대표 제품으로 소개"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Utility",
+              "origin": "1977년 첫 라인. 기술 소재·경량·내구성·발수·선명한 색을 내세워 가방을 일상 도구로 바꿈. 고무 처리 소재가 초기 상징"
+            },
+            {
+              "name": "Tank",
+              "origin": "1981년. 충격 보호용 고무 프로파일과 골진 표면을 가진 반경질 구조"
+            },
+            {
+              "name": "Alphaduck",
+              "origin": "1987년 비즈니스 라인. 합성 소재와 가죽을 결합, 작은 금속 오리 장식"
+            },
+            {
+              "name": "Hera",
+              "origin": "1988년 브랜드 첫 가죽 라인. 새틴 스틸 잠금 장식"
+            },
+            {
+              "name": "MD20",
+              "origin": "1990년 출시. 무지갯빛 원단과 초경량 손잡이. 공식 사이트에서 가장 상징적인 라인 중 하나로 소개"
+            },
+            {
+              "name": "LOGODUCK / LOGODUCK+",
+              "origin": "2013년 폴리카보네이트 여행가방, 2018년 개편"
+            },
+            {
+              "name": "Hunter",
+              "origin": "미확인 (제품 설명에 'sporty-chic' 경량 나일론 라인이라는 소개만 있음)"
+            }
+          ],
+          "source_urls": [
+            "https://mandarinaduck.com/pages/history",
+            "https://mandarinaduck.com/pages/warranty"
+          ],
+          "source_note": "공식 사이트 History 페이지 내용을 한국어로 요약",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "MD20 Small Backpack",
+        "sku": "P10QMTT1-651-TU",
+        "bag_type": "백팩",
+        "material": "100% Polyester",
+        "lining": "",
+        "dimensions_cm": "28 × 28 × 15",
+        "weight_g": 400,
+        "strap": "Jacquard tape, adjustable with sliding ring; shoulder strap length 90 cm; top handle",
+        "closure": "Zipper closure",
+        "water_resistance": "",
+        "warranty": "24-month warranty for private customers on material and/or manufacturing defects (공식몰 Warranty 페이지)",
+        "durability_claim": "",
+        "other_claims": "1 front external zip pocket; 2 side external zip pockets; 1 internal zip pocket; 1 internal phone pocket; iridescent fabric; Designed in Italy",
+        "stock": "재고 있음",
+        "price": 120,
+        "currency": "EUR",
+        "price_type": "판매가(이탈리아 몰, 세금 포함 여부 표기 없음)",
+        "original_price": null,
+        "url": "https://mandarinaduck.com/products/md20-backpack-black-qmtt1651",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Mandarina Duck",
+        "name_ko": "만다리나덕",
+        "origin_country": "이탈리아",
+        "official_url": "https://mandarinaduck.com",
+        "history": {
+          "founded_year": 1977,
+          "founder": "Paolo Trento, Pietro Mannato",
+          "founded_place": "Bologna, Italy",
+          "summary": "1977년 볼로냐에서 Paolo Trento와 Pietro Mannato가 창립했다. 클래식 가죽과 무채색이 주류이던 시장에 가볍고 튼튼하며 발수되는 기술 소재와 선명한 색의 가방을 내놓았다. 브랜드 이름은 색이 화려하고 물에 강한 철새인 원앙(mandarin duck)에서 따왔다. 2011년 한국 이랜드 그룹에 인수되었다.",
+          "timeline": [
+            {
+              "year": 1977,
+              "event": "볼로냐에서 창립, 첫 라인 Utility 출시(고무 처리 소재, 발수·경량·내구성)"
+            },
+            {
+              "year": 1981,
+              "event": "충격 보호용 고무 프로파일과 골진 표면의 반경질 라인 Tank 출시"
+            },
+            {
+              "year": 1984,
+              "event": "구조를 겉으로 드러낸 라인 Sistema 출시, 볼로냐 상공 열기구 행사"
+            },
+            {
+              "year": 1987,
+              "event": "비즈니스 라인 Alphaduck 출시"
+            },
+            {
+              "year": 1988,
+              "event": "브랜드 첫 가죽 라인 Hera 출시"
+            },
+            {
+              "year": 1990,
+              "event": "무지갯빛 원단의 MD20 라인 출시"
+            },
+            {
+              "year": 2001,
+              "event": "Marcel Wanders 디자인 Murano Bag 출시"
+            },
+            {
+              "year": 2006,
+              "event": "Sony VAIO Europe와 노트북 가방 협업, Yohji Yamamoto와 Y's Mandarina 협업"
+            },
+            {
+              "year": 2011,
+              "event": "한국 이랜드 그룹에 인수"
+            },
+            {
+              "year": 2012,
+              "event": "볼로냐 플래그십 스토어 개점(Atelier Mendini)"
+            },
+            {
+              "year": 2013,
+              "event": "폴리카보네이트 여행가방 LOGODUCK 출시(2018년 LOGODUCK+로 개편)"
+            },
+            {
+              "year": 2016,
+              "event": "Pitti Uomo 90에서 Utility 백팩 재해석 프로젝트 공개"
+            },
+            {
+              "year": 2022,
+              "event": "45주년 기념 백팩 캡슐 컬렉션"
+            },
+            {
+              "year": 2025,
+              "event": "VAIA와 협업, 재활용 소재 MD COATED 라인을 대표 제품으로 소개"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Utility",
+              "origin": "1977년 첫 라인. 기술 소재·경량·내구성·발수·선명한 색을 내세워 가방을 일상 도구로 바꿈. 고무 처리 소재가 초기 상징"
+            },
+            {
+              "name": "Tank",
+              "origin": "1981년. 충격 보호용 고무 프로파일과 골진 표면을 가진 반경질 구조"
+            },
+            {
+              "name": "Alphaduck",
+              "origin": "1987년 비즈니스 라인. 합성 소재와 가죽을 결합, 작은 금속 오리 장식"
+            },
+            {
+              "name": "Hera",
+              "origin": "1988년 브랜드 첫 가죽 라인. 새틴 스틸 잠금 장식"
+            },
+            {
+              "name": "MD20",
+              "origin": "1990년 출시. 무지갯빛 원단과 초경량 손잡이. 공식 사이트에서 가장 상징적인 라인 중 하나로 소개"
+            },
+            {
+              "name": "LOGODUCK / LOGODUCK+",
+              "origin": "2013년 폴리카보네이트 여행가방, 2018년 개편"
+            },
+            {
+              "name": "Hunter",
+              "origin": "미확인 (제품 설명에 'sporty-chic' 경량 나일론 라인이라는 소개만 있음)"
+            }
+          ],
+          "source_urls": [
+            "https://mandarinaduck.com/pages/history",
+            "https://mandarinaduck.com/pages/warranty"
+          ],
+          "source_note": "공식 사이트 History 페이지 내용을 한국어로 요약",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Hunter Crossover",
+        "sku": "P10VCT02-20Q-TU",
+        "bag_type": "크로스백",
+        "material": "95% Nylon + 5% PU",
+        "lining": "",
+        "dimensions_cm": "14.5 × 22 × 8.5",
+        "weight_g": 300,
+        "strap": "Jacquard tape, adjustable with sliding ring; shoulder strap length 149 cm; crossbody and shoulder",
+        "closure": "Zipper",
+        "water_resistance": "",
+        "warranty": "24-month warranty for private customers on material and/or manufacturing defects (공식몰 Warranty 페이지)",
+        "durability_claim": "",
+        "other_claims": "Small crossbody bag with double compartment; 1 rear zip pocket; 1 internal zip pocket; 1 internal phone pocket; glossy nylon with PU details; Designed in Italy",
+        "stock": "재고 있음",
+        "price": 80,
+        "currency": "EUR",
+        "price_type": "판매가(이탈리아 몰, 세금 포함 여부 표기 없음)",
+        "original_price": null,
+        "url": "https://mandarinaduck.com/products/hunter-crossover-eclipse-vct0220q",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Furla",
+        "name_ko": "훌라",
+        "origin_country": "이탈리아",
+        "official_url": "https://www.furla.com/au/en/eshop/",
+        "history": {
+          "founded_year": 1927,
+          "founder": "Aldo Furlanetto",
+          "founded_place": "Bologna, Italy",
+          "summary": "1927년 Aldo Furlanetto가 볼로냐에서 여성 패션 액세서리를 도매로 유통하는 회사로 시작했다. 1955년 볼로냐 via Ugo Bassi에 첫 Furla 매장을 열었고, 1970~1980년대에 자녀 Carlo, Paolo, Giovanna가 합류하면서 첫 Furla 브랜드 가방·액세서리 컬렉션이 나왔다. 공식 사이트는 가족 소유 기업이라고 소개한다.",
+          "timeline": [
+            {
+              "year": 1927,
+              "event": "Aldo Furlanetto가 볼로냐에서 여성 액세서리 도매 유통으로 창업"
+            },
+            {
+              "year": 1955,
+              "event": "볼로냐 via Ugo Bassi에 첫 Furla 매장 개점(현재도 운영)"
+            },
+            {
+              "year": "1970-1980",
+              "event": "자녀 Carlo, Paolo, Giovanna 합류, 첫 Furla 브랜드 가방·액세서리 컬렉션 출시, 이탈리아·프랑스·미국 판매망 확대"
+            },
+            {
+              "year": 1990,
+              "event": "일본 진출, 스페인·영국·독일·홍콩·중국 본토 법인 설립"
+            },
+            {
+              "year": 1999,
+              "event": "젊은 이탈리아 작가 지원 'Furla per l'arte' 상 제정"
+            },
+            {
+              "year": "2007-2010",
+              "event": "80주년, 2008년 Fondazione Furla 설립, 온라인 부티크 개설"
+            },
+            {
+              "year": "2011-2013",
+              "event": "밀라노 두오모·베네치아·마카오에 플래그십/콘셉트 스토어 개점"
+            },
+            {
+              "year": 2015,
+              "event": "밀라노에 Palazzo Furla 개관"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Furla 1927",
+              "origin": "미확인 (공식 컬렉션 페이지에 'iconic collection'이라는 설명만 있고 출시 연도·유래 없음)"
+            },
+            {
+              "name": "Furla Nuvola",
+              "origin": "미확인 (제품 설명에 Arcosfera 장식이 Furla Arch 로고와 구형 엠블럼을 합친 것이라는 설명만 있음)"
+            },
+            {
+              "name": "Furla Dora",
+              "origin": "미확인"
+            }
+          ],
+          "source_urls": [
+            "https://www.furla.com/be/en/eshop/furla-history",
+            "https://www.furla.com/au/en/eshop/collections/furla-1927/"
+          ],
+          "source_note": "공식 사이트 Furla History 페이지 내용을 한국어로 요약. 대표 라인의 유래는 공식 사이트에 설명이 없음",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Furla Nuvola Shoulder Bag M",
+        "sku": "WB01656_BX2045_1007_O6000",
+        "bag_type": "숄더",
+        "material": "Claris Lux Calf Leather; External composition 100% Leather",
+        "lining": "Internal composition 100% Polyester",
+        "dimensions_cm": "28 (W) × 21.5 (H) × 10 (D)",
+        "weight_g": null,
+        "strap": "Removable/adjustable leather strap; strap length 112 cm; stud buttons at the sides for handle adjustment",
+        "closure": "Zipper",
+        "water_resistance": "",
+        "warranty": "Furla offers a three-years warranty on its products.",
+        "durability_claim": "",
+        "other_claims": "Interior zip pocket; Furla logo embossed on the back; Furla punched logo; leather zip puller; Arcosfera hardware; gold plating",
+        "stock": "",
+        "price": 599,
+        "currency": "AUD",
+        "price_type": "할인가(부가세 포함, 호주 공식몰)",
+        "original_price": 749,
+        "url": "https://www.furla.com/s/furla-au/furla-nuvola-WB01656BX20451007O6000.html",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Furla",
+        "name_ko": "훌라",
+        "origin_country": "이탈리아",
+        "official_url": "https://www.furla.com/au/en/eshop/",
+        "history": {
+          "founded_year": 1927,
+          "founder": "Aldo Furlanetto",
+          "founded_place": "Bologna, Italy",
+          "summary": "1927년 Aldo Furlanetto가 볼로냐에서 여성 패션 액세서리를 도매로 유통하는 회사로 시작했다. 1955년 볼로냐 via Ugo Bassi에 첫 Furla 매장을 열었고, 1970~1980년대에 자녀 Carlo, Paolo, Giovanna가 합류하면서 첫 Furla 브랜드 가방·액세서리 컬렉션이 나왔다. 공식 사이트는 가족 소유 기업이라고 소개한다.",
+          "timeline": [
+            {
+              "year": 1927,
+              "event": "Aldo Furlanetto가 볼로냐에서 여성 액세서리 도매 유통으로 창업"
+            },
+            {
+              "year": 1955,
+              "event": "볼로냐 via Ugo Bassi에 첫 Furla 매장 개점(현재도 운영)"
+            },
+            {
+              "year": "1970-1980",
+              "event": "자녀 Carlo, Paolo, Giovanna 합류, 첫 Furla 브랜드 가방·액세서리 컬렉션 출시, 이탈리아·프랑스·미국 판매망 확대"
+            },
+            {
+              "year": 1990,
+              "event": "일본 진출, 스페인·영국·독일·홍콩·중국 본토 법인 설립"
+            },
+            {
+              "year": 1999,
+              "event": "젊은 이탈리아 작가 지원 'Furla per l'arte' 상 제정"
+            },
+            {
+              "year": "2007-2010",
+              "event": "80주년, 2008년 Fondazione Furla 설립, 온라인 부티크 개설"
+            },
+            {
+              "year": "2011-2013",
+              "event": "밀라노 두오모·베네치아·마카오에 플래그십/콘셉트 스토어 개점"
+            },
+            {
+              "year": 2015,
+              "event": "밀라노에 Palazzo Furla 개관"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Furla 1927",
+              "origin": "미확인 (공식 컬렉션 페이지에 'iconic collection'이라는 설명만 있고 출시 연도·유래 없음)"
+            },
+            {
+              "name": "Furla Nuvola",
+              "origin": "미확인 (제품 설명에 Arcosfera 장식이 Furla Arch 로고와 구형 엠블럼을 합친 것이라는 설명만 있음)"
+            },
+            {
+              "name": "Furla Dora",
+              "origin": "미확인"
+            }
+          ],
+          "source_urls": [
+            "https://www.furla.com/be/en/eshop/furla-history",
+            "https://www.furla.com/au/en/eshop/collections/furla-1927/"
+          ],
+          "source_note": "공식 사이트 Furla History 페이지 내용을 한국어로 요약. 대표 라인의 유래는 공식 사이트에 설명이 없음",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Furla Dora Tote M",
+        "sku": "WB02012_BX4018_1007_3244S",
+        "bag_type": "토트",
+        "material": "Suede with Sidney calf leather (body suede; sides and handles calfskin); External composition 100% Leather",
+        "lining": "Internal composition 90% Polyester, 10% Leather",
+        "dimensions_cm": "32 (W) × 27 (H) × 12 (D)",
+        "weight_g": null,
+        "strap": "Two handles, adjustable for shoulder wear",
+        "closure": "Magnetic snap",
+        "water_resistance": "",
+        "warranty": "Furla offers a three-years warranty on its products.",
+        "durability_claim": "",
+        "other_claims": "2 Flat Open Pockets/1 Zipped Pocket; Furla logo embossed on the front; gold galvanic hardware",
+        "stock": "",
+        "price": 799,
+        "currency": "AUD",
+        "price_type": "판매가(부가세 포함, 호주 공식몰)",
+        "original_price": null,
+        "url": "https://www.furla.com/au/en/eshop/furla-dora-WB02012BX401810073244S.html",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Mulberry",
+        "name_ko": "멀버리",
+        "origin_country": "영국",
+        "official_url": "https://www.mulberry.com/kr/",
+        "history": {
+          "founded_year": 1971,
+          "founder": "Roger Saul",
+          "founded_place": "Somerset, England",
+          "summary": "1971년 영국 서머셋에서 Roger Saul이 어머니에게 받은 £500으로 집 부엌 식탁에서 시작했다. 나무 로고는 그의 여동생이 디자인했고, 이름은 그가 등굣길에 지나던 뽕나무(Mulberry)에서 따왔다. 첫 제품은 버클 장식 가죽 벨트였다. 영국 전원의 사냥·사격·낚시 스타일에서 영감을 받았고, 1975년 이 정체성을 'Le Style Anglais'라고 불렀다. 현재 서머셋의 탄소중립 공장 두 곳(The Rookery, The Willows)에서 아이콘 제품의 약 50%를 만들고, 컬렉션의 약 90%가 가죽이라고 공식 사이트는 밝힌다.",
+          "timeline": [
+            {
+              "year": 1971,
+              "event": "Roger Saul이 서머셋에서 £500으로 창업, 첫 제품은 버클 장식 가죽 벨트"
+            },
+            {
+              "year": 1975,
+              "event": "영국 전원 스타일 정체성을 'Le Style Anglais'로 명명, Hunting·Shooting·Fishing 컬렉션"
+            },
+            {
+              "year": 1979,
+              "event": "가방과 여성복 라인 등 출시"
+            },
+            {
+              "year": 2003,
+              "event": "베이스워터(Bayswater) 첫 출시"
+            },
+            {
+              "year": 2015,
+              "event": "Johnny Coca 크리에이티브 디렉터 취임(이전 Nicholas Knightly, Stuart Vevers, Emma Hill)"
+            },
+            {
+              "year": 2023,
+              "event": "베이스워터 출시 20주년 프로젝트"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Bayswater",
+              "origin": "2003년 첫 출시. 구조적인 실루엣과 포스트맨즈 락은 1975년 Hunting, Shooting, Fishing 컬렉션 초기 디자인에서 영감"
+            },
+            {
+              "name": "Antony",
+              "origin": "포스트맨즈 락으로 여닫는 프런트 플랩의 유니섹스 크로스바디 메신저. 공식 사이트 표기 '20년이 넘는 시간 동안 브랜드의 시그니처'. 정확한 출시 연도는 미확인"
+            },
+            {
+              "name": "Postman's Lock",
+              "origin": "1975년 Hunting, Shooting, Fishing 컬렉션 초기 디자인에서 유래한 잠금 장식"
+            },
+            {
+              "name": "Trout satchel, Alexa",
+              "origin": "공식 사이트에서 대표 클래식 핸드백으로 언급. 출시 연도 미확인"
+            }
+          ],
+          "source_urls": [
+            "https://www.mulberry.com/kr/about-us/modern-heritage",
+            "https://www.mulberry.com/kr/craftsmanship",
+            "https://www.mulberry.com/kr/bayswater",
+            "https://www.mulberry.com/kr/antony",
+            "https://www.mulberry.com/kr/customer-services/care-and-repairs"
+          ],
+          "source_note": "공식 한국 사이트 내용을 요약",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "베이스워터 (Bayswater) 옥스블러드 스몰 클래식 그레인 가죽",
+        "sku": "HH0332-205K195",
+        "bag_type": "토트",
+        "material": "스몰 클래식 그레인 가죽 (그레인 패턴을 작게 프린트한 부드러운 소가죽, 그레인 표면 보호를 위해 가볍게 마감)",
+        "lining": "부드러운 촉감의 극세사 안감",
+        "dimensions_cm": "세로 26.5 × 가로 36 × 너비 16.5 (핸들 드롭 15.5)",
+        "weight_g": 1200,
+        "strap": "상단 손잡이 2개 (토트백 또는 숄더백으로 활용)",
+        "closure": "포스트맨 락 잠금",
+        "water_resistance": "",
+        "warranty": "모든 Mulberry 가방에는 구입한 날로부터 12개월 보증. 기간 내 결함 시 수선 또는 교체, 보증 기간 이후 유료 수선 서비스 (공식몰 관리 및 수선 페이지)",
+        "durability_claim": "",
+        "other_claims": "브라스 금속 장식 마감; 가죽 포브와 히든 자물쇠; 바닥 메탈 피트; 주 수납 공간 1개; 내부 수납 공간 크기 조절 벨트 스트랩; 내부 지퍼 포켓 1개; 내부 슬립 포켓 2개; 제조자/수입자 Mulberry / Mulberry Korea",
+        "stock": "재고 있음",
+        "price": 2350000,
+        "currency": "KRW",
+        "price_type": "판매가(한국 공식몰)",
+        "original_price": null,
+        "url": "https://www.mulberry.com/kr/shop/bayswater/bayswater-oxblood-small-classic-grain",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Mulberry",
+        "name_ko": "멀버리",
+        "origin_country": "영국",
+        "official_url": "https://www.mulberry.com/kr/",
+        "history": {
+          "founded_year": 1971,
+          "founder": "Roger Saul",
+          "founded_place": "Somerset, England",
+          "summary": "1971년 영국 서머셋에서 Roger Saul이 어머니에게 받은 £500으로 집 부엌 식탁에서 시작했다. 나무 로고는 그의 여동생이 디자인했고, 이름은 그가 등굣길에 지나던 뽕나무(Mulberry)에서 따왔다. 첫 제품은 버클 장식 가죽 벨트였다. 영국 전원의 사냥·사격·낚시 스타일에서 영감을 받았고, 1975년 이 정체성을 'Le Style Anglais'라고 불렀다. 현재 서머셋의 탄소중립 공장 두 곳(The Rookery, The Willows)에서 아이콘 제품의 약 50%를 만들고, 컬렉션의 약 90%가 가죽이라고 공식 사이트는 밝힌다.",
+          "timeline": [
+            {
+              "year": 1971,
+              "event": "Roger Saul이 서머셋에서 £500으로 창업, 첫 제품은 버클 장식 가죽 벨트"
+            },
+            {
+              "year": 1975,
+              "event": "영국 전원 스타일 정체성을 'Le Style Anglais'로 명명, Hunting·Shooting·Fishing 컬렉션"
+            },
+            {
+              "year": 1979,
+              "event": "가방과 여성복 라인 등 출시"
+            },
+            {
+              "year": 2003,
+              "event": "베이스워터(Bayswater) 첫 출시"
+            },
+            {
+              "year": 2015,
+              "event": "Johnny Coca 크리에이티브 디렉터 취임(이전 Nicholas Knightly, Stuart Vevers, Emma Hill)"
+            },
+            {
+              "year": 2023,
+              "event": "베이스워터 출시 20주년 프로젝트"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Bayswater",
+              "origin": "2003년 첫 출시. 구조적인 실루엣과 포스트맨즈 락은 1975년 Hunting, Shooting, Fishing 컬렉션 초기 디자인에서 영감"
+            },
+            {
+              "name": "Antony",
+              "origin": "포스트맨즈 락으로 여닫는 프런트 플랩의 유니섹스 크로스바디 메신저. 공식 사이트 표기 '20년이 넘는 시간 동안 브랜드의 시그니처'. 정확한 출시 연도는 미확인"
+            },
+            {
+              "name": "Postman's Lock",
+              "origin": "1975년 Hunting, Shooting, Fishing 컬렉션 초기 디자인에서 유래한 잠금 장식"
+            },
+            {
+              "name": "Trout satchel, Alexa",
+              "origin": "공식 사이트에서 대표 클래식 핸드백으로 언급. 출시 연도 미확인"
+            }
+          ],
+          "source_urls": [
+            "https://www.mulberry.com/kr/about-us/modern-heritage",
+            "https://www.mulberry.com/kr/craftsmanship",
+            "https://www.mulberry.com/kr/bayswater",
+            "https://www.mulberry.com/kr/antony",
+            "https://www.mulberry.com/kr/customer-services/care-and-repairs"
+          ],
+          "source_note": "공식 한국 사이트 내용을 요약",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "이스트 웨스트 안토니 (East West Antony) 나이트 스카이 스몰 클래식 그레인",
+        "sku": "HH9194-205U888",
+        "bag_type": "크로스백",
+        "material": "스몰 클래식 그레인 (스몰 프린트 그레인이 돋보이는 소가죽, 그레인 표면 보호를 위해 가볍게 마감)",
+        "lining": "메인 바디 헤링본 원단 안감, 탑 플랩 스웨이드 안감",
+        "dimensions_cm": "세로 13.5 × 가로 20 × 너비 4.5",
+        "weight_g": null,
+        "strap": "탈부착 및 길이 조절이 가능한 크로스 스트랩, 스트랩 드롭 최소 50.6cm - 최대 68.5cm",
+        "closure": "포스트맨즈 락 잠금식",
+        "water_resistance": "",
+        "warranty": "모든 Mulberry 가방에는 구입한 날로부터 12개월 보증. 기간 내 결함 시 수선 또는 교체, 보증 기간 이후 유료 수선 서비스 (공식몰 관리 및 수선 페이지)",
+        "durability_claim": "",
+        "other_claims": "일상을 위해 만들어진 활용도 높은 크로스 백; 실버 금속 장식 마감; 내부 슬립 포켓; 주 수납 공간 1개; 제조자/수입자 Mulberry / Mulberry Korea",
+        "stock": "재고 있음",
+        "price": 1150000,
+        "currency": "KRW",
+        "price_type": "판매가(한국 공식몰)",
+        "original_price": null,
+        "url": "https://www.mulberry.com/kr/shop/women/bags/east-west-antony-night-sky-small-classic-grain",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Barbour",
+        "name_ko": "바버",
+        "origin_country": "영국",
+        "official_url": "https://www.barbour.com/gb",
+        "history": {
+          "founded_year": 1894,
+          "founder": "John Barbour",
+          "founded_place": "South Shields, England (5 Market Place)",
+          "summary": "1894년 스코틀랜드 출신 John Barbour가 잉글랜드 북동부 South Shields에서 선원·어부·해양 노동자에게 방수 오일스킨과 의류를 공급하며 시작했다. 5대째 가족이 운영하는 회사로, 본사와 공장은 지금도 South Shields의 Simonside에 있으며 왁스 재킷을 손으로 만들고 리왁싱·수선을 한다. 1921년 카탈로그에 처음 리왁싱·수선 서비스가 실렸다.",
+          "timeline": [
+            {
+              "year": 1894,
+              "event": "John Barbour가 South Shields에서 선원·어부용 오일스킨 공급으로 창업"
+            },
+            {
+              "year": 1908,
+              "event": "2대 Malcolm Barbour가 첫 우편 주문 카탈로그 발행"
+            },
+            {
+              "year": 1921,
+              "event": "카탈로그에 리왁싱·수선 서비스가 처음 실림(2021년 100주년 기념)"
+            },
+            {
+              "year": 1936,
+              "event": "3대 Duncan Barbour가 원피스 International 모터사이클 수트 출시"
+            },
+            {
+              "year": 1974,
+              "event": "에든버러 공작에게서 첫 Royal Warrant"
+            },
+            {
+              "year": 1980,
+              "event": "Margaret Barbour가 승마용 짧은 왁스 재킷 Bedale 디자인"
+            },
+            {
+              "year": 1981,
+              "event": "South Shields Simonside 공장으로 이전(현재까지)"
+            },
+            {
+              "year": 1983,
+              "event": "Margaret Barbour가 디자인한 Beaufort 왁스 재킷 출시"
+            },
+            {
+              "year": 1998,
+              "event": "Kinloch Anderson과 첫 전용 타탄 Classic Tartan 도입"
+            },
+            {
+              "year": 2019,
+              "event": "중고 재킷 재판매 Re-Loved, 맞춤 My Barbour 시작"
+            },
+            {
+              "year": 2020,
+              "event": "Wax for Life(리왁싱·수선) 시작"
+            },
+            {
+              "year": 2024,
+              "event": "국왕에게서 Royal Warrant 수여"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Waxed cotton",
+              "origin": "공식 사이트는 왁스 코튼을 오래 써도 튼튼한 대표 소재로 소개하며, 이번 시즌 액세서리(가방)에도 적용했다고 설명. 왁스 코튼 자체의 기원은 공식 연표에 없음"
+            },
+            {
+              "name": "Classic Tartan",
+              "origin": "1998년 Kinloch Anderson과 만든 첫 전용 타탄. 가방의 안감·트림에 사용"
+            },
+            {
+              "name": "Bedale / Beaufort",
+              "origin": "1980년(Bedale), 1983년(Beaufort) Margaret Barbour 디자인 왁스 재킷. 가방이 아닌 의류 라인"
+            }
+          ],
+          "source_urls": [
+            "https://www.barbour.com/gb/our-history",
+            "https://www.barbour.com/gb/leather-bags-guide.html"
+          ],
+          "source_note": "공식 사이트 Our History 페이지를 한국어로 요약",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Birch Tartan Tote Bag",
+        "sku": "LBA0506TN111",
+        "bag_type": "토트",
+        "material": "Outer: 65% Polyester, 35% Cotton",
+        "lining": "100% Leather (Bovine) (공식몰 표기 그대로)",
+        "dimensions_cm": "Height 24 × Width 34.5 (top line) / 24.5 (base) × Depth 10",
+        "weight_g": null,
+        "strap": "Leather top handle straps or the detachable, crossbody strap",
+        "closure": "",
+        "water_resistance": "",
+        "warranty": "",
+        "durability_claim": "",
+        "other_claims": "Classic Tartan; Wipe clean only",
+        "stock": "",
+        "price": 169,
+        "currency": "GBP",
+        "price_type": "판매가(영국 공식몰)",
+        "original_price": null,
+        "url": "https://www.barbour.com/gb/birch-tartan-tote-bag-LBA0506TN11.html",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Barbour",
+        "name_ko": "바버",
+        "origin_country": "영국",
+        "official_url": "https://www.barbour.com/gb",
+        "history": {
+          "founded_year": 1894,
+          "founder": "John Barbour",
+          "founded_place": "South Shields, England (5 Market Place)",
+          "summary": "1894년 스코틀랜드 출신 John Barbour가 잉글랜드 북동부 South Shields에서 선원·어부·해양 노동자에게 방수 오일스킨과 의류를 공급하며 시작했다. 5대째 가족이 운영하는 회사로, 본사와 공장은 지금도 South Shields의 Simonside에 있으며 왁스 재킷을 손으로 만들고 리왁싱·수선을 한다. 1921년 카탈로그에 처음 리왁싱·수선 서비스가 실렸다.",
+          "timeline": [
+            {
+              "year": 1894,
+              "event": "John Barbour가 South Shields에서 선원·어부용 오일스킨 공급으로 창업"
+            },
+            {
+              "year": 1908,
+              "event": "2대 Malcolm Barbour가 첫 우편 주문 카탈로그 발행"
+            },
+            {
+              "year": 1921,
+              "event": "카탈로그에 리왁싱·수선 서비스가 처음 실림(2021년 100주년 기념)"
+            },
+            {
+              "year": 1936,
+              "event": "3대 Duncan Barbour가 원피스 International 모터사이클 수트 출시"
+            },
+            {
+              "year": 1974,
+              "event": "에든버러 공작에게서 첫 Royal Warrant"
+            },
+            {
+              "year": 1980,
+              "event": "Margaret Barbour가 승마용 짧은 왁스 재킷 Bedale 디자인"
+            },
+            {
+              "year": 1981,
+              "event": "South Shields Simonside 공장으로 이전(현재까지)"
+            },
+            {
+              "year": 1983,
+              "event": "Margaret Barbour가 디자인한 Beaufort 왁스 재킷 출시"
+            },
+            {
+              "year": 1998,
+              "event": "Kinloch Anderson과 첫 전용 타탄 Classic Tartan 도입"
+            },
+            {
+              "year": 2019,
+              "event": "중고 재킷 재판매 Re-Loved, 맞춤 My Barbour 시작"
+            },
+            {
+              "year": 2020,
+              "event": "Wax for Life(리왁싱·수선) 시작"
+            },
+            {
+              "year": 2024,
+              "event": "국왕에게서 Royal Warrant 수여"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Waxed cotton",
+              "origin": "공식 사이트는 왁스 코튼을 오래 써도 튼튼한 대표 소재로 소개하며, 이번 시즌 액세서리(가방)에도 적용했다고 설명. 왁스 코튼 자체의 기원은 공식 연표에 없음"
+            },
+            {
+              "name": "Classic Tartan",
+              "origin": "1998년 Kinloch Anderson과 만든 첫 전용 타탄. 가방의 안감·트림에 사용"
+            },
+            {
+              "name": "Bedale / Beaufort",
+              "origin": "1980년(Bedale), 1983년(Beaufort) Margaret Barbour 디자인 왁스 재킷. 가방이 아닌 의류 라인"
+            }
+          ],
+          "source_urls": [
+            "https://www.barbour.com/gb/our-history",
+            "https://www.barbour.com/gb/leather-bags-guide.html"
+          ],
+          "source_note": "공식 사이트 Our History 페이지를 한국어로 요약",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Field Waxed Backpack",
+        "sku": "UBA0714SN911",
+        "bag_type": "백팩",
+        "material": "Outer: 100% Cotton (Waxed); Trim: 100% Polyester",
+        "lining": "80% Polyester, 20% Cotton",
+        "dimensions_cm": "Height 42 × Width 30 × Depth 12",
+        "weight_g": null,
+        "strap": "Padded shoulder straps; webbed grab handles to the side and top",
+        "closure": "",
+        "water_resistance": "",
+        "warranty": "",
+        "durability_claim": "Barbour waxed cotton described as 'durable, hardworking' (브랜드 소재 설명, 제품 개별 수치 없음)",
+        "other_claims": "Outer front zipped pocket; internal laptop section; woven branded feature label; Sponge clean only",
+        "stock": "",
+        "price": 129,
+        "currency": "GBP",
+        "price_type": "판매가(영국 공식몰)",
+        "original_price": null,
+        "url": "https://www.barbour.com/gb/field-waxed-backpack-UBA0714SN91.html",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Aspinal of London",
+        "name_ko": "아스피날 오브 런던",
+        "origin_country": "영국",
+        "official_url": "https://www.aspinaloflondon.com",
+        "history": {
+          "founded_year": 2001,
+          "founder": "Iain Burton",
+          "founded_place": "London, England (공식 사이트에 창립 도시 명시 없음, 브랜드명 기준)",
+          "summary": "창립자 겸 회장 Iain Burton은 National Gallery, 루브르, 바티칸 등 박물관에 오디오 가이드를 처음 만들어 공급하던 사람이었다. 그 인연으로 박물관 기념품용 수제 가죽 문구를 공급하게 되었고, 이것이 영국 가죽 제품 브랜드로 성장했다. 공식 사이트는 2001년부터 이어져 왔다고 밝힌다. 'Aspinal'은 '물가의 사시나무 숲(Aspen-well)'을 뜻하는 옛 영어 이름이다. 공식 사이트는 '대대로 물려 쓸 수 있도록 오래가게 설계한다'고 자사 방침을 소개한다.",
+          "timeline": [
+            {
+              "year": "미확인",
+              "event": "Iain Burton이 주요 박물관용 오디오 가이드를 발명·공급"
+            },
+            {
+              "year": "미확인",
+              "event": "박물관 기념품용 수제 가죽 문구 공급으로 사업 확장, Aspinal 탄생"
+            },
+            {
+              "year": 2001,
+              "event": "공식 사이트 표기 'have defined Aspinal since 2001'"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Mayfair",
+              "origin": "미확인 (제품 페이지에 시그니처 실드 락 장식만 소개, 출시 연도 없음)"
+            },
+            {
+              "name": "Reporter",
+              "origin": "미확인"
+            },
+            {
+              "name": "Signature shield lock",
+              "origin": "미확인 (로고는 문장(紋章)에서 영감을 받았다고만 소개)"
+            }
+          ],
+          "source_urls": [
+            "https://www.aspinaloflondon.com/landing/about-us",
+            "https://helpdesk.aspinaloflondon.com/hc/en-gb/articles/360001593638-Warranties"
+          ],
+          "source_note": "공식 About Us 페이지 요약. 연도별 연표는 공식 사이트에 없음",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Reporter East West Messenger (Tobacco Pebble)",
+        "sku": "",
+        "bag_type": "메신저",
+        "material": "Full-grain leather",
+        "lining": "Cotton lining",
+        "dimensions_cm": "16.0 (H) × 23.0 (W) × 8.6 (D) (공식 표기 Height 6.3 / Width 9.05 / Depth 3.4 inches를 cm로 환산)",
+        "weight_g": null,
+        "strap": "Detachable webbing strap, drop 24 inches",
+        "closure": "Gusseted zipped compartment to front (주 수납 여밈 방식 별도 표기 없음)",
+        "water_resistance": "",
+        "warranty": "All Aspinal of London products (except phone cases) are covered for 1 year against manufacturing faults from the day of delivery; free repair in warranty, chargeable repair out of warranty (stitching, zips, metalwork, handles, corners)",
+        "durability_claim": "",
+        "other_claims": "Capacity for Billfold Wallet; main compartment and interior slip pocket; exterior slip pocket on reverse; D-ring for key fob; silver-tone hardware",
+        "stock": "재고 있음",
+        "price": 670135,
+        "currency": "KRW",
+        "price_type": "할인가(25% 할인, 한국 배송 기준 원화 표시, 공식 표기 'All import duties, insurance and handling are included')",
+        "original_price": 894270,
+        "url": "https://www.aspinaloflondon.com/products/reporter-east-west-messenger-bag-in-tobacco-pebble",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Aspinal of London",
+        "name_ko": "아스피날 오브 런던",
+        "origin_country": "영국",
+        "official_url": "https://www.aspinaloflondon.com",
+        "history": {
+          "founded_year": 2001,
+          "founder": "Iain Burton",
+          "founded_place": "London, England (공식 사이트에 창립 도시 명시 없음, 브랜드명 기준)",
+          "summary": "창립자 겸 회장 Iain Burton은 National Gallery, 루브르, 바티칸 등 박물관에 오디오 가이드를 처음 만들어 공급하던 사람이었다. 그 인연으로 박물관 기념품용 수제 가죽 문구를 공급하게 되었고, 이것이 영국 가죽 제품 브랜드로 성장했다. 공식 사이트는 2001년부터 이어져 왔다고 밝힌다. 'Aspinal'은 '물가의 사시나무 숲(Aspen-well)'을 뜻하는 옛 영어 이름이다. 공식 사이트는 '대대로 물려 쓸 수 있도록 오래가게 설계한다'고 자사 방침을 소개한다.",
+          "timeline": [
+            {
+              "year": "미확인",
+              "event": "Iain Burton이 주요 박물관용 오디오 가이드를 발명·공급"
+            },
+            {
+              "year": "미확인",
+              "event": "박물관 기념품용 수제 가죽 문구 공급으로 사업 확장, Aspinal 탄생"
+            },
+            {
+              "year": 2001,
+              "event": "공식 사이트 표기 'have defined Aspinal since 2001'"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Mayfair",
+              "origin": "미확인 (제품 페이지에 시그니처 실드 락 장식만 소개, 출시 연도 없음)"
+            },
+            {
+              "name": "Reporter",
+              "origin": "미확인"
+            },
+            {
+              "name": "Signature shield lock",
+              "origin": "미확인 (로고는 문장(紋章)에서 영감을 받았다고만 소개)"
+            }
+          ],
+          "source_urls": [
+            "https://www.aspinaloflondon.com/landing/about-us",
+            "https://helpdesk.aspinaloflondon.com/hc/en-gb/articles/360001593638-Warranties"
+          ],
+          "source_note": "공식 About Us 페이지 요약. 연도별 연표는 공식 사이트에 없음",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Midi Mayfair® Bag with Chain Strap (Black Patent Croc)",
+        "sku": "",
+        "bag_type": "숄더",
+        "material": "Responsibly sourced top-grain leather; high shine patent finish (croc)",
+        "lining": "Grosgrain lining",
+        "dimensions_cm": "15.7 (H) × 20.3 (W) × 8.9 (D) (공식 표기 Height 6.2 / Width 8 / Depth 3.5 inches를 cm로 환산)",
+        "weight_g": null,
+        "strap": "Handle drop 2.75 inches; detachable chain strap drop 22 inches",
+        "closure": "Signature shield lock",
+        "water_resistance": "",
+        "warranty": "All Aspinal of London products (except phone cases) are covered for 1 year against manufacturing faults from the day of delivery; free repair in warranty, chargeable repair out of warranty (stitching, zips, metalwork, handles, corners)",
+        "durability_claim": "",
+        "other_claims": "Two open compartments separated by zipped pocket; external slip pocket with magnetic-dot closure; leather via Leather Working Group responsible manufacturing; Bee Aspinal sustainability pledge",
+        "stock": "재고 있음",
+        "price": 1179530,
+        "currency": "KRW",
+        "price_type": "할인가(25% 할인, 한국 배송 기준 원화 표시, 공식 표기 'All import duties, insurance and handling are included')",
+        "original_price": 1573460,
+        "url": "https://www.aspinaloflondon.com/products/midi-mayfair-bag-with-chain-strap-in-black-patent-croc",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "RIMOWA",
+        "name_ko": "리모와",
+        "origin_country": "독일",
+        "official_url": "https://www.rimowa.com/kr/ko",
+        "history": {
+          "founded_year": 1898,
+          "founder": "Paul Morszeck (파울 모르스첵)",
+          "founded_place": "Bechergasse 16, Cologne (쾰른), Germany",
+          "summary": "1898년 파울 모르스첵이 쾰른 대성당 근처 베허가쎄 16번지에 공방을 열었다. 승마용품 제작으로 시작해 가죽을 입힌 합판·판지 수트케이스를 만들었다. 1920년대 아들 리하르트가 합류해 항공기에서 착안한 알루미늄을 수트케이스 소재로 택했다. 브랜드명은 'RIchard MOrszeck WArenzeichen(상표)'의 앞 두 글자씩을 딴 것이다. 1950년 알루미늄 셸에 그루브 패턴을 넣었고, 2017년 LVMH 그룹에 합류한 뒤 트래블 백과 데일리 백을 내놓기 시작했다.",
+          "timeline": [
+            {
+              "year": 1898,
+              "event": "파울 모르스첵이 쾰른 베허가쎄 16번지에 공방 설립, 승마용품으로 시작해 커스텀 수트케이스 제작"
+            },
+            {
+              "year": "1920s",
+              "event": "아들 리하르트 모르스첵 합류, 알루미늄을 수트케이스 경량화 소재로 채택"
+            },
+            {
+              "year": "미확인",
+              "event": "브랜드명을 RIMOWA(RIchard MOrszeck WArenzeichen)로 줄임"
+            },
+            {
+              "year": 1950,
+              "event": "알루미늄 셸에 그루브 패턴 추가, 첫 그루브 수트케이스 제작"
+            },
+            {
+              "year": 1978,
+              "event": "디터 모르스첵(리하르트의 아들)이 첫 방수 카메라 케이스 개발"
+            },
+            {
+              "year": 1979,
+              "event": "일본 시장 진출"
+            },
+            {
+              "year": 2000,
+              "event": "디터 모르스첵이 폴리카보네이트 수트케이스 개발"
+            },
+            {
+              "year": 2017,
+              "event": "LVMH 그룹 합류, 이후 트래블 백·데일리 백 출시"
+            },
+            {
+              "year": 2022,
+              "event": "새 비주얼 아이덴티티 공개, 모든 수트케이스에 평생 보증 도입"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Grooves (그루브 패턴)",
+              "origin": "1950년 알루미늄 셸에 추가. 항공 산업 황금기와 최초의 금속 항공기에서 영감"
+            },
+            {
+              "name": "Original Bag",
+              "origin": "출시 연도 미확인. 공식 제품 설명: 쾰른에서 디자인·제작, 동명의 수트케이스 디자인 코드(그루브 등)를 담은 유니섹스 데일리 백"
+            },
+            {
+              "name": "Never Still",
+              "origin": "출시 연도 미확인. 공식 소개: 이탈리아에서 제작, 표면의 그루브 패턴으로 수트케이스 디테일을 재해석, 수트케이스 부착 슬리브"
+            }
+          ],
+          "source_urls": [
+            "https://www.rimowa.com/kr/ko/heritage",
+            "https://www.rimowa.com/kr/ko/ingenieurskunst",
+            "https://www.rimowa.com/dk/en/heritage",
+            "https://www.rimowa.com/kr/ko/never-still-introduction"
+          ],
+          "source_note": "공식 한국 사이트 Heritage 페이지 요약. 1978년 방수 카메라 케이스 개발자는 공식 영문 Heritage 페이지 기준(디터 모르스첵)",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "오리지널 백 - 알루미늄 백팩 (Original Bag Backpack) 실버",
+        "sku": "93090003",
+        "bag_type": "백팩",
+        "material": "셸·프레임: 아노다이즈드 알루미늄; 백팩 패딩·숄더 스트랩: 나일론 웨빙과 가죽 트림; 하드웨어: 폴리시드 팔라듐 코팅",
+        "lining": "나일론",
+        "dimensions_cm": "41.5 × 31 × 18",
+        "weight_g": 3200,
+        "strap": "조절 가능한 숄더 스트랩, 통기성 있는 등판 패딩",
+        "closure": "오리지널 수트케이스 잠금장치에서 영감을 받은 알루미늄 잠금장치; 히든 포켓은 마그네틱 여밈",
+        "water_resistance": "",
+        "warranty": "2년의 표준 보증기간 (수트케이스 평생 보증은 이 제품에 해당 없음)",
+        "durability_claim": "내구성이 뛰어난 아노다이즈드 알루미늄 소재로 제작되어 소지품을 안전하게 보호",
+        "other_claims": "16인치 노트북과 액세서리 수납 가능한 탈착식 내부 디바이더와 포켓; 탈착 가능한 파우치; 독일 쾰른에서 디자인·제작; Black 색상도 있음",
+        "stock": "재고 있음(품절 임박, 1개 남음 표시)",
+        "price": 3600000,
+        "currency": "KRW",
+        "price_type": "판매가(한국 공식몰)",
+        "original_price": null,
+        "url": "https://www.rimowa.com/kr/ko/bags/original-bag/%EB%B0%B1%ED%8C%A9/93090003.html",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "RIMOWA",
+        "name_ko": "리모와",
+        "origin_country": "독일",
+        "official_url": "https://www.rimowa.com/kr/ko",
+        "history": {
+          "founded_year": 1898,
+          "founder": "Paul Morszeck (파울 모르스첵)",
+          "founded_place": "Bechergasse 16, Cologne (쾰른), Germany",
+          "summary": "1898년 파울 모르스첵이 쾰른 대성당 근처 베허가쎄 16번지에 공방을 열었다. 승마용품 제작으로 시작해 가죽을 입힌 합판·판지 수트케이스를 만들었다. 1920년대 아들 리하르트가 합류해 항공기에서 착안한 알루미늄을 수트케이스 소재로 택했다. 브랜드명은 'RIchard MOrszeck WArenzeichen(상표)'의 앞 두 글자씩을 딴 것이다. 1950년 알루미늄 셸에 그루브 패턴을 넣었고, 2017년 LVMH 그룹에 합류한 뒤 트래블 백과 데일리 백을 내놓기 시작했다.",
+          "timeline": [
+            {
+              "year": 1898,
+              "event": "파울 모르스첵이 쾰른 베허가쎄 16번지에 공방 설립, 승마용품으로 시작해 커스텀 수트케이스 제작"
+            },
+            {
+              "year": "1920s",
+              "event": "아들 리하르트 모르스첵 합류, 알루미늄을 수트케이스 경량화 소재로 채택"
+            },
+            {
+              "year": "미확인",
+              "event": "브랜드명을 RIMOWA(RIchard MOrszeck WArenzeichen)로 줄임"
+            },
+            {
+              "year": 1950,
+              "event": "알루미늄 셸에 그루브 패턴 추가, 첫 그루브 수트케이스 제작"
+            },
+            {
+              "year": 1978,
+              "event": "디터 모르스첵(리하르트의 아들)이 첫 방수 카메라 케이스 개발"
+            },
+            {
+              "year": 1979,
+              "event": "일본 시장 진출"
+            },
+            {
+              "year": 2000,
+              "event": "디터 모르스첵이 폴리카보네이트 수트케이스 개발"
+            },
+            {
+              "year": 2017,
+              "event": "LVMH 그룹 합류, 이후 트래블 백·데일리 백 출시"
+            },
+            {
+              "year": 2022,
+              "event": "새 비주얼 아이덴티티 공개, 모든 수트케이스에 평생 보증 도입"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Grooves (그루브 패턴)",
+              "origin": "1950년 알루미늄 셸에 추가. 항공 산업 황금기와 최초의 금속 항공기에서 영감"
+            },
+            {
+              "name": "Original Bag",
+              "origin": "출시 연도 미확인. 공식 제품 설명: 쾰른에서 디자인·제작, 동명의 수트케이스 디자인 코드(그루브 등)를 담은 유니섹스 데일리 백"
+            },
+            {
+              "name": "Never Still",
+              "origin": "출시 연도 미확인. 공식 소개: 이탈리아에서 제작, 표면의 그루브 패턴으로 수트케이스 디테일을 재해석, 수트케이스 부착 슬리브"
+            }
+          ],
+          "source_urls": [
+            "https://www.rimowa.com/kr/ko/heritage",
+            "https://www.rimowa.com/kr/ko/ingenieurskunst",
+            "https://www.rimowa.com/dk/en/heritage",
+            "https://www.rimowa.com/kr/ko/never-still-introduction"
+          ],
+          "source_note": "공식 한국 사이트 Heritage 페이지 요약. 1978년 방수 카메라 케이스 개발자는 공식 영문 Heritage 페이지 기준(디터 모르스첵)",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Never Still 크로스바디 백 스몰 (Mocha Brown)",
+        "sku": "52523008",
+        "bag_type": "크로스백",
+        "material": "외피: 그레인 가죽(이탈리아 제작); 하드웨어: 글로시 팔라듐 마감",
+        "lining": "텍스타일",
+        "dimensions_cm": "20 (H) × 26 (L) × 11.7 (W)",
+        "weight_g": 680,
+        "strap": "탈착 및 조절 가능한 웨빙 스트랩(최소 86cm, 최대 139cm); 크로스바디·숄더·핸드백으로 착용",
+        "closure": "지퍼 메인 수납공간; 용량 조절용 사이드 버클 2개",
+        "water_resistance": "",
+        "warranty": "2년의 표준 보증기간",
+        "durability_claim": "",
+        "other_claims": "패딩 처리된 플랫 포켓; 탈착 및 커스터마이징 가능한 가죽 태그; 표면 그루브 패턴",
+        "stock": "재고 있음(품절 임박 표시)",
+        "price": 2300000,
+        "currency": "KRW",
+        "price_type": "판매가(한국 공식몰)",
+        "original_price": null,
+        "url": "https://www.rimowa.com/kr/ko/softbags/%ED%81%AC%EB%A1%9C%EC%8A%A4%EB%B0%94%EB%94%94-%EB%B0%B1-%EC%8A%A4%EB%AA%B0/52523008.html",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "deuter",
+        "name_ko": "도이터",
+        "origin_country": "독일",
+        "official_url": "https://www.deuter.com/us-en",
+        "history": {
+          "founded_year": 1898,
+          "founder": "Hans Deuter",
+          "founded_place": "Augsburg-Oberhausen, Bavaria, Germany",
+          "summary": "1898년 Hans Deuter가 아우크스부르크-오버하우젠에서 바이에른 왕립 우편국에 우편 가방과 우편 자루를 공급하며 시작했다. 이후 배낭·텐트·여행가방으로 넓혔고, 1938년 아이거 북벽 초등, 1953년 낭가파르바트 단독 초등 등 원정대 장비로 쓰였다. 1984년 등판이 몸에서 떨어진 메시 구조의 AIRCOMFORT 등판 시스템을 내놓았다. 2006년 Schwan Stabilo 그룹에 인수되었고, 본사는 Gersthofen에 있다.",
+          "timeline": [
+            {
+              "year": 1898,
+              "event": "Hans Deuter가 아우크스부르크-오버하우젠에서 창업, 바이에른 왕립 우편국에 우편 가방·자루 공급"
+            },
+            {
+              "year": 1919,
+              "event": "여행가방·가죽 제품으로 확장, 회사명을 Hans Deuter로 변경"
+            },
+            {
+              "year": 1934,
+              "event": "TAUERN 배낭이 낭가파르바트 원정에서 쓰임"
+            },
+            {
+              "year": 1938,
+              "event": "Anderl Heckmair가 deuter 배낭을 메고 아이거 북벽 초등"
+            },
+            {
+              "year": 1953,
+              "event": "Hermann Buhl이 TAUERN 배낭으로 낭가파르바트 단독 초등"
+            },
+            {
+              "year": 1959,
+              "event": "첫 여성 전용 배낭(여성용 TAUERN)"
+            },
+            {
+              "year": 1968,
+              "event": "첫 나일론 배낭 출시"
+            },
+            {
+              "year": 1984,
+              "event": "메시 등판 시스템 AIRCOMFORT 출시"
+            },
+            {
+              "year": 1990,
+              "event": "첫 자전거 배낭 BIKE 1 출시"
+            },
+            {
+              "year": 1991,
+              "event": "AIRSTRIPES 등판 시스템 개발, 생산을 제조 파트너 Duke(이후 베트남 공장)로 이전"
+            },
+            {
+              "year": 1999,
+              "event": "AIRCOMFORT 개선판을 적용한 FUTURA 시리즈 출시"
+            },
+            {
+              "year": 2006,
+              "event": "Schwan Stabilo 그룹이 인수"
+            },
+            {
+              "year": 2008,
+              "event": "bluesign® 시스템 파트너 가입"
+            },
+            {
+              "year": 2011,
+              "event": "Fair Wear Foundation 가입"
+            },
+            {
+              "year": 2020,
+              "event": "PFAS 사용 중단, 재활용 소재 UP 시리즈 출시"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "AIRCOMFORT",
+              "origin": "1984년 출시. 등에 닿지 않게 띄운 메시 등판 시스템"
+            },
+            {
+              "name": "AIRSTRIPES",
+              "origin": "1991년 개발된 등판 시스템. Giga 등 라이프스타일 백팩에 쓰임"
+            },
+            {
+              "name": "FUTURA",
+              "origin": "1999년 AIRCOMFORT 개선판과 함께 출시"
+            },
+            {
+              "name": "TAUERN",
+              "origin": "1934년 낭가파르바트 원정, 1953년 Hermann Buhl 단독 초등에 쓰인 배낭"
+            }
+          ],
+          "source_urls": [
+            "https://www.deuter.com/int-en/deuter/our-history/"
+          ],
+          "source_note": "공식 사이트 Our History 페이지 요약",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Giga (Lifestyle daypack)",
+        "sku": "3812321-1213",
+        "bag_type": "백팩",
+        "material": "300D PES Ripstop (recycled materials)",
+        "lining": "",
+        "dimensions_cm": "48 × 32 × 18 (L × W × D; 미국 몰 표기 19 × 13 × 7.1 inch)",
+        "weight_g": 980,
+        "strap": "Airstripes back system (ventilation channels, 3D mesh); removable waist belt; 2-way adjustable sternum strap; padded grab handles",
+        "closure": "",
+        "water_resistance": "Environmentally friendly DWR finish; made without PFAS (방수 등급 표기 없음)",
+        "warranty": "The deuter Promise - Free Lifetime Warranty",
+        "durability_claim": "Durable construction; tear-resistant fabric; padded, sturdy base",
+        "other_claims": "Volume 28 liters; recommended load 6.61-13 lbs (3-6 kg); laptop compartment up to 15 inch; organizer compartment; document compartment; stretch side pockets; inside valuables compartment; key clip",
+        "stock": "재고 있음",
+        "price": 100,
+        "currency": "USD",
+        "price_type": "판매가(미국 공식몰, Sales Tax 별도)",
+        "original_price": null,
+        "url": "https://www.deuter.com/us-en/shop/backpacks/p226972-lifestyle-daypack-giga",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "deuter",
+        "name_ko": "도이터",
+        "origin_country": "독일",
+        "official_url": "https://www.deuter.com/us-en",
+        "history": {
+          "founded_year": 1898,
+          "founder": "Hans Deuter",
+          "founded_place": "Augsburg-Oberhausen, Bavaria, Germany",
+          "summary": "1898년 Hans Deuter가 아우크스부르크-오버하우젠에서 바이에른 왕립 우편국에 우편 가방과 우편 자루를 공급하며 시작했다. 이후 배낭·텐트·여행가방으로 넓혔고, 1938년 아이거 북벽 초등, 1953년 낭가파르바트 단독 초등 등 원정대 장비로 쓰였다. 1984년 등판이 몸에서 떨어진 메시 구조의 AIRCOMFORT 등판 시스템을 내놓았다. 2006년 Schwan Stabilo 그룹에 인수되었고, 본사는 Gersthofen에 있다.",
+          "timeline": [
+            {
+              "year": 1898,
+              "event": "Hans Deuter가 아우크스부르크-오버하우젠에서 창업, 바이에른 왕립 우편국에 우편 가방·자루 공급"
+            },
+            {
+              "year": 1919,
+              "event": "여행가방·가죽 제품으로 확장, 회사명을 Hans Deuter로 변경"
+            },
+            {
+              "year": 1934,
+              "event": "TAUERN 배낭이 낭가파르바트 원정에서 쓰임"
+            },
+            {
+              "year": 1938,
+              "event": "Anderl Heckmair가 deuter 배낭을 메고 아이거 북벽 초등"
+            },
+            {
+              "year": 1953,
+              "event": "Hermann Buhl이 TAUERN 배낭으로 낭가파르바트 단독 초등"
+            },
+            {
+              "year": 1959,
+              "event": "첫 여성 전용 배낭(여성용 TAUERN)"
+            },
+            {
+              "year": 1968,
+              "event": "첫 나일론 배낭 출시"
+            },
+            {
+              "year": 1984,
+              "event": "메시 등판 시스템 AIRCOMFORT 출시"
+            },
+            {
+              "year": 1990,
+              "event": "첫 자전거 배낭 BIKE 1 출시"
+            },
+            {
+              "year": 1991,
+              "event": "AIRSTRIPES 등판 시스템 개발, 생산을 제조 파트너 Duke(이후 베트남 공장)로 이전"
+            },
+            {
+              "year": 1999,
+              "event": "AIRCOMFORT 개선판을 적용한 FUTURA 시리즈 출시"
+            },
+            {
+              "year": 2006,
+              "event": "Schwan Stabilo 그룹이 인수"
+            },
+            {
+              "year": 2008,
+              "event": "bluesign® 시스템 파트너 가입"
+            },
+            {
+              "year": 2011,
+              "event": "Fair Wear Foundation 가입"
+            },
+            {
+              "year": 2020,
+              "event": "PFAS 사용 중단, 재활용 소재 UP 시리즈 출시"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "AIRCOMFORT",
+              "origin": "1984년 출시. 등에 닿지 않게 띄운 메시 등판 시스템"
+            },
+            {
+              "name": "AIRSTRIPES",
+              "origin": "1991년 개발된 등판 시스템. Giga 등 라이프스타일 백팩에 쓰임"
+            },
+            {
+              "name": "FUTURA",
+              "origin": "1999년 AIRCOMFORT 개선판과 함께 출시"
+            },
+            {
+              "name": "TAUERN",
+              "origin": "1934년 낭가파르바트 원정, 1953년 Hermann Buhl 단독 초등에 쓰인 배낭"
+            }
+          ],
+          "source_urls": [
+            "https://www.deuter.com/int-en/deuter/our-history/"
+          ],
+          "source_note": "공식 사이트 Our History 페이지 요약",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Passway 2 (Hip bag / crossbody)",
+        "sku": "3900023 (black: 4046051149561)",
+        "bag_type": "크로스백",
+        "material": "300D recycled polyester (PES), bluesign-certified",
+        "lining": "",
+        "dimensions_cm": "17 × 28 × 7 (L × W × D)",
+        "weight_g": 190,
+        "strap": "Adjustable shoulder strap",
+        "closure": "Zipped front compartment (주 수납 여밈 표기 없음)",
+        "water_resistance": "",
+        "warranty": "Lifetime warranty",
+        "durability_claim": "",
+        "other_claims": "Volume 2 liters; recommended load 0.5-1 kg; key clip; padded tablet sleeve in the main compartment; Green Button certified; made without intentionally added PFAS",
+        "stock": "재고 있음(Black)",
+        "price": 50,
+        "currency": "USD",
+        "price_type": "판매가(미국 공식몰, 세금 별도)",
+        "original_price": null,
+        "url": "https://www.deuter.com/us-en/shop/bags/p827348-hip-bag-passway-2",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Jack Wolfskin",
+        "name_ko": "잭울프스킨",
+        "origin_country": "독일",
+        "official_url": "https://www.jack-wolfskin.com/en-gb",
+        "history": {
+          "founded_year": 1981,
+          "founder": "Ulrich Dausien",
+          "founded_place": "Frankfurt am Main, Germany (공식 미국 사이트 이야기 기준, 창립 도시 명시는 없음)",
+          "summary": "1970년대 후반 프랑크푸르트 벼룩시장에서 장사하던 경영학도 Ulrich Dausien이 'Hobbyt'라는 이름으로 아웃도어 용품을 팔기 시작했고, 이어 아웃도어 매장 'Sine'을 열었다. 1981년 자체 브랜드 Jack Wolfskin을 만들었다. 'Jack'은 『야성의 부름』 작가 Jack London에서, 'Wolfskin'은 보호의 상징으로 붙였다. 1983년 처음 발자국 로고가 제품에 붙었고, 1991년 통기형 ACS 배낭 등판 시스템을 내놓았다.",
+          "timeline": [
+            {
+              "year": "late 1970s",
+              "event": "Ulrich Dausien이 프랑크푸르트에서 'Hobbyt' 이름으로 배낭·텐트·침낭 판매, 이후 아웃도어 매장 'Sine' 개점"
+            },
+            {
+              "year": 1981,
+              "event": "Jack Wolfskin 브랜드 탄생, TEXAPORE 방수 제품과 5-in-1 Century 재킷 출시"
+            },
+            {
+              "year": 1983,
+              "event": "발자국(paw) 로고가 처음 제품에 사용"
+            },
+            {
+              "year": 1988,
+              "event": "POLARTEC 원단 도입"
+            },
+            {
+              "year": 1991,
+              "event": "통기형 ACS 배낭 등판 시스템 출시(현재 Crosstrail 시리즈로 이어짐), 미국 Johnson Outdoors가 인수"
+            },
+            {
+              "year": 1997,
+              "event": "Porsche 풍동 시험 후 'Real Tunnel' 텐트 기술 특허"
+            },
+            {
+              "year": 2010,
+              "event": "Fair Wear Foundation 가입"
+            },
+            {
+              "year": 2011,
+              "event": "bluesign® 시스템 파트너"
+            },
+            {
+              "year": 2012,
+              "event": "생산에서 PVC 사용 금지"
+            },
+            {
+              "year": 2014,
+              "event": "PACK AND GO! 컬렉션 출시, 중국·일본·북미 시장 진출"
+            },
+            {
+              "year": "2019-2020",
+              "event": "전 컬렉션에서 PFC 제거"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "ACS carrying system",
+              "origin": "1991년 통기형 배낭 등판 시스템. 현재 Crosstrail 시리즈로 이어짐"
+            },
+            {
+              "name": "TEXAPORE",
+              "origin": "1981년부터 쓴 방수 멤브레인, 개선판이 현재도 쓰임"
+            },
+            {
+              "name": "PACK AND GO!",
+              "origin": "2014년 출시 컬렉션"
+            },
+            {
+              "name": "Name origin",
+              "origin": "공식 40주년 자료: 캐나다 서부 원정 중 모닥불 옆에서 들린 늑대 울음에서 'Wolfskin', Jack London에서 'Jack'. 공식 미국 사이트: 알래스카 여행 중 곰의 습격 뒤 모닥불가에서 이름을 정함. 두 공식 자료의 일화가 다름"
+            }
+          ],
+          "source_urls": [
+            "https://jack-wolfskin.com/20210309-jack-wolfskin-marked-by-the-wilderness.html",
+            "https://us.jackwolfskin.com/the-pawprint/how-it-all-started"
+          ],
+          "source_note": "공식 40주년 보도자료와 공식 미국 사이트 이야기 페이지 요약",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "SIERRA Daypack with laptop compartment 32 L (Black)",
+        "sku": "A64018_6000",
+        "bag_type": "백팩",
+        "material": "100% recycled polyester (CROSSRIP 300D RE 4x4 fabric)",
+        "lining": "100% recycled polyester",
+        "dimensions_cm": "",
+        "weight_g": 850,
+        "strap": "SNUGGLE UP suspension system; padded straps; sternum strap; removable webbing waistbelt",
+        "closure": "",
+        "water_resistance": "",
+        "warranty": "",
+        "durability_claim": "durable but lightweight",
+        "other_claims": "Volume 32 litres; internal organizer; padded compartment for e-devices (15+10 inch); sleeves for laptop and devices; rear compartment; 2 front and 2 side pockets; bluesign bluepass",
+        "stock": "재고 있음",
+        "price": 110,
+        "currency": "GBP",
+        "price_type": "판매가(영국 공식몰)",
+        "original_price": null,
+        "url": "https://www.jack-wolfskin.com/en-gb/products/a64018_6000?variant=56836360831300",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Jack Wolfskin",
+        "name_ko": "잭울프스킨",
+        "origin_country": "독일",
+        "official_url": "https://www.jack-wolfskin.com/en-gb",
+        "history": {
+          "founded_year": 1981,
+          "founder": "Ulrich Dausien",
+          "founded_place": "Frankfurt am Main, Germany (공식 미국 사이트 이야기 기준, 창립 도시 명시는 없음)",
+          "summary": "1970년대 후반 프랑크푸르트 벼룩시장에서 장사하던 경영학도 Ulrich Dausien이 'Hobbyt'라는 이름으로 아웃도어 용품을 팔기 시작했고, 이어 아웃도어 매장 'Sine'을 열었다. 1981년 자체 브랜드 Jack Wolfskin을 만들었다. 'Jack'은 『야성의 부름』 작가 Jack London에서, 'Wolfskin'은 보호의 상징으로 붙였다. 1983년 처음 발자국 로고가 제품에 붙었고, 1991년 통기형 ACS 배낭 등판 시스템을 내놓았다.",
+          "timeline": [
+            {
+              "year": "late 1970s",
+              "event": "Ulrich Dausien이 프랑크푸르트에서 'Hobbyt' 이름으로 배낭·텐트·침낭 판매, 이후 아웃도어 매장 'Sine' 개점"
+            },
+            {
+              "year": 1981,
+              "event": "Jack Wolfskin 브랜드 탄생, TEXAPORE 방수 제품과 5-in-1 Century 재킷 출시"
+            },
+            {
+              "year": 1983,
+              "event": "발자국(paw) 로고가 처음 제품에 사용"
+            },
+            {
+              "year": 1988,
+              "event": "POLARTEC 원단 도입"
+            },
+            {
+              "year": 1991,
+              "event": "통기형 ACS 배낭 등판 시스템 출시(현재 Crosstrail 시리즈로 이어짐), 미국 Johnson Outdoors가 인수"
+            },
+            {
+              "year": 1997,
+              "event": "Porsche 풍동 시험 후 'Real Tunnel' 텐트 기술 특허"
+            },
+            {
+              "year": 2010,
+              "event": "Fair Wear Foundation 가입"
+            },
+            {
+              "year": 2011,
+              "event": "bluesign® 시스템 파트너"
+            },
+            {
+              "year": 2012,
+              "event": "생산에서 PVC 사용 금지"
+            },
+            {
+              "year": 2014,
+              "event": "PACK AND GO! 컬렉션 출시, 중국·일본·북미 시장 진출"
+            },
+            {
+              "year": "2019-2020",
+              "event": "전 컬렉션에서 PFC 제거"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "ACS carrying system",
+              "origin": "1991년 통기형 배낭 등판 시스템. 현재 Crosstrail 시리즈로 이어짐"
+            },
+            {
+              "name": "TEXAPORE",
+              "origin": "1981년부터 쓴 방수 멤브레인, 개선판이 현재도 쓰임"
+            },
+            {
+              "name": "PACK AND GO!",
+              "origin": "2014년 출시 컬렉션"
+            },
+            {
+              "name": "Name origin",
+              "origin": "공식 40주년 자료: 캐나다 서부 원정 중 모닥불 옆에서 들린 늑대 울음에서 'Wolfskin', Jack London에서 'Jack'. 공식 미국 사이트: 알래스카 여행 중 곰의 습격 뒤 모닥불가에서 이름을 정함. 두 공식 자료의 일화가 다름"
+            }
+          ],
+          "source_urls": [
+            "https://jack-wolfskin.com/20210309-jack-wolfskin-marked-by-the-wilderness.html",
+            "https://us.jackwolfskin.com/the-pawprint/how-it-all-started"
+          ],
+          "source_note": "공식 40주년 보도자료와 공식 미국 사이트 이야기 페이지 요약",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "ZOYA 8 Shoulder bag 8 L (Black)",
+        "sku": "A65733_6000",
+        "bag_type": "숄더",
+        "material": "100% recycled polyamide",
+        "lining": "100% recycled polyester",
+        "dimensions_cm": "",
+        "weight_g": 160,
+        "strap": "Adjustable shoulder strap",
+        "closure": "Secure zip on the main compartment",
+        "water_resistance": "",
+        "warranty": "",
+        "durability_claim": "",
+        "other_claims": "Volume 8 litres; flip bag; key hook; hidden zip pocket at the back; roomy main compartment; extra zip pocket inside",
+        "stock": "재고 있음",
+        "price": 40,
+        "currency": "GBP",
+        "price_type": "판매가(영국 공식몰)",
+        "original_price": null,
+        "url": "https://www.jack-wolfskin.com/en-gb/products/a65733_6000?variant=56836896948548",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "BAGGU",
+        "name_ko": "바쿠",
+        "origin_country": "미국",
+        "official_url": "https://baggu.com",
+        "history": {
+          "founded_year": 2007,
+          "founder": "미확인 (공식 사이트에 창립자 이름 없음)",
+          "founded_place": "San Francisco, USA (현재 스튜디오 위치 기준)",
+          "summary": "2007년 쓸모 있고 저렴하면서 보기 좋은 장바구니를 찾지 못한 창립자들이 직접 만들면서 시작했다. 첫 제품 Standard Baggu는 비닐 쇼핑백 구조를 본떠 가벼운 립스탑 나일론으로 만들었고, 일회용 비닐봉지의 2~3배를 담을 수 있게 했다. 공식 사이트는 원단 한 장으로 가방과 보관 파우치를 함께 만드는 등 자투리를 줄이는 설계와, 오래 쓰도록 소수의 핵심 소재에 집중하는 방침을 밝힌다. 2022년 봄 컬렉션부터 립스탑 나일론 제품을 100% 재활용 소재로 만든다.",
+          "timeline": [
+            {
+              "year": 2007,
+              "event": "재사용 장바구니 Standard Baggu로 창업"
+            },
+            {
+              "year": 2022,
+              "event": "봄 컬렉션부터 모든 립스탑 나일론 제품(대표 장바구니 포함)을 100% 재활용 소재로 생산"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Standard Baggu",
+              "origin": "2007년 첫 제품. 비닐 쇼핑백 구조를 본뜬 립스탑 나일론 장바구니, 원단 한 장으로 가방과 파우치를 함께 만듦. 공식 사이트 기준 지금도 가장 많이 팔리는 가방"
+            },
+            {
+              "name": "Crescent Bag",
+              "origin": "미확인"
+            },
+            {
+              "name": "Duck Bag",
+              "origin": "미확인 (Zip Duck Bag은 Duck Bag에 지퍼를 더한 개선판이라고만 소개)"
+            }
+          ],
+          "source_urls": [
+            "https://checkout.baggu.com/pages/about",
+            "https://baggu.com/design-and-materials"
+          ],
+          "source_note": "공식 About, Design and Materials 페이지 요약. 공식 사이트에 보증·수선 정책 없음",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Medium Nylon Crescent Bag (Fig)",
+        "sku": "",
+        "bag_type": "크로스백",
+        "material": "Recycled heavyweight nylon",
+        "lining": "Recycled ripstop nylon lining",
+        "dimensions_cm": "20.3 (H) × 34.9 (W) × 10.2 (L) (공식 표기 8\" H × 13.75\" W × 4\" L을 cm로 환산)",
+        "weight_g": null,
+        "strap": "47\" adjustable logo strap; wear over the shoulder or crossbody",
+        "closure": "",
+        "water_resistance": "",
+        "warranty": "",
+        "durability_claim": "",
+        "other_claims": "Two interior pockets; internal black logo key leash & metal carabiner; machine washable",
+        "stock": "재고 있음",
+        "price": 56,
+        "currency": "USD",
+        "price_type": "판매가(미국 공식몰, 세금 별도 여부 표기 없음)",
+        "original_price": null,
+        "url": "https://baggu.com/products/medium-nylon-crescent-bag-fig",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "BAGGU",
+        "name_ko": "바쿠",
+        "origin_country": "미국",
+        "official_url": "https://baggu.com",
+        "history": {
+          "founded_year": 2007,
+          "founder": "미확인 (공식 사이트에 창립자 이름 없음)",
+          "founded_place": "San Francisco, USA (현재 스튜디오 위치 기준)",
+          "summary": "2007년 쓸모 있고 저렴하면서 보기 좋은 장바구니를 찾지 못한 창립자들이 직접 만들면서 시작했다. 첫 제품 Standard Baggu는 비닐 쇼핑백 구조를 본떠 가벼운 립스탑 나일론으로 만들었고, 일회용 비닐봉지의 2~3배를 담을 수 있게 했다. 공식 사이트는 원단 한 장으로 가방과 보관 파우치를 함께 만드는 등 자투리를 줄이는 설계와, 오래 쓰도록 소수의 핵심 소재에 집중하는 방침을 밝힌다. 2022년 봄 컬렉션부터 립스탑 나일론 제품을 100% 재활용 소재로 만든다.",
+          "timeline": [
+            {
+              "year": 2007,
+              "event": "재사용 장바구니 Standard Baggu로 창업"
+            },
+            {
+              "year": 2022,
+              "event": "봄 컬렉션부터 모든 립스탑 나일론 제품(대표 장바구니 포함)을 100% 재활용 소재로 생산"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Standard Baggu",
+              "origin": "2007년 첫 제품. 비닐 쇼핑백 구조를 본뜬 립스탑 나일론 장바구니, 원단 한 장으로 가방과 파우치를 함께 만듦. 공식 사이트 기준 지금도 가장 많이 팔리는 가방"
+            },
+            {
+              "name": "Crescent Bag",
+              "origin": "미확인"
+            },
+            {
+              "name": "Duck Bag",
+              "origin": "미확인 (Zip Duck Bag은 Duck Bag에 지퍼를 더한 개선판이라고만 소개)"
+            }
+          ],
+          "source_urls": [
+            "https://checkout.baggu.com/pages/about",
+            "https://baggu.com/design-and-materials"
+          ],
+          "source_note": "공식 About, Design and Materials 페이지 요약. 공식 사이트에 보증·수선 정책 없음",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Zip Duck Bag (Trafalgar Square Piet Mondrian, BAGGU MoMA)",
+        "sku": "",
+        "bag_type": "토트",
+        "material": "16 oz recycled cotton canvas",
+        "lining": "",
+        "dimensions_cm": "40.0 (H) × 27.9 (W) × 12.1 (L) (공식 표기 15.75\" H × 11\" W × 4.75\" L을 cm로 환산)",
+        "weight_g": null,
+        "strap": "40\" adjustable strap with top carry handles, 20\" max strap drop",
+        "closure": "Zip top closure",
+        "water_resistance": "",
+        "warranty": "",
+        "durability_claim": "durable taped seams",
+        "other_claims": "Fits a 15\" MacBook; interior patch pocket; machine washable; BAGGU x MoMA artwork collaboration",
+        "stock": "재고 있음",
+        "price": 46,
+        "currency": "USD",
+        "price_type": "판매가(미국 공식몰, 세금 별도 여부 표기 없음)",
+        "original_price": null,
+        "url": "https://baggu.com/products/zip-duck-bag-trafalgar-square-piet-mondrian",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Coach",
+        "name_ko": "코치",
+        "origin_country": "미국",
+        "official_url": "https://korea.coach.com",
+        "history": {
+          "founded_year": 1941,
+          "founder": "뉴욕의 가죽 장인 여섯 명 (이후 Lillian Cahn, Miles Cahn 부부의 비전으로 성장)",
+          "founded_place": "New York, USA",
+          "summary": "1941년 뉴욕의 가죽 장인 여섯 명이 모여 가족 운영 가죽 공방으로 시작했고, 미국을 대표하는 레더 하우스를 꿈꾼 릴리안·마일스 칸 부부의 비전 아래 성장했다. 1962년 보니 캐신을 첫 수석 디자이너로 영입했고 이후 매디슨 애비뉴에 첫 매장을 열었다. 2013년 스튜어트 베버스가 크리에이티브 디렉터로 합류했다. 공식 사이트는 제품을 오래 쓰도록 만든다는 방침과 '버리지 말고, 수선하세요'라는 매장 수선 서비스를 소개한다.",
+          "timeline": [
+            {
+              "year": 1941,
+              "event": "뉴욕의 가죽 장인 여섯 명이 가족 운영 가죽 공방으로 설립"
+            },
+            {
+              "year": 1962,
+              "event": "마일스 칸이 보니 캐신을 초대 수석 디자이너로 영입"
+            },
+            {
+              "year": "미확인",
+              "event": "매디슨 애비뉴에 첫 매장 개점"
+            },
+            {
+              "year": 2013,
+              "event": "스튜어트 베버스 크리에이티브 디렉터 합류"
+            },
+            {
+              "year": 2017,
+              "event": "스튜어트 베버스가 CFDA 올해의 액세서리 디자이너상, AAFA 올해의 디자이너상 수상"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Tabby",
+              "origin": "공식 제품 설명: 1970년대 코치 아카이브 디자인을 모던하게 풀어낸 숄더백"
+            },
+            {
+              "name": "Brooklyn",
+              "origin": "미확인 (공식 미국 사이트에 '뉴욕 애티튜드의 미니멀 실루엣'이라는 소개만 있음)"
+            },
+            {
+              "name": "Coach Create",
+              "origin": "출시 연도 미확인. 장인이 리벳·장식·디지털 프린트로 맞춤 제작하는 서비스"
+            }
+          ],
+          "source_urls": [
+            "https://korea.coach.com/coach-story.html",
+            "https://korea.coach.com/support/product-repair",
+            "https://korea.coach.com/products/tabby-shoulder-bag-26/CCX04.html"
+          ],
+          "source_note": "공식 한국 사이트 코치 스토리 페이지 요약",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "태비 숄더 백 26 (Tabby Shoulder Bag 26) 브라스/메이플",
+        "sku": "CCX04 B4MPL",
+        "bag_type": "숄더",
+        "material": "내추럴 그레인 가죽, 소가죽 100%",
+        "lining": "가죽 안감",
+        "dimensions_cm": "길이 25.4 × 높이 13.97 × 너비 6.99",
+        "weight_g": null,
+        "strap": "탈부착 가능한 짧은 스트랩(드롭 24.1cm); 탈부착 가능한 긴 스트랩(숄더 또는 크로스바디 착용 시 드롭 54.6cm)",
+        "closure": "스냅 잠금",
+        "water_resistance": "COACH 제품은 방수 및 방오처리되어 있지만 수분이나 오염을 완벽하게 차단할 수 없습니다. (공식몰 유의사항)",
+        "warranty": "보증 기간 표기 없음. 공식몰 수선 안내: 가까운 코치 매장으로 제품을 가져오면 수선 접수",
+        "durability_claim": "",
+        "other_claims": "외부 지퍼 포켓; 내부 스냅 포켓, 다용도 포켓; 1970년대 코치 아카이브 디자인; 제조국 캄보디아; 제조년월 2026.09",
+        "stock": "재고 있음",
+        "price": 790000,
+        "currency": "KRW",
+        "price_type": "판매가(한국 공식몰)",
+        "original_price": null,
+        "url": "https://korea.coach.com/products/tabby-shoulder-bag-26/CCX04.html",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Coach",
+        "name_ko": "코치",
+        "origin_country": "미국",
+        "official_url": "https://korea.coach.com",
+        "history": {
+          "founded_year": 1941,
+          "founder": "뉴욕의 가죽 장인 여섯 명 (이후 Lillian Cahn, Miles Cahn 부부의 비전으로 성장)",
+          "founded_place": "New York, USA",
+          "summary": "1941년 뉴욕의 가죽 장인 여섯 명이 모여 가족 운영 가죽 공방으로 시작했고, 미국을 대표하는 레더 하우스를 꿈꾼 릴리안·마일스 칸 부부의 비전 아래 성장했다. 1962년 보니 캐신을 첫 수석 디자이너로 영입했고 이후 매디슨 애비뉴에 첫 매장을 열었다. 2013년 스튜어트 베버스가 크리에이티브 디렉터로 합류했다. 공식 사이트는 제품을 오래 쓰도록 만든다는 방침과 '버리지 말고, 수선하세요'라는 매장 수선 서비스를 소개한다.",
+          "timeline": [
+            {
+              "year": 1941,
+              "event": "뉴욕의 가죽 장인 여섯 명이 가족 운영 가죽 공방으로 설립"
+            },
+            {
+              "year": 1962,
+              "event": "마일스 칸이 보니 캐신을 초대 수석 디자이너로 영입"
+            },
+            {
+              "year": "미확인",
+              "event": "매디슨 애비뉴에 첫 매장 개점"
+            },
+            {
+              "year": 2013,
+              "event": "스튜어트 베버스 크리에이티브 디렉터 합류"
+            },
+            {
+              "year": 2017,
+              "event": "스튜어트 베버스가 CFDA 올해의 액세서리 디자이너상, AAFA 올해의 디자이너상 수상"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Tabby",
+              "origin": "공식 제품 설명: 1970년대 코치 아카이브 디자인을 모던하게 풀어낸 숄더백"
+            },
+            {
+              "name": "Brooklyn",
+              "origin": "미확인 (공식 미국 사이트에 '뉴욕 애티튜드의 미니멀 실루엣'이라는 소개만 있음)"
+            },
+            {
+              "name": "Coach Create",
+              "origin": "출시 연도 미확인. 장인이 리벳·장식·디지털 프린트로 맞춤 제작하는 서비스"
+            }
+          ],
+          "source_urls": [
+            "https://korea.coach.com/coach-story.html",
+            "https://korea.coach.com/support/product-repair",
+            "https://korea.coach.com/products/tabby-shoulder-bag-26/CCX04.html"
+          ],
+          "source_note": "공식 한국 사이트 코치 스토리 페이지 요약",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "리지우드 백팩 31 (Ridgewood Backpack 31) 블랙",
+        "sku": "CFN76 BLK",
+        "bag_type": "백팩",
+        "material": "글레이즈드 그레인 가죽",
+        "lining": "재생 폴리에스터 안감",
+        "dimensions_cm": "길이 30.48 × 높이 40.01 × 너비 13.97",
+        "weight_g": null,
+        "strap": "조절 가능한 숄더 스트랩; 탑 핸들 드롭 8.3cm",
+        "closure": "지퍼 잠금장치",
+        "water_resistance": "COACH 제품은 방수 및 방오처리되어 있지만 수분이나 오염을 완벽하게 차단할 수 없습니다. (공식몰 유의사항)",
+        "warranty": "보증 기간 표기 없음. 공식몰 수선 안내: 가까운 코치 매장으로 제품을 가져오면 수선 접수",
+        "durability_claim": "",
+        "other_claims": "외부 지퍼 포켓; 내부 지퍼 포켓, 휴대폰 포켓, 다용도 포켓; 제조국 필리핀; 제조년월 2026.07",
+        "stock": "재고 있음",
+        "price": 720000,
+        "currency": "KRW",
+        "price_type": "판매가(한국 공식몰)",
+        "original_price": null,
+        "url": "https://korea.coach.com/products/ridgewood-backpack-31/CFN76.html",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Filson",
+        "name_ko": "필슨",
+        "origin_country": "미국",
+        "official_url": "https://www.filson.com",
+        "history": {
+          "founded_year": 1897,
+          "founder": "Clinton C. Filson (C.C. Filson)",
+          "founded_place": "Seattle (First Avenue), Washington, USA",
+          "summary": "1897년 알래스카 골드러시 때 Clinton C. Filson이 시애틀 First Avenue에 상점을 열고 탐광자와 탐험가에게 혹독한 날씨를 견딜 의류와 장비를 공급하며 시작했다. 품질 보증으로 이름을 얻었고, 1914년 Cruising Shirt 특허를 받았다. 미국 산림청이 Filson 재킷을 공식 복장으로 채택했다. 1980~90년대 Rugged Twill과 Bridle Leather로 만든 가방·러기지를 내놓으며 제품군을 넓혔다. 본사는 시애틀이며, 모든 제품에 제품 수명 동안의 보증(Unfailing Guarantee)을 내건다.",
+          "timeline": [
+            {
+              "year": 1850,
+              "event": "Clinton Clarence Filson 오하이오주 출생"
+            },
+            {
+              "year": 1890,
+              "event": "워싱턴주로 이주, 1891년 Kirkland에 잡화점 개점"
+            },
+            {
+              "year": 1897,
+              "event": "골드러시 탐광자를 위해 시애틀 First Avenue에 Filson 상점 개점"
+            },
+            {
+              "year": 1914,
+              "event": "Filson Cruising Shirt 미국 특허(#1088891)"
+            },
+            {
+              "year": 1945,
+              "event": "미국 산림청이 맞춤 Filson 재킷을 공식 복장으로 채택"
+            },
+            {
+              "year": 1991,
+              "event": "산업용 Rugged Twill과 Bridle Leather로 만든 가방·러기지 출시"
+            },
+            {
+              "year": 2006,
+              "event": "시애틀 밖 첫 매장(덴버) 개점, 2년 뒤 포틀랜드"
+            },
+            {
+              "year": 2013,
+              "event": "역사적 건물 Star Manufacturing을 본사·플래그십 스토어로 개조"
+            },
+            {
+              "year": 2021,
+              "event": "Seattle Kraken 하키팀 첫 시즌 후원"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Rugged Twill 가방·러기지",
+              "origin": "1991년(공식 연표 탭 기준). 산업용 Rugged Twill과 Bridle Leather로 제작, 1980~90년대 제품군 확장의 핵심"
+            },
+            {
+              "name": "Tin Cloth",
+              "origin": "왁스를 먹인 면 캔버스. 공식 표기: 태평양 북서부의 산림 작업자·사냥꾼을 한 세기 넘게 지켜 온 원조 소재, 촘촘한 직조로 가시·덤불·마모에 강함"
+            },
+            {
+              "name": "Cruiser",
+              "origin": "1914년 특허. 벌목 전 숲을 조사하는 timber cruiser용 상의"
+            }
+          ],
+          "source_urls": [
+            "https://www.filson.com/pages/about-us",
+            "https://www.filson.com/pages/unfailing-guarantee"
+          ],
+          "source_note": "공식 About Us(Our History 탭) 페이지 요약. 연도는 탭 제목과 본문 순서를 맞춰 기록",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Tin Cloth Zipper Tote Bag (Otter Green)",
+        "sku": "F2020297428-1-OtrGrn-OS-VNM",
+        "bag_type": "토트",
+        "material": "14-oz. 100% cotton oil finish Tin Cloth + 10-oz. cotton canvas + Bridle Leather + brass",
+        "lining": "nylon",
+        "dimensions_cm": "36.8 (L) × 15.2 (W) × 34.3 (H) (공식 표기 14.5\"L x 6\"W x 13.5\"H를 cm로 환산)",
+        "weight_g": null,
+        "strap": "Cotton-webbing handles long enough for shoulder or hand carry",
+        "closure": "Heavy-duty metal main zipper",
+        "water_resistance": "An all-purpose, water-resistant tote bag; Tin Cloth for increased water resistance; rewax as needed to maintain maximum water resistance",
+        "warranty": "Limited Lifetime Guarantee (Filson guarantees every item for the lifetime of the item against failure of materials, workmanship, craftsmanship, and manufacturer's defects; normal wear and tear not covered)",
+        "durability_claim": "Tin Cloth is a highly durable waxed-cotton canvas; tight weave that turns back thorns, brush and abrasion; metal main zipper for lasting service",
+        "other_claims": "Capacity 25L; exterior stow pockets; Imported",
+        "stock": "재고 있음(Only a few left)",
+        "price": 199,
+        "currency": "USD",
+        "price_type": "판매가(미국 공식몰, 세금 별도 표기 없음)",
+        "original_price": null,
+        "url": "https://www.filson.com/products/tin-cloth-zipper-tote-bag-otter-green-1",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Filson",
+        "name_ko": "필슨",
+        "origin_country": "미국",
+        "official_url": "https://www.filson.com",
+        "history": {
+          "founded_year": 1897,
+          "founder": "Clinton C. Filson (C.C. Filson)",
+          "founded_place": "Seattle (First Avenue), Washington, USA",
+          "summary": "1897년 알래스카 골드러시 때 Clinton C. Filson이 시애틀 First Avenue에 상점을 열고 탐광자와 탐험가에게 혹독한 날씨를 견딜 의류와 장비를 공급하며 시작했다. 품질 보증으로 이름을 얻었고, 1914년 Cruising Shirt 특허를 받았다. 미국 산림청이 Filson 재킷을 공식 복장으로 채택했다. 1980~90년대 Rugged Twill과 Bridle Leather로 만든 가방·러기지를 내놓으며 제품군을 넓혔다. 본사는 시애틀이며, 모든 제품에 제품 수명 동안의 보증(Unfailing Guarantee)을 내건다.",
+          "timeline": [
+            {
+              "year": 1850,
+              "event": "Clinton Clarence Filson 오하이오주 출생"
+            },
+            {
+              "year": 1890,
+              "event": "워싱턴주로 이주, 1891년 Kirkland에 잡화점 개점"
+            },
+            {
+              "year": 1897,
+              "event": "골드러시 탐광자를 위해 시애틀 First Avenue에 Filson 상점 개점"
+            },
+            {
+              "year": 1914,
+              "event": "Filson Cruising Shirt 미국 특허(#1088891)"
+            },
+            {
+              "year": 1945,
+              "event": "미국 산림청이 맞춤 Filson 재킷을 공식 복장으로 채택"
+            },
+            {
+              "year": 1991,
+              "event": "산업용 Rugged Twill과 Bridle Leather로 만든 가방·러기지 출시"
+            },
+            {
+              "year": 2006,
+              "event": "시애틀 밖 첫 매장(덴버) 개점, 2년 뒤 포틀랜드"
+            },
+            {
+              "year": 2013,
+              "event": "역사적 건물 Star Manufacturing을 본사·플래그십 스토어로 개조"
+            },
+            {
+              "year": 2021,
+              "event": "Seattle Kraken 하키팀 첫 시즌 후원"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Rugged Twill 가방·러기지",
+              "origin": "1991년(공식 연표 탭 기준). 산업용 Rugged Twill과 Bridle Leather로 제작, 1980~90년대 제품군 확장의 핵심"
+            },
+            {
+              "name": "Tin Cloth",
+              "origin": "왁스를 먹인 면 캔버스. 공식 표기: 태평양 북서부의 산림 작업자·사냥꾼을 한 세기 넘게 지켜 온 원조 소재, 촘촘한 직조로 가시·덤불·마모에 강함"
+            },
+            {
+              "name": "Cruiser",
+              "origin": "1914년 특허. 벌목 전 숲을 조사하는 timber cruiser용 상의"
+            }
+          ],
+          "source_urls": [
+            "https://www.filson.com/pages/about-us",
+            "https://www.filson.com/pages/unfailing-guarantee"
+          ],
+          "source_note": "공식 About Us(Our History 탭) 페이지 요약. 연도는 탭 제목과 본문 순서를 맞춰 기록",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Dryden Backpack (Otter Green)",
+        "sku": "F2020295178-1-OtrGrn-OS-VNM",
+        "bag_type": "백팩",
+        "material": "9-oz. 1000D nylon + Bridle Leather + nylon webbing",
+        "lining": "nylon lining",
+        "dimensions_cm": "45.7 (H) × 33.0 × 17.8 (D) (공식 표기 18\"H x 13\" x 7\"D를 cm로 환산)",
+        "weight_g": null,
+        "strap": "Ergonomically contoured shoulder straps",
+        "closure": "Heavy-duty coil zippers",
+        "water_resistance": "weather-resistant 1000D nylon",
+        "warranty": "Limited Lifetime Guarantee (Filson guarantees every item for the lifetime of the item against failure of materials, workmanship, craftsmanship, and manufacturer's defects; normal wear and tear not covered)",
+        "durability_claim": "Made to withstand the abuse of travel and daily use; 1000D nylon withstands long-term abrasion; same weave pattern as ballistic nylon, outstanding resistance to tears and punctures; double-layer reinforced bottom",
+        "other_claims": "Capacity 26L; carry-on compliant; zippered rear panel with padded pocket for laptops up to 15\"; Imported",
+        "stock": "재고 있음",
+        "price": 279,
+        "currency": "USD",
+        "price_type": "판매가(미국 공식몰, 세금 별도 표기 없음)",
+        "original_price": null,
+        "url": "https://www.filson.com/products/dryden-backpack-otter-green-1",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "kate spade new york",
+        "name_ko": "케이트 스페이드",
+        "origin_country": "미국",
+        "official_url": "https://www.katespade.com",
+        "history": {
+          "founded_year": 1993,
+          "founder": "Kate Brosnahan Spade",
+          "founded_place": "미확인 (공식 사이트에 도시 명시 없음, '자신의 아파트에서 작업'이라고만 소개)",
+          "summary": "Mademoiselle 잡지의 액세서리 에디터였던 Kate Brosnahan Spade가 원하던 세련되고 실용적인 핸드백을 찾지 못해 아파트에서 직접 디자인하면서 시작했다. 판지로 샘플을 만들었고, 1993년 'Sam'이라는 가방을 여섯 가지 버전으로 내놓으며 브랜드를 출시했다. 현재 Tapestry 그룹 소속이다.",
+          "timeline": [
+            {
+              "year": 1993,
+              "event": "Sam 핸드백 여섯 가지 버전으로 브랜드 출시"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Sam",
+              "origin": "1993년 첫 제품. 판지로 샘플을 만든 뒤 여섯 가지 버전으로 출시"
+            },
+            {
+              "name": "Duo",
+              "origin": "출시 연도 미확인. 공식 제품 설명: 크로스바디·숄더·벨트백·클러치로 쓰는 시즌 대표 컨버터블 백"
+            },
+            {
+              "name": "Dash",
+              "origin": "미확인 (공식 제품 설명: 가벼운 나일론 토트)"
+            }
+          ],
+          "source_urls": [
+            "https://katespade.com.au/who-we-are-ksny.html"
+          ],
+          "source_note": "공식 호주 사이트 Who We Are 페이지 요약. 미국 공식몰 소개 페이지는 찾지 못함",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Duo Crossbody Bag (Red Jam)",
+        "sku": "KM218",
+        "bag_type": "크로스백",
+        "material": "Pebbled leather",
+        "lining": "Fabric lining",
+        "dimensions_cm": "26.4 (L) × 21.6 (H) × 7.1 (W) (공식 표기 Length 10.4\" Height 8.5\" Width 2.8\"를 cm로 환산)",
+        "weight_g": null,
+        "strap": "Belt bag strap 34\"-42\"; detachable, adjustable crossbody strap with 22.5\" drop; can be worn as a crossbody bag, shoulder bag, belt bag, or clutch",
+        "closure": "Zipper closure",
+        "water_resistance": "",
+        "warranty": "",
+        "durability_claim": "",
+        "other_claims": "Interior slip pocket; detachable mini pouch (fits credit cards, AirPods case); fits most large phones; gold or silver hardware by color; Imported",
+        "stock": "재고 있음",
+        "price": 298,
+        "currency": "USD",
+        "price_type": "판매가(미국 공식몰, 세금 별도 표기 없음)",
+        "original_price": null,
+        "url": "https://www.katespade.com/products/duo-crossbody-bag/KM218.html",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "kate spade new york",
+        "name_ko": "케이트 스페이드",
+        "origin_country": "미국",
+        "official_url": "https://www.katespade.com",
+        "history": {
+          "founded_year": 1993,
+          "founder": "Kate Brosnahan Spade",
+          "founded_place": "미확인 (공식 사이트에 도시 명시 없음, '자신의 아파트에서 작업'이라고만 소개)",
+          "summary": "Mademoiselle 잡지의 액세서리 에디터였던 Kate Brosnahan Spade가 원하던 세련되고 실용적인 핸드백을 찾지 못해 아파트에서 직접 디자인하면서 시작했다. 판지로 샘플을 만들었고, 1993년 'Sam'이라는 가방을 여섯 가지 버전으로 내놓으며 브랜드를 출시했다. 현재 Tapestry 그룹 소속이다.",
+          "timeline": [
+            {
+              "year": 1993,
+              "event": "Sam 핸드백 여섯 가지 버전으로 브랜드 출시"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Sam",
+              "origin": "1993년 첫 제품. 판지로 샘플을 만든 뒤 여섯 가지 버전으로 출시"
+            },
+            {
+              "name": "Duo",
+              "origin": "출시 연도 미확인. 공식 제품 설명: 크로스바디·숄더·벨트백·클러치로 쓰는 시즌 대표 컨버터블 백"
+            },
+            {
+              "name": "Dash",
+              "origin": "미확인 (공식 제품 설명: 가벼운 나일론 토트)"
+            }
+          ],
+          "source_urls": [
+            "https://katespade.com.au/who-we-are-ksny.html"
+          ],
+          "source_note": "공식 호주 사이트 Who We Are 페이지 요약. 미국 공식몰 소개 페이지는 찾지 못함",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Dash Nylon Tote Bag (Black)",
+        "sku": "KO628",
+        "bag_type": "토트",
+        "material": "Nylon",
+        "lining": "100% recycled fabric",
+        "dimensions_cm": "37.8 (L) × 22.9 (H) × 15.7 (W) (공식 표기 Length 14.9\" Height 9\" Width 6.2\"를 cm로 환산)",
+        "weight_g": null,
+        "strap": "Handle drop 5\"; detachable, adjustable crossbody strap with a 20\" drop",
+        "closure": "Zip closure",
+        "water_resistance": "",
+        "warranty": "",
+        "durability_claim": "lightweight Dash nylon tote holds up to whatever the week throws at it (에디터 노트)",
+        "other_claims": "Exterior 1 slip pocket and 1 zip pocket; interior drop-in pouch with 1 zip and 1 slip pocket; fits most large phones, large wallets, iPad, 15\" laptop; silver hardware; Imported",
+        "stock": "재고 있음",
+        "price": 198,
+        "currency": "USD",
+        "price_type": "판매가(미국 공식몰, 세금 별도 표기 없음)",
+        "original_price": null,
+        "url": "https://www.katespade.com/products/dash-nylon-tote-bag/KO628.html",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "LOEWE",
+        "name_ko": "로에베",
+        "origin_country": "스페인",
+        "official_url": "https://www.loewe.com/int/ko/home",
+        "history": {
+          "founded_year": 1846,
+          "founder": "Calle Lobo의 가죽 공방(1846); 1872년 Enrique Loewe Roessberg가 인수해 이름을 붙임",
+          "founded_place": "Calle Lobo, Madrid, Spain",
+          "summary": "1846년 마드리드 Calle Lobo의 작은 가죽 공방에서 시작했다. 1872년 독일 상인 Enrique Loewe Roessberg가 공방을 인수해 자신의 이름을 붙였고, 그래서 '독일 이름에 스페인식 발음(로-웨-베)'을 가진 스페인 하우스가 되었다. 공식 사이트는 장인 기술을 이어 오며 재해석하는 것을 브랜드의 중심으로 소개하고, 매년 LOEWE FOUNDATION Craft Prize를 연다.",
+          "timeline": [
+            {
+              "year": 1846,
+              "event": "마드리드 Calle Lobo의 작은 가죽 공방으로 시작"
+            },
+            {
+              "year": 1872,
+              "event": "독일 상인 Enrique Loewe Roessberg가 공방을 인수하고 LOEWE라는 이름을 붙임"
+            },
+            {
+              "year": 2025,
+              "event": "Jack McCollough와 Lazaro Hernandez가 전 컬렉션 크리에이티브 디렉터로 취임"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Puzzle Fold",
+              "origin": "출시 연도 미확인. 공식 제품 설명: 퍼즐 백의 기하학적 구조를 완전히 평평하게 접을 수 있게 만든 가벼운 여행용 토트"
+            },
+            {
+              "name": "Flamenco",
+              "origin": "출시 연도 미확인. 공식 제품 설명: 시그니처 매듭 장식이 특징인 라인, Flamenco Flap은 이 라인의 새 백"
+            },
+            {
+              "name": "Puzzle",
+              "origin": "미확인 (공식 사이트 페이지에서 출시 연도·디자이너 설명을 확인하지 못함)"
+            }
+          ],
+          "source_urls": [
+            "https://www.loewe.com/eur/en/stories/welcome-to-loewe.html",
+            "https://www.loewe.com/jap/en/stories/welcome-to-loewe.html"
+          ],
+          "source_note": "공식 사이트 Welcome to LOEWE 페이지 요약. 왕실 납품, LVMH 인수 등 다른 연도는 공식 페이지에서 확인하지 못해 넣지 않음",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "미니 퍼즐 폴드 토트 - 샤이니 카프스킨 (블랙)",
+        "sku": "A657V25X01",
+        "bag_type": "토트",
+        "material": "샤이니 카프 (주요 소재)",
+        "lining": "스웨이드 안감",
+        "dimensions_cm": "높이 20 × 폭 16.5 × 깊이 9.5",
+        "weight_g": 200,
+        "strap": "탈착 및 조절 가능한 스트랩(스트랩 길이 99-114cm / 48-55cm), 핸들 길이 14cm; 숄더 백, 크로스 백 또는 핸드 백으로 연출 가능",
+        "closure": "",
+        "water_resistance": "",
+        "warranty": "",
+        "durability_claim": "",
+        "other_claims": "가벼운 기하학적 구조, 완전히 평평하게 접을 수 있어 여행용으로 설계; 로에베 엠보싱 골드 또는 실버; 제조국 스페인",
+        "stock": "재고 있음",
+        "price": 2600000,
+        "currency": "KRW",
+        "price_type": "판매가(로에베 인터내셔널 한국어 사이트, '현지 통화가 적용됩니다' 표기)",
+        "original_price": null,
+        "url": "https://www.loewe.com/int/ko/%EC%97%AC%EC%84%B1/%EB%B0%B1/%ED%8D%BC%EC%A6%90/%EB%AF%B8%EB%8B%88-%ED%8D%BC%EC%A6%90-%ED%8F%B4%EB%93%9C-%ED%86%A0%ED%8A%B8---%EC%83%A4%EC%9D%B4%EB%8B%88-%EC%B9%B4%ED%94%84%EC%8A%A4%ED%82%A8/A657V25X01-1100.html",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "LOEWE",
+        "name_ko": "로에베",
+        "origin_country": "스페인",
+        "official_url": "https://www.loewe.com/int/ko/home",
+        "history": {
+          "founded_year": 1846,
+          "founder": "Calle Lobo의 가죽 공방(1846); 1872년 Enrique Loewe Roessberg가 인수해 이름을 붙임",
+          "founded_place": "Calle Lobo, Madrid, Spain",
+          "summary": "1846년 마드리드 Calle Lobo의 작은 가죽 공방에서 시작했다. 1872년 독일 상인 Enrique Loewe Roessberg가 공방을 인수해 자신의 이름을 붙였고, 그래서 '독일 이름에 스페인식 발음(로-웨-베)'을 가진 스페인 하우스가 되었다. 공식 사이트는 장인 기술을 이어 오며 재해석하는 것을 브랜드의 중심으로 소개하고, 매년 LOEWE FOUNDATION Craft Prize를 연다.",
+          "timeline": [
+            {
+              "year": 1846,
+              "event": "마드리드 Calle Lobo의 작은 가죽 공방으로 시작"
+            },
+            {
+              "year": 1872,
+              "event": "독일 상인 Enrique Loewe Roessberg가 공방을 인수하고 LOEWE라는 이름을 붙임"
+            },
+            {
+              "year": 2025,
+              "event": "Jack McCollough와 Lazaro Hernandez가 전 컬렉션 크리에이티브 디렉터로 취임"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "Puzzle Fold",
+              "origin": "출시 연도 미확인. 공식 제품 설명: 퍼즐 백의 기하학적 구조를 완전히 평평하게 접을 수 있게 만든 가벼운 여행용 토트"
+            },
+            {
+              "name": "Flamenco",
+              "origin": "출시 연도 미확인. 공식 제품 설명: 시그니처 매듭 장식이 특징인 라인, Flamenco Flap은 이 라인의 새 백"
+            },
+            {
+              "name": "Puzzle",
+              "origin": "미확인 (공식 사이트 페이지에서 출시 연도·디자이너 설명을 확인하지 못함)"
+            }
+          ],
+          "source_urls": [
+            "https://www.loewe.com/eur/en/stories/welcome-to-loewe.html",
+            "https://www.loewe.com/jap/en/stories/welcome-to-loewe.html"
+          ],
+          "source_note": "공식 사이트 Welcome to LOEWE 페이지 요약. 왕실 납품, LVMH 인수 등 다른 연도는 공식 페이지에서 확인하지 못해 넣지 않음",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "스몰 플라멩코 플랩 백 - 나파 카프스킨 (블랙)",
+        "sku": "A411065X01",
+        "bag_type": "숄더",
+        "material": "나파 카프 (주요 소재)",
+        "lining": "헤링본 코튼 캔버스 안감",
+        "dimensions_cm": "높이 16.5 × 폭 27 × 깊이 9",
+        "weight_g": null,
+        "strap": "탈착 가능한 긴 숄더 핸들, 탈착 가능한 가죽 스트랩(스트랩 길이 70 / 116cm, 27 / 53cm), 핸들 길이 30cm; 숄더 백, 크로스 백 또는 핸드 백으로 연출 가능",
+        "closure": "마그네틱 잠금장치",
+        "water_resistance": "",
+        "warranty": "",
+        "durability_claim": "",
+        "other_claims": "시그니처 매듭을 인터로킹 메탈 장식으로 재해석, 매듭을 열거나 닫아 두 가지 스타일로 연출; 골드 또는 실버 로에베 엠보싱, 더블 L 및 로에베 로고 인그레이빙; 제조국 스페인",
+        "stock": "재고 있음",
+        "price": 4800000,
+        "currency": "KRW",
+        "price_type": "판매가(로에베 인터내셔널 한국어 사이트, '현지 통화가 적용됩니다' 표기)",
+        "original_price": null,
+        "url": "https://www.loewe.com/int/ko/%EC%97%AC%EC%84%B1/%EB%B0%B1/%ED%94%8C%EB%9D%BC%EB%A9%A9%EC%BD%94/%EC%8A%A4%EB%AA%B0-%ED%94%8C%EB%9D%BC%EB%A9%A9%EC%BD%94-%ED%94%8C%EB%9E%A9-%EB%B0%B1---%EB%82%98%ED%8C%8C-%EC%B9%B4%ED%94%84%EC%8A%A4%ED%82%A8/A411065X01-1100.html",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Mango",
+        "name_ko": "망고",
+        "origin_country": "스페인",
+        "official_url": "https://shop.mango.com/kr/en",
+        "history": {
+          "founded_year": 1984,
+          "founder": "Isak Andic",
+          "founded_place": "Passeig de Gràcia 65, Barcelona, Spain",
+          "summary": "1960년대 이스탄불에서 가족과 함께 바르셀로나로 온 Isak Andic이 세웠다. 1984년 바르셀로나 Passeig de Gràcia 65번지에 첫 Mango 매장을 열었고, 이듬해 바르셀로나 5곳과 발렌시아 1곳으로 늘었으며 8년 만에 스페인 전역 100개 매장에 이르렀다. 이후 포르투갈을 시작으로 해외에 진출했고 자체 온라인몰을 일찍 열었다. 가방·잡화 라인의 유래는 공식 연혁에 따로 나오지 않는다.",
+          "timeline": [
+            {
+              "year": 1984,
+              "event": "Isak Andic이 바르셀로나 Passeig de Gràcia 65번지에 첫 Mango 매장 개점"
+            },
+            {
+              "year": 1985,
+              "event": "바르셀로나 5개, 발렌시아 1개 매장으로 확대"
+            },
+            {
+              "year": "미확인",
+              "event": "포르투갈 2개 매장으로 해외 진출, 이후 싱가포르·대만 진출"
+            },
+            {
+              "year": "미확인",
+              "event": "자체 이커머스 출시, 바르셀로나 디자인 센터 El Hangar 개소, Mango Man·Mango Kids·Mango Home 출시"
+            },
+            {
+              "year": 2024,
+              "event": "40주년, 이사회 확대와 2024-2026 전략 계획 발표"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "가방·잡화",
+              "origin": "미확인 (공식 연혁에 가방 라인 관련 내용 없음)"
+            }
+          ],
+          "source_urls": [
+            "https://mangofashiongroup.com/en/40-años-creando-moda",
+            "https://www.mangofashiongroup.com/en/our-history"
+          ],
+          "source_note": "공식 그룹 사이트 40주년 페이지와 Our history 페이지 요약. Our history 페이지는 대부분 항목에 연도를 표시하지 않아 '미확인'으로 둠",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Faux-leather shoulder bag (Black)",
+        "sku": "37024462",
+        "bag_type": "숄더",
+        "material": "Composition: 100% polyurethane (Faux leather)",
+        "lining": "Lining: 100% polyester",
+        "dimensions_cm": "35.0 × 16.0 × 11.5 (Length × Height × Width)",
+        "weight_g": null,
+        "strap": "Two short handles",
+        "closure": "Zip fastening",
+        "water_resistance": "",
+        "warranty": "",
+        "durability_claim": "",
+        "other_claims": "Interior pocket with zip closure; metallic details; care: no washing, do not bleach, do not iron",
+        "stock": "재고 있음(LAST FEW ITEMS 표시)",
+        "price": 60000,
+        "currency": "KRW",
+        "price_type": "할인가(25% 할인, 한국 공식몰)",
+        "original_price": 79900,
+        "url": "https://shop.mango.com/kr/en/p/women/bags/shoulder/faux-leather-shoulder-bag/37024462/99/00",
+        "retrieved_at": "2026-12-21"
+      }
+    },
+    {
+      "brand": {
+        "name": "Mango",
+        "name_ko": "망고",
+        "origin_country": "스페인",
+        "official_url": "https://shop.mango.com/kr/en",
+        "history": {
+          "founded_year": 1984,
+          "founder": "Isak Andic",
+          "founded_place": "Passeig de Gràcia 65, Barcelona, Spain",
+          "summary": "1960년대 이스탄불에서 가족과 함께 바르셀로나로 온 Isak Andic이 세웠다. 1984년 바르셀로나 Passeig de Gràcia 65번지에 첫 Mango 매장을 열었고, 이듬해 바르셀로나 5곳과 발렌시아 1곳으로 늘었으며 8년 만에 스페인 전역 100개 매장에 이르렀다. 이후 포르투갈을 시작으로 해외에 진출했고 자체 온라인몰을 일찍 열었다. 가방·잡화 라인의 유래는 공식 연혁에 따로 나오지 않는다.",
+          "timeline": [
+            {
+              "year": 1984,
+              "event": "Isak Andic이 바르셀로나 Passeig de Gràcia 65번지에 첫 Mango 매장 개점"
+            },
+            {
+              "year": 1985,
+              "event": "바르셀로나 5개, 발렌시아 1개 매장으로 확대"
+            },
+            {
+              "year": "미확인",
+              "event": "포르투갈 2개 매장으로 해외 진출, 이후 싱가포르·대만 진출"
+            },
+            {
+              "year": "미확인",
+              "event": "자체 이커머스 출시, 바르셀로나 디자인 센터 El Hangar 개소, Mango Man·Mango Kids·Mango Home 출시"
+            },
+            {
+              "year": 2024,
+              "event": "40주년, 이사회 확대와 2024-2026 전략 계획 발표"
+            }
+          ],
+          "signature_lines": [
+            {
+              "name": "가방·잡화",
+              "origin": "미확인 (공식 연혁에 가방 라인 관련 내용 없음)"
+            }
+          ],
+          "source_urls": [
+            "https://mangofashiongroup.com/en/40-años-creando-moda",
+            "https://www.mangofashiongroup.com/en/our-history"
+          ],
+          "source_note": "공식 그룹 사이트 40주년 페이지와 Our history 페이지 요약. Our history 페이지는 대부분 항목에 연도를 표시하지 않아 '미확인'으로 둠",
+          "retrieved_at": "2026-12-21"
+        }
+      },
+      "product": {
+        "name": "Suede shopper bag (Chocolate)",
+        "sku": "37071351",
+        "bag_type": "토트",
+        "material": "Composition: 100% bovine leather (suede)",
+        "lining": "",
+        "dimensions_cm": "43.0 × 56.0 × 12.0 (Length × Height × Width)",
+        "weight_g": null,
+        "strap": "Shoulder strap",
+        "closure": "No fastening",
+        "water_resistance": "",
+        "warranty": "",
+        "durability_claim": "",
+        "other_claims": "Shopper style",
+        "stock": "재고 있음(LAST FEW ITEMS 표시)",
+        "price": 109000,
+        "currency": "KRW",
+        "price_type": "할인가(16% 할인, 한국 공식몰)",
+        "original_price": 129900,
+        "url": "https://shop.mango.com/kr/en/p/women/bags/leather-bags/suede-shopper-bag/37071351/32/00",
+        "retrieved_at": "2026-12-21"
+      }
+    }
+  ]
+}

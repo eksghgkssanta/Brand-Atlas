@@ -1,0 +1,46 @@
+﻿product_id,market_country,currency,price,price_type,shipping,tax,fx_rate,total_krw,observed_at,seller,source_id,note
+LQ_LECLAT_CROSS,대한민국,KRW,428000,소비자가,unknown,포함(국내가),1.0,428000,2026-12-21,루이까또즈 공식몰,SRC_LQ_LECLAT_CROSS,원화 환산값은 배송비·관세 미포함
+LQ_SOFT_ALSACE,대한민국,KRW,349200,"혜택가(소비자가 388,000원의 10% 할인)",unknown,포함(국내가),1.0,349200,2026-12-21,루이까또즈 공식몰,SRC_LQ_SOFT_ALSACE,원화 환산값은 배송비·관세 미포함
+LQ_CANELE_BACKPACK,대한민국,KRW,251900,"혜택가(소비자가 458,000원의 45% 할인)",unknown,포함(국내가),1.0,251900,2026-12-21,루이까또즈 공식몰,SRC_LQ_CANELE_BACKPACK,원화 환산값은 배송비·관세 미포함
+RK_NEWBIENUA_CROSS,대한민국,KRW,248000,판매가,무료,포함(국내가),1.0,248000,2026-12-21,로사케이 공식몰,SRC_RK_NEWBIENUA_CROSS,원화 환산값은 배송비·관세 미포함
+RK_TRAPEZE_SHOULDER,대한민국,KRW,248000,판매가,무료,포함(국내가),1.0,248000,2026-12-21,로사케이 공식몰,SRC_RK_TRAPEZE_SHOULDER,원화 환산값은 배송비·관세 미포함
+RK_LOLO_CROSS,대한민국,KRW,178000,판매가,무료,포함(국내가),1.0,178000,2026-12-21,로사케이 공식몰,SRC_RK_LOLO_CROSS,원화 환산값은 배송비·관세 미포함
+VQ_TOQUE_PICCOLO,대한민국,KRW,295000,판매가,unknown,포함(국내가),1.0,295000,2026-12-21,분크 공식몰,SRC_VQ_TOQUE_PICCOLO,원화 환산값은 배송비·관세 미포함
+VQ_GRAB_FLOR,대한민국,KRW,255000,판매가,unknown,포함(국내가),1.0,255000,2026-12-21,분크 공식몰,SRC_VQ_GRAB_FLOR,원화 환산값은 배송비·관세 미포함
+VQ_ATTACHE_KNOTTED,대한민국,KRW,295000,판매가,unknown,포함(국내가),1.0,295000,2026-12-21,분크 공식몰,SRC_VQ_ATTACHE_KNOTTED,원화 환산값은 배송비·관세 미포함
+HZ_CM141_S,일본,JPY,56100,판매가(세금 포함),unknown,"일본 소비세 포함, 한국 관세·배송비 미포함",8.27,463947,2026-12-21,HERZ 공식 온라인숍,SRC_HZ_CM141_S,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,438.89 (하나은행 고시, 2026-12-17) ÷ EUR/JPY 174.07 (일본은행 9시 기준, 2026-12-14). 은행 고시 엔화 환율이 아님"
+HZ_R28_M,일본,JPY,64900,판매가(세금 포함),unknown,"일본 소비세 포함, 한국 관세·배송비 미포함",8.27,536723,2026-12-21,HERZ 공식 온라인숍,SRC_HZ_R28_M,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,438.89 (하나은행 고시, 2026-12-17) ÷ EUR/JPY 174.07 (일본은행 9시 기준, 2026-12-14). 은행 고시 엔화 환율이 아님"
+HZ_CP14,일본,JPY,22000,판매가(세금 포함),unknown,"일본 소비세 포함, 한국 관세·배송비 미포함",8.27,181940,2026-12-21,HERZ 공식 온라인숍,SRC_HZ_CP14,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,438.89 (하나은행 고시, 2026-12-17) ÷ EUR/JPY 174.07 (일본은행 9시 기준, 2026-12-14). 은행 고시 엔화 환율이 아님"
+LC_PLIAGE_ENERGY,대한민국,KRW,590000,판매가,unknown,포함(국내가),1.0,590000,2026-12-21,롱샴 공식 온라인 스토어(한국),SRC_LC_PLIAGE_ENERGY,원화 환산값은 배송비·관세 미포함
+LC_LE_SMART_L,대한민국,KRW,1820000,판매가,unknown,포함(국내가),1.0,1820000,2026-12-21,롱샴 공식 온라인 스토어(한국),SRC_LC_LE_SMART_L,원화 환산값은 배송비·관세 미포함
+LC_FOULONNE_XS,대한민국,KRW,1410000,판매가,unknown,포함(국내가),1.0,1410000,2026-12-21,롱샴 공식 온라인 스토어(한국),SRC_LC_FOULONNE_XS,원화 환산값은 배송비·관세 미포함
+PIQUADRO_1,대한민국,KRW,487500,판매가(부가세 포함),unknown,unknown,1.0,487500,2026-12-21,Piquadro 공식몰,SRC_PIQUADRO_1,원화 환산값은 배송비·관세 미포함
+PIQUADRO_2,대한민국,KRW,187500,판매가(부가세 포함),unknown,unknown,1.0,187500,2026-12-21,Piquadro 공식몰,SRC_PIQUADRO_2,원화 환산값은 배송비·관세 미포함
+MANDARINA_DU_1,유럽(EUR),EUR,120,"판매가(이탈리아 몰, 세금 포함 여부 표기 없음)",unknown,unknown,1438.89,172667,2026-12-21,Mandarina Duck 공식몰,SRC_MANDARINA_DU_1,"원화 환산값은 배송비·관세 미포함 / 환율: EUR/KRW 1,438.89 (하나은행 고시 환율, 이투데이, 2026-12-17)"
+MANDARINA_DU_2,유럽(EUR),EUR,80,"판매가(이탈리아 몰, 세금 포함 여부 표기 없음)",unknown,unknown,1438.89,115111,2026-12-21,Mandarina Duck 공식몰,SRC_MANDARINA_DU_2,"원화 환산값은 배송비·관세 미포함 / 환율: EUR/KRW 1,438.89 (하나은행 고시 환율, 이투데이, 2026-12-17)"
+FURLA_1,호주,AUD,599,"할인가(부가세 포함, 호주 공식몰)",unknown,unknown,870.04,521154,2026-12-21,Furla 공식몰,SRC_FURLA_1,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,439.74 ÷ EUR/AUD 1.6548 (유럽중앙은행 기준환율, Frankfurter API, 2026-12-18). 은행 고시 환율이 아님"
+FURLA_2,호주,AUD,799,"판매가(부가세 포함, 호주 공식몰)",unknown,unknown,870.04,695162,2026-12-21,Furla 공식몰,SRC_FURLA_2,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,439.74 ÷ EUR/AUD 1.6548 (유럽중앙은행 기준환율, Frankfurter API, 2026-12-18). 은행 고시 환율이 아님"
+MULBERRY_1,대한민국,KRW,2350000,판매가(한국 공식몰),unknown,unknown,1.0,2350000,2026-12-21,Mulberry 공식몰,SRC_MULBERRY_1,원화 환산값은 배송비·관세 미포함
+MULBERRY_2,대한민국,KRW,1150000,판매가(한국 공식몰),unknown,unknown,1.0,1150000,2026-12-21,Mulberry 공식몰,SRC_MULBERRY_2,원화 환산값은 배송비·관세 미포함
+BARBOUR_1,영국,GBP,169,판매가(영국 공식몰),unknown,unknown,1721.19,290881,2026-12-21,Barbour 공식몰,SRC_BARBOUR_1,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,439.74 ÷ EUR/GBP 0.83648 (유럽중앙은행 기준환율, Frankfurter API, 2026-12-18). 은행 고시 환율이 아님"
+BARBOUR_2,영국,GBP,129,판매가(영국 공식몰),unknown,unknown,1721.19,222034,2026-12-21,Barbour 공식몰,SRC_BARBOUR_2,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,439.74 ÷ EUR/GBP 0.83648 (유럽중앙은행 기준환율, Frankfurter API, 2026-12-18). 은행 고시 환율이 아님"
+ASPINAL_OF_L_1,대한민국,KRW,670135,"할인가(25% 할인, 한국 배송 기준 원화 표시, 공식 표기 'All import duties, insurance and handling are included')",unknown,unknown,1.0,670135,2026-12-21,Aspinal of London 공식몰,SRC_ASPINAL_OF_L_1,원화 환산값은 배송비·관세 미포함
+ASPINAL_OF_L_2,대한민국,KRW,1179530,"할인가(25% 할인, 한국 배송 기준 원화 표시, 공식 표기 'All import duties, insurance and handling are included')",unknown,unknown,1.0,1179530,2026-12-21,Aspinal of London 공식몰,SRC_ASPINAL_OF_L_2,원화 환산값은 배송비·관세 미포함
+RIMOWA_1,대한민국,KRW,3600000,판매가(한국 공식몰),unknown,unknown,1.0,3600000,2026-12-21,RIMOWA 공식몰,SRC_RIMOWA_1,원화 환산값은 배송비·관세 미포함
+RIMOWA_2,대한민국,KRW,2300000,판매가(한국 공식몰),unknown,unknown,1.0,2300000,2026-12-21,RIMOWA 공식몰,SRC_RIMOWA_2,원화 환산값은 배송비·관세 미포함
+DEUTER_1,미국,USD,100,"판매가(미국 공식몰, Sales Tax 별도)",unknown,unknown,1345.05,134505,2026-12-21,deuter 공식몰,SRC_DEUTER_1,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,439.74 ÷ EUR/USD 1.0704 (유럽중앙은행 기준환율, Frankfurter API, 2026-12-18). 은행 고시 환율이 아님"
+DEUTER_2,미국,USD,50,"판매가(미국 공식몰, 세금 별도)",unknown,unknown,1345.05,67252,2026-12-21,deuter 공식몰,SRC_DEUTER_2,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,439.74 ÷ EUR/USD 1.0704 (유럽중앙은행 기준환율, Frankfurter API, 2026-12-18). 은행 고시 환율이 아님"
+JACK_WOLFSKI_1,영국,GBP,110,판매가(영국 공식몰),unknown,unknown,1721.19,189331,2026-12-21,Jack Wolfskin 공식몰,SRC_JACK_WOLFSKI_1,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,439.74 ÷ EUR/GBP 0.83648 (유럽중앙은행 기준환율, Frankfurter API, 2026-12-18). 은행 고시 환율이 아님"
+JACK_WOLFSKI_2,영국,GBP,40,판매가(영국 공식몰),unknown,unknown,1721.19,68848,2026-12-21,Jack Wolfskin 공식몰,SRC_JACK_WOLFSKI_2,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,439.74 ÷ EUR/GBP 0.83648 (유럽중앙은행 기준환율, Frankfurter API, 2026-12-18). 은행 고시 환율이 아님"
+BAGGU_1,미국,USD,56,"판매가(미국 공식몰, 세금 별도 여부 표기 없음)",unknown,unknown,1345.05,75323,2026-12-21,BAGGU 공식몰,SRC_BAGGU_1,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,439.74 ÷ EUR/USD 1.0704 (유럽중앙은행 기준환율, Frankfurter API, 2026-12-18). 은행 고시 환율이 아님"
+BAGGU_2,미국,USD,46,"판매가(미국 공식몰, 세금 별도 여부 표기 없음)",unknown,unknown,1345.05,61872,2026-12-21,BAGGU 공식몰,SRC_BAGGU_2,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,439.74 ÷ EUR/USD 1.0704 (유럽중앙은행 기준환율, Frankfurter API, 2026-12-18). 은행 고시 환율이 아님"
+COACH_1,대한민국,KRW,790000,판매가(한국 공식몰),unknown,unknown,1.0,790000,2026-12-21,Coach 공식몰,SRC_COACH_1,원화 환산값은 배송비·관세 미포함
+COACH_2,대한민국,KRW,720000,판매가(한국 공식몰),unknown,unknown,1.0,720000,2026-12-21,Coach 공식몰,SRC_COACH_2,원화 환산값은 배송비·관세 미포함
+FILSON_1,미국,USD,199,"판매가(미국 공식몰, 세금 별도 표기 없음)",unknown,unknown,1345.05,267665,2026-12-21,Filson 공식몰,SRC_FILSON_1,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,439.74 ÷ EUR/USD 1.0704 (유럽중앙은행 기준환율, Frankfurter API, 2026-12-18). 은행 고시 환율이 아님"
+FILSON_2,미국,USD,279,"판매가(미국 공식몰, 세금 별도 표기 없음)",unknown,unknown,1345.05,375269,2026-12-21,Filson 공식몰,SRC_FILSON_2,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,439.74 ÷ EUR/USD 1.0704 (유럽중앙은행 기준환율, Frankfurter API, 2026-12-18). 은행 고시 환율이 아님"
+KATE_SPADE_N_1,미국,USD,298,"판매가(미국 공식몰, 세금 별도 표기 없음)",unknown,unknown,1345.05,400825,2026-12-21,kate spade new york 공식몰,SRC_KATE_SPADE_N_1,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,439.74 ÷ EUR/USD 1.0704 (유럽중앙은행 기준환율, Frankfurter API, 2026-12-18). 은행 고시 환율이 아님"
+KATE_SPADE_N_2,미국,USD,198,"판매가(미국 공식몰, 세금 별도 표기 없음)",unknown,unknown,1345.05,266320,2026-12-21,kate spade new york 공식몰,SRC_KATE_SPADE_N_2,"원화 환산값은 배송비·관세 미포함 / 환율: 교차환율 추정치 = EUR/KRW 1,439.74 ÷ EUR/USD 1.0704 (유럽중앙은행 기준환율, Frankfurter API, 2026-12-18). 은행 고시 환율이 아님"
+LOEWE_1,대한민국,KRW,2600000,"판매가(로에베 인터내셔널 한국어 사이트, '현지 통화가 적용됩니다' 표기)",unknown,unknown,1.0,2600000,2026-12-21,LOEWE 공식몰,SRC_LOEWE_1,원화 환산값은 배송비·관세 미포함
+LOEWE_2,대한민국,KRW,4800000,"판매가(로에베 인터내셔널 한국어 사이트, '현지 통화가 적용됩니다' 표기)",unknown,unknown,1.0,4800000,2026-12-21,LOEWE 공식몰,SRC_LOEWE_2,원화 환산값은 배송비·관세 미포함
+MANGO_1,대한민국,KRW,60000,"할인가(25% 할인, 한국 공식몰)",unknown,unknown,1.0,60000,2026-12-21,Mango 공식몰,SRC_MANGO_1,원화 환산값은 배송비·관세 미포함
+MANGO_2,대한민국,KRW,109000,"할인가(16% 할인, 한국 공식몰)",unknown,unknown,1.0,109000,2026-12-21,Mango 공식몰,SRC_MANGO_2,원화 환산값은 배송비·관세 미포함

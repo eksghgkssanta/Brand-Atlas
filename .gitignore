@@ -1,0 +1,23 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+# 수집 캐시(용량 큼)와 비교 실험용 DB는 저장소에 넣지 않음
+data/cache_*.json
+data/*.log
+chroma_ko/
+chroma_800/
+data/jsonl_800/
+data/build_*.log
+
+# 비밀·로컬 파일 (키는 Streamlit Cloud Secrets 에만 넣는다)
+.env.*
+!.env.example
+secrets.toml
+*.err
+*.log
+.pytest_cache/
+eval_*.log
+
+# 벡터 DB 안의 사용하지 않는 이전 빌드 폴더(현재 DB 는 66dc9cb8... 하나만 사용)
+chroma/a391ce31-83c6-4044-a684-d95089fa7f36/

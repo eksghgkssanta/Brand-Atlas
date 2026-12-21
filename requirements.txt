@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+transformers>=4.40
+chromadb>=1.0
+openai>=1.0
+python-dotenv
+streamlit>=1.40
+plotly>=5.20

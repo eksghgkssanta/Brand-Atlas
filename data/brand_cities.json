@@ -1,0 +1,3859 @@
+{
+ "cities": {
+  "Q100": {
+   "name_ko": "보스턴",
+   "name_en": "Boston",
+   "lat": 42.360277777777775,
+   "lon": -71.05777777777777,
+   "country_qid": "Q30"
+  },
+  "Q100041": {
+   "name_ko": "카르피",
+   "name_en": "",
+   "lat": 44.783333333333,
+   "lon": 10.885,
+   "country_qid": "Q38"
+  },
+  "Q100089": {
+   "name_ko": "",
+   "name_en": "Ravarino",
+   "lat": 44.716666666667,
+   "lon": 11.1,
+   "country_qid": "Q38"
+  },
+  "Q1001626": {
+   "name_ko": "노스밴쿠버",
+   "name_en": "North Vancouver",
+   "lat": 49.316666666667,
+   "lon": -123.06666666667,
+   "country_qid": "Q16"
+  },
+  "Q100959": {
+   "name_ko": "",
+   "name_en": "Torrile",
+   "lat": 44.920861111111,
+   "lon": 10.326361111111,
+   "country_qid": "Q38"
+  },
+  "Q1012064": {
+   "name_ko": "가루이자와정",
+   "name_en": "Karuizawa",
+   "lat": 36.348416666666665,
+   "lon": 138.59702777777778,
+   "country_qid": "Q17"
+  },
+  "Q1012688": {
+   "name_ko": "코르테즈",
+   "name_en": "Cortez",
+   "lat": 37.3492,
+   "lon": -108.579,
+   "country_qid": "Q30"
+  },
+  "Q1013249": {
+   "name_ko": "",
+   "name_en": "Secaucus",
+   "lat": 40.7875,
+   "lon": -74.061666666667,
+   "country_qid": "Q30"
+  },
+  "Q1013267": {
+   "name_ko": "매디슨하이츠",
+   "name_en": "Madison Heights",
+   "lat": 42.485833333333,
+   "lon": -83.105277777778,
+   "country_qid": "Q30"
+  },
+  "Q1013664": {
+   "name_ko": "",
+   "name_en": "Dodgeville",
+   "lat": 42.963333333333,
+   "lon": -90.131111111111,
+   "country_qid": "Q30"
+  },
+  "Q1020362": {
+   "name_ko": "힝클리",
+   "name_en": "Hinckley",
+   "lat": 52.5413,
+   "lon": -1.3725,
+   "country_qid": "Q145"
+  },
+  "Q1022": {
+   "name_ko": "슈투트가르트",
+   "name_en": "Stuttgart",
+   "lat": 48.7775,
+   "lon": 9.18,
+   "country_qid": "Q183"
+  },
+  "Q1025776": {
+   "name_ko": "세인트 아그네스",
+   "name_en": "St Agnes",
+   "lat": 50.312,
+   "lon": -5.204,
+   "country_qid": "Q145"
+  },
+  "Q1034": {
+   "name_ko": "빌/비엔",
+   "name_en": "Biel/Bienne",
+   "lat": 47.137222222222,
+   "lon": 7.2472222222222,
+   "country_qid": "Q39"
+  },
+  "Q10509": {
+   "name_ko": "엘체",
+   "name_en": "",
+   "lat": 38.266944444444,
+   "lon": -0.69833333333333,
+   "country_qid": "Q29"
+  },
+  "Q1055": {
+   "name_ko": "함부르크",
+   "name_en": "Hamburg",
+   "lat": 53.55,
+   "lon": 10,
+   "country_qid": "Q12548"
+  },
+  "Q1056542": {
+   "name_ko": "이스턴",
+   "name_en": "Easton",
+   "lat": 40.688333333333,
+   "lon": -75.216388888889,
+   "country_qid": "Q30"
+  },
+  "Q1058775": {
+   "name_ko": "플러싱",
+   "name_en": "Flushing",
+   "lat": 40.76583,
+   "lon": -73.833084,
+   "country_qid": "Q30"
+  },
+  "Q1082888": {
+   "name_ko": "",
+   "name_en": "Totowa",
+   "lat": 40.904722222222,
+   "lon": -74.221944444444,
+   "country_qid": "Q30"
+  },
+  "Q1086351": {
+   "name_ko": "",
+   "name_en": "East Brunswick",
+   "lat": 40.4262,
+   "lon": -74.4182,
+   "country_qid": "Q30"
+  },
+  "Q1089251": {
+   "name_ko": "",
+   "name_en": "Bordentown City",
+   "lat": 40.1498,
+   "lon": -74.7076,
+   "country_qid": "Q30"
+  },
+  "Q10938": {
+   "name_ko": "",
+   "name_en": "Bönen",
+   "lat": 51.598611111111,
+   "lon": 7.7591666666667,
+   "country_qid": "Q183"
+  },
+  "Q109849": {
+   "name_ko": "매디슨 로",
+   "name_en": "Madison Avenue",
+   "lat": 40.7775,
+   "lon": -73.96138888888889,
+   "country_qid": "Q30"
+  },
+  "Q109926": {
+   "name_ko": "7번가",
+   "name_en": "Seventh Avenue",
+   "lat": 40.7652,
+   "lon": -73.9803,
+   "country_qid": "Q30"
+  },
+  "Q111650": {
+   "name_ko": "루디아노",
+   "name_en": "Rudiano",
+   "lat": 45.483333333333,
+   "lon": 9.8833333333333,
+   "country_qid": "Q38"
+  },
+  "Q111937": {
+   "name_ko": "",
+   "name_en": "San Giovanni in Marignano",
+   "lat": 43.9393,
+   "lon": 12.7137,
+   "country_qid": "Q38"
+  },
+  "Q11259": {
+   "name_ko": "타임스 스퀘어",
+   "name_en": "Times Square",
+   "lat": 40.7575,
+   "lon": -73.98583333333333,
+   "country_qid": "Q30"
+  },
+  "Q11453414": {
+   "name_ko": "미야하라초",
+   "name_en": "Miyaharachō",
+   "lat": 35.93911111,
+   "lon": 139.61105556,
+   "country_qid": "Q17"
+  },
+  "Q1150357": {
+   "name_ko": "미드타운 타워",
+   "name_en": "Midtown Tower",
+   "lat": 35.666388888889,
+   "lon": 139.73166666667,
+   "country_qid": "Q17"
+  },
+  "Q11597815": {
+   "name_ko": "이타지보리",
+   "name_en": "Itachibori",
+   "lat": null,
+   "lon": null,
+   "country_qid": "Q17"
+  },
+  "Q11616509": {
+   "name_ko": "",
+   "name_en": "",
+   "lat": null,
+   "lon": null,
+   "country_qid": "Q17"
+  },
+  "Q1184834": {
+   "name_ko": "워런",
+   "name_en": "Warren",
+   "lat": 41.8442,
+   "lon": -79.1425,
+   "country_qid": "Q30"
+  },
+  "Q1190597": {
+   "name_ko": "롱아일랜드시티",
+   "name_en": "Long Island City",
+   "lat": 40.750422222222,
+   "lon": -73.948136111111,
+   "country_qid": "Q30"
+  },
+  "Q11974": {
+   "name_ko": "라스팔마스 데 그란 카나리아",
+   "name_en": "Las Palmas",
+   "lat": 28.127222222222,
+   "lon": -15.431388888889,
+   "country_qid": "Q29"
+  },
+  "Q120730": {
+   "name_ko": "교토부",
+   "name_en": "Kyoto Prefecture",
+   "lat": 35.021027777777775,
+   "lon": 135.75558333333333,
+   "country_qid": "Q17"
+  },
+  "Q124029": {
+   "name_ko": "",
+   "name_en": "Filottrano",
+   "lat": 43.434419444444,
+   "lon": 13.35025,
+   "country_qid": "Q38"
+  },
+  "Q12439": {
+   "name_ko": "디트로이트",
+   "name_en": "Detroit",
+   "lat": 42.331666666667,
+   "lon": -83.0475,
+   "country_qid": "Q30"
+  },
+  "Q1249656": {
+   "name_ko": "스트릿",
+   "name_en": "Street",
+   "lat": 51.1235,
+   "lon": -2.7381,
+   "country_qid": "Q145"
+  },
+  "Q12596": {
+   "name_ko": "",
+   "name_en": "Tordera",
+   "lat": 41.700833333333,
+   "lon": 2.72,
+   "country_qid": "Q29"
+  },
+  "Q127856": {
+   "name_ko": "베벌리힐스",
+   "name_en": "Beverly Hills",
+   "lat": 34.073055555556,
+   "lon": -118.39944444444,
+   "country_qid": "Q30"
+  },
+  "Q128069": {
+   "name_ko": "시러큐스",
+   "name_en": "Syracuse",
+   "lat": 43.046899,
+   "lon": -76.144423,
+   "country_qid": "Q30"
+  },
+  "Q1280897": {
+   "name_ko": "시티오브선덜랜드",
+   "name_en": "Sunderland",
+   "lat": 54.91,
+   "lon": -1.385,
+   "country_qid": "Q145"
+  },
+  "Q128261": {
+   "name_ko": "캐럴턴",
+   "name_en": "Carrollton",
+   "lat": 32.99,
+   "lon": -96.893333333333,
+   "country_qid": "Q30"
+  },
+  "Q128375": {
+   "name_ko": "리처드슨",
+   "name_en": "Richardson",
+   "lat": 32.94833333333333,
+   "lon": -96.72972222222222,
+   "country_qid": "Q30"
+  },
+  "Q1297": {
+   "name_ko": "시카고",
+   "name_en": "Chicago",
+   "lat": 41.88194444444444,
+   "lon": -87.62777777777778,
+   "country_qid": "Q30"
+  },
+  "Q130191": {
+   "name_ko": "노리치",
+   "name_en": "Norwich",
+   "lat": 52.62861111111111,
+   "lon": 1.2927777777777778,
+   "country_qid": "Q145"
+  },
+  "Q13138": {
+   "name_ko": "키에티",
+   "name_en": "Chieti",
+   "lat": 42.351113888889,
+   "lon": 14.167427777778,
+   "country_qid": "Q38"
+  },
+  "Q13146": {
+   "name_ko": "치비타노바마르케",
+   "name_en": "Civitanova Marche",
+   "lat": 43.30675,
+   "lon": 13.7286,
+   "country_qid": "Q38"
+  },
+  "Q131491": {
+   "name_ko": "브라이턴",
+   "name_en": "Brighton",
+   "lat": 50.82083333333333,
+   "lon": -0.1375,
+   "country_qid": "Q145"
+  },
+  "Q13360": {
+   "name_ko": "레조넬에밀리아",
+   "name_en": "Reggio Emilia",
+   "lat": 44.7,
+   "lon": 10.633333333333,
+   "country_qid": "Q38"
+  },
+  "Q1342": {
+   "name_ko": "피츠버그",
+   "name_en": "Pittsburgh",
+   "lat": 40.44166666666667,
+   "lon": -80,
+   "country_qid": "Q30"
+  },
+  "Q1345": {
+   "name_ko": "필라델피아",
+   "name_en": "Philadelphia",
+   "lat": 39.952777777778,
+   "lon": -75.163611111111,
+   "country_qid": "Q30"
+  },
+  "Q135265": {
+   "name_ko": "이시레몰리노",
+   "name_en": "Issy-les-Moulineaux",
+   "lat": 48.823055555556,
+   "lon": 2.2691666666667,
+   "country_qid": "Q142"
+  },
+  "Q135615": {
+   "name_ko": "스프링필드",
+   "name_en": "Springfield",
+   "lat": 37.195,
+   "lon": -93.286111111111,
+   "country_qid": "Q30"
+  },
+  "Q1370207": {
+   "name_ko": "퍼시픽팰리세이즈",
+   "name_en": "Pacific Palisades",
+   "lat": 34.04805555555556,
+   "lon": -118.52694444444444,
+   "country_qid": "Q30"
+  },
+  "Q1384": {
+   "name_ko": "뉴욕주",
+   "name_en": "New York",
+   "lat": 43,
+   "lon": -75,
+   "country_qid": "Q30"
+  },
+  "Q13922": {
+   "name_ko": "세르다뇰라델발례스",
+   "name_en": "Cerdanyola del Vallès",
+   "lat": 41.491944444444,
+   "lon": 2.1388888888889,
+   "country_qid": "Q29"
+  },
+  "Q13926": {
+   "name_ko": "",
+   "name_en": "Palau-solità i Plegamans",
+   "lat": 41.587554,
+   "lon": 2.178529,
+   "country_qid": "Q29"
+  },
+  "Q142": {
+   "name_ko": "프랑스",
+   "name_en": "France",
+   "lat": 47,
+   "lon": 2,
+   "country_qid": "Q142"
+  },
+  "Q1445321": {
+   "name_ko": "",
+   "name_en": "Portillo de Toledo",
+   "lat": 40.059444444444,
+   "lon": -4.2238888888889,
+   "country_qid": "Q29"
+  },
+  "Q145": {
+   "name_ko": "영국",
+   "name_en": "United Kingdom",
+   "lat": 54.6,
+   "lon": -2,
+   "country_qid": "Q145"
+  },
+  "Q1453617": {
+   "name_ko": "",
+   "name_en": "Freeport",
+   "lat": 43.8439,
+   "lon": -70.1017,
+   "country_qid": "Q30"
+  },
+  "Q1490": {
+   "name_ko": "도쿄도",
+   "name_en": "Tokyo",
+   "lat": 35.68944444444445,
+   "lon": 139.69166666666666,
+   "country_qid": "Q17"
+  },
+  "Q1492": {
+   "name_ko": "바르셀로나",
+   "name_en": "Barcelona",
+   "lat": 41.3825,
+   "lon": 2.1769444444444,
+   "country_qid": "Q29"
+  },
+  "Q1515": {
+   "name_ko": "아비장",
+   "name_en": "Abidjan",
+   "lat": 5.3363888888889,
+   "lon": -4.0266666666667,
+   "country_qid": "Q1008"
+  },
+  "Q1519069": {
+   "name_ko": "케첨",
+   "name_en": "Ketchum",
+   "lat": 43.666666666667,
+   "lon": -114.36666666667,
+   "country_qid": "Q30"
+  },
+  "Q15470": {
+   "name_ko": "루스피탈레트데류브레가트",
+   "name_en": "L'Hospitalet de Llobregat",
+   "lat": 41.358888888889,
+   "lon": 2.0991666666667,
+   "country_qid": "Q29"
+  },
+  "Q15528921": {
+   "name_ko": "",
+   "name_en": "Valsamoggia",
+   "lat": 44.50774,
+   "lon": 11.09825,
+   "country_qid": "Q38"
+  },
+  "Q1590880": {
+   "name_ko": "록퍼드",
+   "name_en": "Rockford",
+   "lat": 43.12,
+   "lon": -85.56,
+   "country_qid": "Q30"
+  },
+  "Q159232": {
+   "name_ko": "샌타크루즈",
+   "name_en": "Santa Cruz",
+   "lat": 36.97205,
+   "lon": -122.026252,
+   "country_qid": "Q30"
+  },
+  "Q15942": {
+   "name_ko": "",
+   "name_en": "Capellades",
+   "lat": 41.531944444444,
+   "lon": 1.6866666666667,
+   "country_qid": "Q29"
+  },
+  "Q16015": {
+   "name_ko": "",
+   "name_en": "Balingen",
+   "lat": 48.273055555556,
+   "lon": 8.8505555555556,
+   "country_qid": "Q183"
+  },
+  "Q160506": {
+   "name_ko": "생드니",
+   "name_en": "Saint-Denis",
+   "lat": 48.935555555556,
+   "lon": 2.3538888888889,
+   "country_qid": "Q142"
+  },
+  "Q16113": {
+   "name_ko": "",
+   "name_en": "Radolfzell am Bodensee",
+   "lat": 47.736944444444,
+   "lon": 8.9697222222222,
+   "country_qid": "Q183"
+  },
+  "Q1615401": {
+   "name_ko": "헤르초게나우라흐",
+   "name_en": "Herzogenaurach",
+   "lat": 49.57,
+   "lon": 10.881944444444445,
+   "country_qid": "Q183"
+  },
+  "Q161741": {
+   "name_ko": "파리 1구",
+   "name_en": "1st arrondissement of Paris",
+   "lat": 48.859947,
+   "lon": 2.342059,
+   "country_qid": "Q142"
+  },
+  "Q1631609": {
+   "name_ko": "새빌 로",
+   "name_en": "Savile Row",
+   "lat": 51.5113,
+   "lon": -0.140853,
+   "country_qid": "Q145"
+  },
+  "Q1632": {
+   "name_ko": "",
+   "name_en": "Eimsbüttel",
+   "lat": 53.574444444444,
+   "lon": 9.9594444444444,
+   "country_qid": "Q183"
+  },
+  "Q1635175": {
+   "name_ko": "",
+   "name_en": "Mahwah",
+   "lat": 41.088611111111,
+   "lon": -74.143888888889,
+   "country_qid": "Q30"
+  },
+  "Q163749": {
+   "name_ko": "웨스트팜비치",
+   "name_en": "West Palm Beach",
+   "lat": 26.709722222222,
+   "lon": -80.064166666667,
+   "country_qid": "Q30"
+  },
+  "Q163948": {
+   "name_ko": "파리 10구",
+   "name_en": "10th arrondissement of Paris",
+   "lat": 48.875508333333,
+   "lon": 2.3578527777778,
+   "country_qid": "Q142"
+  },
+  "Q1650454": {
+   "name_ko": "치커피",
+   "name_en": "Chicopee",
+   "lat": 42.148611111111,
+   "lon": -72.608333333333,
+   "country_qid": "Q30"
+  },
+  "Q16520": {
+   "name_ko": "부산광역시",
+   "name_en": "Busan",
+   "lat": 35.18,
+   "lon": 129.075,
+   "country_qid": "Q884"
+  },
+  "Q16552": {
+   "name_ko": "샌디에고",
+   "name_en": "San Diego",
+   "lat": 32.715,
+   "lon": -117.1625,
+   "country_qid": "Q30"
+  },
+  "Q16554": {
+   "name_ko": "덴버",
+   "name_en": "Denver",
+   "lat": 39.739166666667,
+   "lon": -104.98472222222,
+   "country_qid": "Q30"
+  },
+  "Q16555": {
+   "name_ko": "휴스턴",
+   "name_en": "Houston",
+   "lat": 29.762777777778,
+   "lon": -95.383055555556,
+   "country_qid": "Q30"
+  },
+  "Q16557": {
+   "name_ko": "댈러스",
+   "name_en": "Dallas",
+   "lat": 32.779166666667,
+   "lon": -96.808888888889,
+   "country_qid": "Q30"
+  },
+  "Q16558": {
+   "name_ko": "포트워스",
+   "name_en": "Fort Worth",
+   "lat": 32.756388888888885,
+   "lon": -97.3325,
+   "country_qid": "Q30"
+  },
+  "Q16559": {
+   "name_ko": "오스틴",
+   "name_en": "Austin",
+   "lat": 30.3,
+   "lon": -97.733333333333,
+   "country_qid": "Q30"
+  },
+  "Q16562": {
+   "name_ko": "엘패소",
+   "name_en": "El Paso",
+   "lat": 31.759166666667,
+   "lon": -106.48861111111,
+   "country_qid": "Q30"
+  },
+  "Q16567": {
+   "name_ko": "콜럼버스",
+   "name_en": "Columbus",
+   "lat": 39.96222222222222,
+   "lon": -83.00055555555555,
+   "country_qid": "Q30"
+  },
+  "Q166640": {
+   "name_ko": "르발루아페레",
+   "name_en": "Levallois-Perret",
+   "lat": 48.893333333333,
+   "lon": 2.2877777777778,
+   "country_qid": "Q142"
+  },
+  "Q167155": {
+   "name_ko": "캘러머주",
+   "name_en": "Kalamazoo",
+   "lat": 42.29,
+   "lon": -85.59,
+   "country_qid": "Q30"
+  },
+  "Q16739": {
+   "name_ko": "롱비치",
+   "name_en": "Long Beach",
+   "lat": 33.768055555555556,
+   "lon": -118.19555555555556,
+   "country_qid": "Q30"
+  },
+  "Q16857783": {
+   "name_ko": "",
+   "name_en": "Villa Rumpf",
+   "lat": 52.413025,
+   "lon": 13.075313,
+   "country_qid": "Q183"
+  },
+  "Q17042": {
+   "name_ko": "오클랜드",
+   "name_en": "Oakland",
+   "lat": 37.8,
+   "lon": -122.25,
+   "country_qid": "Q30"
+  },
+  "Q172455": {
+   "name_ko": "불로뉴비양쿠르",
+   "name_en": "Boulogne-Billancourt",
+   "lat": 48.835277777778,
+   "lon": 2.2413888888889,
+   "country_qid": "Q142"
+  },
+  "Q1726": {
+   "name_ko": "뮌헨",
+   "name_en": "Munich",
+   "lat": 48.1375,
+   "lon": 11.575,
+   "country_qid": "Q183"
+  },
+  "Q174224": {
+   "name_ko": "윌밍턴",
+   "name_en": "Wilmington",
+   "lat": 39.748333333333,
+   "lon": -75.551388888889,
+   "country_qid": "Q30"
+  },
+  "Q1754": {
+   "name_ko": "스톡홀름",
+   "name_en": "Stockholm",
+   "lat": 59.329444444444,
+   "lon": 18.068611111111,
+   "country_qid": "Q34"
+  },
+  "Q17549063": {
+   "name_ko": "",
+   "name_en": "Hoare's Bank",
+   "lat": 51.5139,
+   "lon": -0.109819,
+   "country_qid": "Q145"
+  },
+  "Q17689": {
+   "name_ko": "발렌차",
+   "name_en": "Valenza",
+   "lat": 45.0140247,
+   "lon": 8.6458214,
+   "country_qid": "Q38"
+  },
+  "Q1784180": {
+   "name_ko": "도럴",
+   "name_en": "Doral",
+   "lat": 25.808144444444,
+   "lon": -80.353322222222,
+   "country_qid": "Q30"
+  },
+  "Q18021": {
+   "name_ko": "비엘라",
+   "name_en": "Biella",
+   "lat": 45.566388888889,
+   "lon": 8.0533333333333,
+   "country_qid": "Q38"
+  },
+  "Q18094": {
+   "name_ko": "호놀룰루",
+   "name_en": "Honolulu",
+   "lat": 21.30472222222222,
+   "lon": -157.85722222222222,
+   "country_qid": "Q30"
+  },
+  "Q18112": {
+   "name_ko": "",
+   "name_en": "Meda",
+   "lat": 45.666666666667,
+   "lon": 9.1666666666667,
+   "country_qid": "Q38"
+  },
+  "Q18125": {
+   "name_ko": "맨체스터",
+   "name_en": "Manchester",
+   "lat": 53.47944444444445,
+   "lon": -2.245277777777778,
+   "country_qid": "Q145"
+  },
+  "Q18144": {
+   "name_ko": "",
+   "name_en": "Pollone",
+   "lat": 45.5807,
+   "lon": 8.007,
+   "country_qid": "Q38"
+  },
+  "Q1814654": {
+   "name_ko": "",
+   "name_en": "Whitechapel Gallery",
+   "lat": 51.516,
+   "lon": -0.070485,
+   "country_qid": "Q145"
+  },
+  "Q1814972": {
+   "name_ko": "러번",
+   "name_en": "Luverne",
+   "lat": 43.655833333333,
+   "lon": -96.210277777778,
+   "country_qid": "Q30"
+  },
+  "Q18184": {
+   "name_ko": "",
+   "name_en": "Valle Mosso",
+   "lat": 45.616666666667,
+   "lon": 8.15,
+   "country_qid": "Q38"
+  },
+  "Q18419": {
+   "name_ko": "브루클린",
+   "name_en": "Brooklyn",
+   "lat": 40.65083333333333,
+   "lon": -73.94972222222222,
+   "country_qid": "Q30"
+  },
+  "Q184587": {
+   "name_ko": "그랜드래피즈",
+   "name_en": "Grand Rapids",
+   "lat": 42.96333333333333,
+   "lon": -85.66777777777777,
+   "country_qid": "Q30"
+  },
+  "Q18486873": {
+   "name_ko": "",
+   "name_en": "Doccia",
+   "lat": 43.82297,
+   "lon": 11.42602,
+   "country_qid": "Q38"
+  },
+  "Q185066": {
+   "name_ko": "숄레",
+   "name_en": "Cholet",
+   "lat": 47.058888888889,
+   "lon": -0.87972222222222,
+   "country_qid": "Q142"
+  },
+  "Q1865": {
+   "name_ko": "쿠알라룸푸르",
+   "name_en": "Kuala Lumpur",
+   "lat": 3.1477777777778,
+   "lon": 101.69527777778,
+   "country_qid": "Q833"
+  },
+  "Q1869886": {
+   "name_ko": "",
+   "name_en": "Beamsley",
+   "lat": 53.967711111111,
+   "lon": -1.8828194444444,
+   "country_qid": "Q145"
+  },
+  "Q188313": {
+   "name_ko": "블랙번",
+   "name_en": "Blackburn",
+   "lat": 53.7449,
+   "lon": -2.4769,
+   "country_qid": "Q145"
+  },
+  "Q1891": {
+   "name_ko": "볼로냐",
+   "name_en": "Bologna",
+   "lat": 44.493888888889,
+   "lon": 11.342777777778,
+   "country_qid": "Q38"
+  },
+  "Q189288": {
+   "name_ko": "스트랫퍼드어폰에이번",
+   "name_en": "Stratford-upon-Avon",
+   "lat": 52.19277777777778,
+   "lon": -1.7063888888888887,
+   "country_qid": "Q145"
+  },
+  "Q1898562": {
+   "name_ko": "",
+   "name_en": "White River Junction",
+   "lat": 43.6503,
+   "lon": -72.3214,
+   "country_qid": "Q30"
+  },
+  "Q192240": {
+   "name_ko": "노샘프턴",
+   "name_en": "Northampton",
+   "lat": 52.233333333333,
+   "lon": -0.9,
+   "country_qid": "Q145"
+  },
+  "Q192517": {
+   "name_ko": "볼더",
+   "name_en": "Boulder",
+   "lat": 40.019444444444,
+   "lon": -105.29277777778,
+   "country_qid": "Q30"
+  },
+  "Q193428": {
+   "name_ko": "사카이시",
+   "name_en": "Sakai",
+   "lat": 34.57333333333333,
+   "lon": 135.483,
+   "country_qid": "Q17"
+  },
+  "Q193638": {
+   "name_ko": "시부야구",
+   "name_en": "Shibuya",
+   "lat": 35.663666666666664,
+   "lon": 139.6977222222222,
+   "country_qid": "Q17"
+  },
+  "Q1936603": {
+   "name_ko": "",
+   "name_en": "Williamson",
+   "lat": 33.1797,
+   "lon": -84.3631,
+   "country_qid": "Q30"
+  },
+  "Q19483": {
+   "name_ko": "홍콩섬",
+   "name_en": "Hong Kong Island",
+   "lat": 22.255,
+   "lon": 114.195,
+   "country_qid": "Q148"
+  },
+  "Q198320": {
+   "name_ko": "",
+   "name_en": "Ziano di Fiemme",
+   "lat": 46.286445,
+   "lon": 11.561278055556,
+   "country_qid": "Q38"
+  },
+  "Q1992560": {
+   "name_ko": "",
+   "name_en": "Osmannoro",
+   "lat": 43.810277777778,
+   "lon": 11.176111111111,
+   "country_qid": "Q38"
+  },
+  "Q1994673": {
+   "name_ko": "웨스트포인트",
+   "name_en": "West Point",
+   "lat": 33.6061,
+   "lon": -88.6525,
+   "country_qid": "Q30"
+  },
+  "Q1996975": {
+   "name_ko": "케이터햄 온 더 힐",
+   "name_en": "Caterham",
+   "lat": 51.2803,
+   "lon": -0.0816,
+   "country_qid": "Q145"
+  },
+  "Q201352": {
+   "name_ko": "퐁투아즈",
+   "name_en": "Pontoise",
+   "lat": 49.050833333333,
+   "lon": 2.1008333333333,
+   "country_qid": "Q142"
+  },
+  "Q2028342": {
+   "name_ko": "",
+   "name_en": "Lenoir",
+   "lat": 35.908333333333,
+   "lon": -81.53,
+   "country_qid": "Q30"
+  },
+  "Q203263": {
+   "name_ko": "애선스",
+   "name_en": "Athens",
+   "lat": 33.955277777778,
+   "lon": -83.383055555556,
+   "country_qid": "Q30"
+  },
+  "Q20395": {
+   "name_ko": "서초구",
+   "name_en": "Seocho District",
+   "lat": 37.48373,
+   "lon": 127.032441,
+   "country_qid": "Q884"
+  },
+  "Q20398": {
+   "name_ko": "강남구",
+   "name_en": "Gangnam District",
+   "lat": 37.496666666667,
+   "lon": 127.0275,
+   "country_qid": "Q884"
+  },
+  "Q20421": {
+   "name_ko": "코르차노",
+   "name_en": "Corciano",
+   "lat": 43.12837957,
+   "lon": 12.28621801,
+   "country_qid": "Q38"
+  },
+  "Q204234": {
+   "name_ko": "밀턴케인스",
+   "name_en": "Milton Keynes",
+   "lat": 52.033333333333,
+   "lon": -0.76666666666667,
+   "country_qid": "Q145"
+  },
+  "Q2044": {
+   "name_ko": "피렌체",
+   "name_en": "Florence",
+   "lat": 43.771388888889,
+   "lon": 11.254166666667,
+   "country_qid": "Q172579"
+  },
+  "Q205537": {
+   "name_ko": "에페르네",
+   "name_en": "Épernay",
+   "lat": 49.04,
+   "lon": 3.9591666666667,
+   "country_qid": "Q142"
+  },
+  "Q206988": {
+   "name_ko": "첼트넘",
+   "name_en": "Cheltenham",
+   "lat": 51.896519444444,
+   "lon": -2.0784277777778,
+   "country_qid": "Q145"
+  },
+  "Q2081109": {
+   "name_ko": "",
+   "name_en": "Chilcompton",
+   "lat": 51.2686,
+   "lon": -2.5025,
+   "country_qid": "Q145"
+  },
+  "Q20934": {
+   "name_ko": "인천광역시",
+   "name_en": "Incheon",
+   "lat": 37.463888888889,
+   "lon": 126.64861111111,
+   "country_qid": "Q884"
+  },
+  "Q20937": {
+   "name_ko": "경기도",
+   "name_en": "Gyeonggi Province",
+   "lat": 37.5,
+   "lon": 127.25,
+   "country_qid": "Q884"
+  },
+  "Q212991": {
+   "name_ko": "샌타로자",
+   "name_en": "Santa Rosa",
+   "lat": 38.448611111111,
+   "lon": -122.70472222222,
+   "country_qid": "Q30"
+  },
+  "Q214164": {
+   "name_ko": "벨뷰",
+   "name_en": "Bellevue",
+   "lat": 47.614444444444445,
+   "lon": -122.1925,
+   "country_qid": "Q30"
+  },
+  "Q21665571": {
+   "name_ko": "",
+   "name_en": "Liverpool",
+   "lat": 53.41667,
+   "lon": -2.91667,
+   "country_qid": "Q145"
+  },
+  "Q2197823": {
+   "name_ko": "",
+   "name_en": "Dossobuono",
+   "lat": 45.4,
+   "lon": 10.91666667,
+   "country_qid": "Q38"
+  },
+  "Q21997": {
+   "name_ko": "",
+   "name_en": "Saint-Louis-lès-Bitche",
+   "lat": 48.988333333333,
+   "lon": 7.3536111111111,
+   "country_qid": "Q142"
+  },
+  "Q220": {
+   "name_ko": "로마",
+   "name_en": "Rome",
+   "lat": 41.893055555556,
+   "lon": 12.482777777778,
+   "country_qid": "Q38"
+  },
+  "Q2256": {
+   "name_ko": "버밍엄",
+   "name_en": "Birmingham",
+   "lat": 52.48,
+   "lon": -1.9025,
+   "country_qid": "Q145"
+  },
+  "Q225774": {
+   "name_ko": "",
+   "name_en": "Halle",
+   "lat": 52.060833333333,
+   "lon": 8.3597222222222,
+   "country_qid": "Q183"
+  },
+  "Q2276908": {
+   "name_ko": "",
+   "name_en": "Wollaston",
+   "lat": 52.253080555556,
+   "lon": -0.66101944444444,
+   "country_qid": "Q145"
+  },
+  "Q22889": {
+   "name_ko": "바스",
+   "name_en": "Bath",
+   "lat": 51.381388888888885,
+   "lon": -2.359722222222222,
+   "country_qid": "Q145"
+  },
+  "Q22905": {
+   "name_ko": "브래드퍼드",
+   "name_en": "",
+   "lat": 53.794444444444444,
+   "lon": -1.7519444444444443,
+   "country_qid": "Q145"
+  },
+  "Q2305817": {
+   "name_ko": "",
+   "name_en": "Hingham",
+   "lat": 42.241666666667,
+   "lon": -70.890277777778,
+   "country_qid": "Q30"
+  },
+  "Q23115": {
+   "name_ko": "노샘프턴셔주",
+   "name_en": "Northamptonshire",
+   "lat": 52.3,
+   "lon": -0.8,
+   "country_qid": "Q145"
+  },
+  "Q231720": {
+   "name_ko": "옹플뢰르",
+   "name_en": "Honfleur",
+   "lat": 49.418888888889,
+   "lon": 0.23305555555556,
+   "country_qid": "Q142"
+  },
+  "Q23197": {
+   "name_ko": "내슈빌",
+   "name_en": "Nashville",
+   "lat": 36.16222222222222,
+   "lon": -86.77444444444444,
+   "country_qid": "Q30"
+  },
+  "Q23204": {
+   "name_ko": "햄프셔주",
+   "name_en": "Hampshire",
+   "lat": 51.0575,
+   "lon": -1.3075,
+   "country_qid": "Q145"
+  },
+  "Q233129": {
+   "name_ko": "피오리아",
+   "name_en": "Peoria",
+   "lat": 40.6925,
+   "lon": -89.59,
+   "country_qid": "Q30"
+  },
+  "Q23436": {
+   "name_ko": "에든버러",
+   "name_en": "Edinburgh",
+   "lat": 55.95333333333333,
+   "lon": -3.1891666666666665,
+   "country_qid": "Q145"
+  },
+  "Q2345424": {
+   "name_ko": "셔브룩",
+   "name_en": "Shirebrook",
+   "lat": 53.2048,
+   "lon": -1.2197,
+   "country_qid": "Q145"
+  },
+  "Q23556": {
+   "name_ko": "애틀랜타",
+   "name_en": "Atlanta",
+   "lat": 33.754444444444445,
+   "lon": -84.38972222222222,
+   "country_qid": "Q30"
+  },
+  "Q236680": {
+   "name_ko": "도시마구",
+   "name_en": "Toshima",
+   "lat": 35.72611111111111,
+   "lon": 139.71666666666667,
+   "country_qid": "Q17"
+  },
+  "Q2372892": {
+   "name_ko": "",
+   "name_en": "New Albany",
+   "lat": 40.0786,
+   "lon": -82.8206,
+   "country_qid": "Q30"
+  },
+  "Q237896": {
+   "name_ko": "레딩",
+   "name_en": "Reading",
+   "lat": 40.341666666667,
+   "lon": -75.926111111111,
+   "country_qid": "Q30"
+  },
+  "Q239815": {
+   "name_ko": "",
+   "name_en": "Biebergemünd",
+   "lat": 50.166666666667,
+   "lon": 9.2833333333333,
+   "country_qid": "Q183"
+  },
+  "Q2417079": {
+   "name_ko": "",
+   "name_en": "Greenland",
+   "lat": 43.036111111111,
+   "lon": -70.832777777778,
+   "country_qid": "Q30"
+  },
+  "Q2417239": {
+   "name_ko": "",
+   "name_en": "Stratham",
+   "lat": 43.023888888889,
+   "lon": -70.913611111111,
+   "country_qid": "Q30"
+  },
+  "Q2429670": {
+   "name_ko": "캔턴",
+   "name_en": "Canton",
+   "lat": 42.158333333333,
+   "lon": -71.145277777778,
+   "country_qid": "Q30"
+  },
+  "Q24639": {
+   "name_ko": "밴쿠버",
+   "name_en": "Vancouver",
+   "lat": 49.26083333333333,
+   "lon": -123.1138888888889,
+   "country_qid": "Q16"
+  },
+  "Q2483346": {
+   "name_ko": "",
+   "name_en": "Stoke Newington",
+   "lat": 51.5572,
+   "lon": -0.0835,
+   "country_qid": "Q145"
+  },
+  "Q25179": {
+   "name_ko": "",
+   "name_en": "Quarona",
+   "lat": 45.757869,
+   "lon": 8.265721,
+   "country_qid": "Q38"
+  },
+  "Q2545137": {
+   "name_ko": "",
+   "name_en": "425 Market Street",
+   "lat": 37.791164,
+   "lon": -122.398161,
+   "country_qid": "Q30"
+  },
+  "Q2591872": {
+   "name_ko": "소머코츠",
+   "name_en": "Somercotes",
+   "lat": 53.079,
+   "lon": -1.367,
+   "country_qid": "Q145"
+  },
+  "Q2597644": {
+   "name_ko": "",
+   "name_en": "Merriam",
+   "lat": 39.02083,
+   "lon": -94.69361,
+   "country_qid": "Q30"
+  },
+  "Q2634": {
+   "name_ko": "나폴리",
+   "name_en": "Naples",
+   "lat": 40.83583333333333,
+   "lon": 14.248611111111112,
+   "country_qid": "Q38"
+  },
+  "Q264439": {
+   "name_ko": "225 리버티 스트리트",
+   "name_en": "225 Liberty Street",
+   "lat": 40.7125,
+   "lon": -74.015277777778,
+   "country_qid": "Q30"
+  },
+  "Q270230": {
+   "name_ko": "파리 8구",
+   "name_en": "8th arrondissement of Paris",
+   "lat": 48.874166666667,
+   "lon": 2.3111111111111,
+   "country_qid": "Q142"
+  },
+  "Q2758": {
+   "name_ko": "묀헨글라트바흐",
+   "name_en": "Mönchengladbach",
+   "lat": 51.2,
+   "lon": 6.4333333333333,
+   "country_qid": "Q183"
+  },
+  "Q2773": {
+   "name_ko": "브라운슈바이크",
+   "name_en": "Brunswick",
+   "lat": 52.269166666667,
+   "lon": 10.521111111111,
+   "country_qid": "Q183"
+  },
+  "Q2785870": {
+   "name_ko": "",
+   "name_en": "Cedar Mill",
+   "lat": 45.530555555556,
+   "lon": -122.80416666667,
+   "country_qid": "Q30"
+  },
+  "Q279000": {
+   "name_ko": "사우스실즈",
+   "name_en": "South Shields",
+   "lat": 54.995,
+   "lon": -1.43,
+   "country_qid": "Q145"
+  },
+  "Q2807": {
+   "name_ko": "마드리드",
+   "name_en": "Madrid",
+   "lat": 40.41694444444445,
+   "lon": -3.703333333333333,
+   "country_qid": "Q29"
+  },
+  "Q2841135": {
+   "name_ko": "",
+   "name_en": "Arleta",
+   "lat": 34.24194,
+   "lon": -118.42555,
+   "country_qid": "Q30"
+  },
+  "Q2847502": {
+   "name_ko": "",
+   "name_en": "Walled Lake",
+   "lat": 42.537777777778,
+   "lon": -83.481111111111,
+   "country_qid": "Q30"
+  },
+  "Q285": {
+   "name_ko": "코냐크",
+   "name_en": "Cognac",
+   "lat": 45.695833333333,
+   "lon": -0.32916666666667,
+   "country_qid": "Q142"
+  },
+  "Q2861159": {
+   "name_ko": "아리아케",
+   "name_en": "Ariake",
+   "lat": 35.63485277777778,
+   "lon": 139.7929638888889,
+   "country_qid": "Q17"
+  },
+  "Q288781": {
+   "name_ko": "켄징턴",
+   "name_en": "Kensington",
+   "lat": 51.5004,
+   "lon": -0.1909,
+   "country_qid": "Q145"
+  },
+  "Q29371": {
+   "name_ko": "아솔로",
+   "name_en": "Asolo",
+   "lat": 45.8,
+   "lon": 11.916666666667,
+   "country_qid": "Q38"
+  },
+  "Q2974798": {
+   "name_ko": "",
+   "name_en": "cité du Retiro",
+   "lat": 48.8697,
+   "lon": 2.32166,
+   "country_qid": "Q142"
+  },
+  "Q30": {
+   "name_ko": "미국",
+   "name_en": "United States",
+   "lat": 39.828175,
+   "lon": -98.5795,
+   "country_qid": "Q30"
+  },
+  "Q30030049": {
+   "name_ko": "",
+   "name_en": "San Mauro Pascoli",
+   "lat": 44.1089,
+   "lon": 12.41953,
+   "country_qid": "Q38"
+  },
+  "Q3042": {
+   "name_ko": "오펜바흐암마인",
+   "name_en": "Offenbach am Main",
+   "lat": 50.1,
+   "lon": 8.7666666666667,
+   "country_qid": "Q183"
+  },
+  "Q32": {
+   "name_ko": "룩셈부르크",
+   "name_en": "Luxembourg",
+   "lat": 49.77,
+   "lon": 6.13,
+   "country_qid": "Q32"
+  },
+  "Q328451": {
+   "name_ko": "",
+   "name_en": "Chantilly",
+   "lat": 38.894166666667,
+   "lon": -77.431111111111,
+   "country_qid": "Q30"
+  },
+  "Q3317048": {
+   "name_ko": "미타",
+   "name_en": "Mita",
+   "lat": 35.648963888888886,
+   "lon": 139.7429388888889,
+   "country_qid": "Q17"
+  },
+  "Q33959": {
+   "name_ko": "니스",
+   "name_en": "Nice",
+   "lat": 43.701944444444,
+   "lon": 7.2683333333333,
+   "country_qid": "Q142"
+  },
+  "Q340": {
+   "name_ko": "몬트리올",
+   "name_en": "Montreal",
+   "lat": 45.5033426,
+   "lon": -73.5868411,
+   "country_qid": "Q16"
+  },
+  "Q34001": {
+   "name_ko": "루베",
+   "name_en": "Roubaix",
+   "lat": 50.69,
+   "lon": 3.1816666666667,
+   "country_qid": "Q142"
+  },
+  "Q34006": {
+   "name_ko": "할리우드",
+   "name_en": "Hollywood",
+   "lat": 34.098333333333336,
+   "lon": -118.32666666666667,
+   "country_qid": "Q30"
+  },
+  "Q3437": {
+   "name_ko": "페루자",
+   "name_en": "Perugia",
+   "lat": 43.11191816,
+   "lon": 12.38854847,
+   "country_qid": "Q38"
+  },
+  "Q34535": {
+   "name_ko": "",
+   "name_en": "Sant'Angelo di Piove di Sacco",
+   "lat": 45.345555555556,
+   "lon": 12.007222222222,
+   "country_qid": "Q38"
+  },
+  "Q3460878": {
+   "name_ko": "",
+   "name_en": "Waverly",
+   "lat": 42.0053,
+   "lon": -76.5378,
+   "country_qid": "Q30"
+  },
+  "Q34621": {
+   "name_ko": "",
+   "name_en": "Campodarsego",
+   "lat": 45.5,
+   "lon": 11.916666666667,
+   "country_qid": "Q38"
+  },
+  "Q34932": {
+   "name_ko": "브리즈번",
+   "name_en": "Brisbane",
+   "lat": -27.467777777778,
+   "lon": 153.02777777778,
+   "country_qid": "Q408"
+  },
+  "Q35765": {
+   "name_ko": "오사카시",
+   "name_en": "Osaka",
+   "lat": 34.69375,
+   "lon": 135.5021111111111,
+   "country_qid": "Q17"
+  },
+  "Q36091": {
+   "name_ko": "미니애폴리스",
+   "name_en": "Minneapolis",
+   "lat": 44.981944444444444,
+   "lon": -93.26916666666666,
+   "country_qid": "Q30"
+  },
+  "Q36376": {
+   "name_ko": "몬테그라나로",
+   "name_en": "Montegranaro",
+   "lat": 43.233219444444,
+   "lon": 13.6322,
+   "country_qid": "Q38"
+  },
+  "Q36471": {
+   "name_ko": "폼페이 (캄파니아 주)",
+   "name_en": "Pompei",
+   "lat": 40.75,
+   "lon": 14.5,
+   "country_qid": "Q38"
+  },
+  "Q365": {
+   "name_ko": "쾰른",
+   "name_en": "Cologne",
+   "lat": 50.942222222222,
+   "lon": 6.9577777777778,
+   "country_qid": "Q183"
+  },
+  "Q371112": {
+   "name_ko": "안디메슈크",
+   "name_en": "Andimeshk",
+   "lat": 32.47194600710783,
+   "lon": 48.3467008859805,
+   "country_qid": "Q794"
+  },
+  "Q37320": {
+   "name_ko": "클리블랜드",
+   "name_en": "Cleveland",
+   "lat": 41.49916666666667,
+   "lon": -81.69472222222223,
+   "country_qid": "Q30"
+  },
+  "Q373969": {
+   "name_ko": "",
+   "name_en": "Sauternes",
+   "lat": 44.531666666667,
+   "lon": -0.34277777777778,
+   "country_qid": "Q142"
+  },
+  "Q3791": {
+   "name_ko": "라팅엔",
+   "name_en": "Ratingen",
+   "lat": 51.3,
+   "lon": 6.85,
+   "country_qid": "Q183"
+  },
+  "Q38": {
+   "name_ko": "이탈리아",
+   "name_en": "Italy",
+   "lat": 42.5,
+   "lon": 12.5,
+   "country_qid": "Q38"
+  },
+  "Q38022": {
+   "name_ko": "세인트루이스",
+   "name_en": "St. Louis",
+   "lat": 38.62638888888889,
+   "lon": -90.19944444444444,
+   "country_qid": "Q30"
+  },
+  "Q382095": {
+   "name_ko": "",
+   "name_en": "Trégunc",
+   "lat": 47.855833333333,
+   "lon": -3.8519444444444,
+   "country_qid": "Q142"
+  },
+  "Q39042": {
+   "name_ko": "샤이엔",
+   "name_en": "Cheyenne",
+   "lat": 41.145555555556,
+   "lon": -104.80194444444,
+   "country_qid": "Q30"
+  },
+  "Q39121": {
+   "name_ko": "리즈",
+   "name_en": "Leeds",
+   "lat": 53.7975,
+   "lon": -1.5436111111111113,
+   "country_qid": "Q145"
+  },
+  "Q39395": {
+   "name_ko": "",
+   "name_en": "Sovico",
+   "lat": 45.65,
+   "lon": 9.2666666666667,
+   "country_qid": "Q38"
+  },
+  "Q397343": {
+   "name_ko": "솔리헐",
+   "name_en": "Solihull",
+   "lat": 52.413,
+   "lon": -1.772,
+   "country_qid": "Q145"
+  },
+  "Q39899": {
+   "name_ko": "아고르도",
+   "name_en": "Agordo",
+   "lat": 46.282222222222,
+   "lon": 12.034444444444,
+   "country_qid": "Q38"
+  },
+  "Q40170": {
+   "name_ko": "폰차소",
+   "name_en": "Fonzaso",
+   "lat": 46.016666666667,
+   "lon": 11.8,
+   "country_qid": "Q38"
+  },
+  "Q40435": {
+   "name_ko": "버펄로",
+   "name_en": "Buffalo",
+   "lat": 42.88638888888889,
+   "lon": -78.87805555555556,
+   "country_qid": "Q30"
+  },
+  "Q40553": {
+   "name_ko": "브루심피아노",
+   "name_en": "Brusimpiano",
+   "lat": 45.95,
+   "lon": 8.8833333333333,
+   "country_qid": "Q38"
+  },
+  "Q4093": {
+   "name_ko": "글래스고",
+   "name_en": "Glasgow",
+   "lat": 55.861111111111114,
+   "lon": -4.25,
+   "country_qid": "Q145"
+  },
+  "Q40962": {
+   "name_ko": "알비차테",
+   "name_en": "Albizzate",
+   "lat": 45.716666666667,
+   "lon": 8.8,
+   "country_qid": "Q38"
+  },
+  "Q41057": {
+   "name_ko": "토피카",
+   "name_en": "Topeka",
+   "lat": 39.04833,
+   "lon": -95.67804,
+   "country_qid": "Q30"
+  },
+  "Q41180389": {
+   "name_ko": "",
+   "name_en": "Brienner Straße 10 (München)",
+   "lat": 48.143307,
+   "lon": 11.5751,
+   "country_qid": "Q183"
+  },
+  "Q41262": {
+   "name_ko": "노팅엄",
+   "name_en": "Nottingham",
+   "lat": 52.95333333333333,
+   "lon": -1.15,
+   "country_qid": "Q145"
+  },
+  "Q41876": {
+   "name_ko": "랭스",
+   "name_en": "Reims",
+   "lat": 49.265277777778,
+   "lon": 4.0286111111111,
+   "country_qid": "Q142"
+  },
+  "Q42446": {
+   "name_ko": "스카파티",
+   "name_en": "Scafati",
+   "lat": 40.75361111111111,
+   "lon": 14.525277777777777,
+   "country_qid": "Q38"
+  },
+  "Q42890": {
+   "name_ko": "카스틸리오네델레스티비에레",
+   "name_en": "Castiglione delle Stiviere",
+   "lat": 45.4,
+   "lon": 10.5,
+   "country_qid": "Q38"
+  },
+  "Q430464": {
+   "name_ko": "디어본",
+   "name_en": "Dearborn",
+   "lat": 42.311330555556,
+   "lon": -83.213480555556,
+   "country_qid": "Q30"
+  },
+  "Q43295": {
+   "name_ko": "빌뇌브다스크",
+   "name_en": "Villeneuve-d'Ascq",
+   "lat": 50.622777777778,
+   "lon": 3.1441666666667,
+   "country_qid": "Q142"
+  },
+  "Q43668": {
+   "name_ko": "루이빌",
+   "name_en": "Louisville",
+   "lat": 38.25611111111111,
+   "lon": -85.75138888888888,
+   "country_qid": "Q30"
+  },
+  "Q43788": {
+   "name_ko": "매디슨",
+   "name_en": "Madison",
+   "lat": 43.07472222222222,
+   "lon": -89.38416666666667,
+   "country_qid": "Q30"
+  },
+  "Q44500": {
+   "name_ko": "",
+   "name_en": "Weißenburg in Bayern",
+   "lat": 49.030555555556,
+   "lon": 10.971944444444,
+   "country_qid": "Q183"
+  },
+  "Q445058": {
+   "name_ko": "알트린캠",
+   "name_en": "Altrincham",
+   "lat": 53.383372222222,
+   "lon": -2.3556694444444,
+   "country_qid": "Q145"
+  },
+  "Q45656": {
+   "name_ko": "리모주",
+   "name_en": "Limoges",
+   "lat": 45.834444444444,
+   "lon": 1.2616666666667,
+   "country_qid": "Q142"
+  },
+  "Q462161": {
+   "name_ko": "커노샤",
+   "name_en": "Kenosha",
+   "lat": 42.582222222222,
+   "lon": -87.845555555556,
+   "country_qid": "Q30"
+  },
+  "Q462177": {
+   "name_ko": "화이트플레인스",
+   "name_en": "White Plains",
+   "lat": 41.0325,
+   "lon": -73.76666666666667,
+   "country_qid": "Q30"
+  },
+  "Q46235": {
+   "name_ko": "트레비냐노",
+   "name_en": "Trevignano",
+   "lat": 45.733501,
+   "lon": 12.0940161,
+   "country_qid": "Q38"
+  },
+  "Q46357": {
+   "name_ko": "",
+   "name_en": "Breganze",
+   "lat": 45.7,
+   "lon": 11.566666666667,
+   "country_qid": "Q38"
+  },
+  "Q46634": {
+   "name_ko": "자베라델몬텔로",
+   "name_en": "Giavera del Montello",
+   "lat": 45.8,
+   "lon": 12.166666666667,
+   "country_qid": "Q38"
+  },
+  "Q46806": {
+   "name_ko": "몬테벨루나",
+   "name_en": "Montebelluna",
+   "lat": 45.775277777778,
+   "lon": 12.038888888889,
+   "country_qid": "Q38"
+  },
+  "Q47094": {
+   "name_ko": "바사노델그라파",
+   "name_en": "Bassano del Grappa",
+   "lat": 45.766666666666666,
+   "lon": 11.734166666666667,
+   "country_qid": "Q38"
+  },
+  "Q47164": {
+   "name_ko": "샌타모니카",
+   "name_en": "Santa Monica",
+   "lat": 34.021944444444,
+   "lon": -118.48138888889,
+   "country_qid": "Q30"
+  },
+  "Q47265": {
+   "name_ko": "팰로앨토",
+   "name_en": "Palo Alto",
+   "lat": 37.44444444444444,
+   "lon": -122.16,
+   "country_qid": "Q30"
+  },
+  "Q472675": {
+   "name_ko": "프레더릭",
+   "name_en": "Frederick",
+   "lat": 39.42638888888889,
+   "lon": -77.42027777777778,
+   "country_qid": "Q30"
+  },
+  "Q47420": {
+   "name_ko": "마세르",
+   "name_en": "Maser",
+   "lat": 45.816666666667,
+   "lon": 11.983333333333,
+   "country_qid": "Q38"
+  },
+  "Q47465": {
+   "name_ko": "엑상프로방스",
+   "name_en": "Aix-en-Provence",
+   "lat": 43.527777777778,
+   "lon": 5.4455555555556,
+   "country_qid": "Q142"
+  },
+  "Q474655": {
+   "name_ko": "웨스트레이크빌리지",
+   "name_en": "Westlake Village",
+   "lat": 34.141944444444,
+   "lon": -118.81944444444,
+   "country_qid": "Q30"
+  },
+  "Q47614": {
+   "name_ko": "빌라프랑카 디 베로나",
+   "name_en": "Villafranca di Verona",
+   "lat": 45.35,
+   "lon": 10.85,
+   "country_qid": "Q38"
+  },
+  "Q47638": {
+   "name_ko": "",
+   "name_en": "Novedrate",
+   "lat": 45.7001834,
+   "lon": 9.1334797,
+   "country_qid": "Q38"
+  },
+  "Q47822": {
+   "name_ko": "베리",
+   "name_en": "Bury",
+   "lat": 53.59315,
+   "lon": -2.2985527777778,
+   "country_qid": "Q145"
+  },
+  "Q48062": {
+   "name_ko": "",
+   "name_en": "Piovene Rocchette",
+   "lat": 45.766666666667,
+   "lon": 11.433333333333,
+   "country_qid": "Q38"
+  },
+  "Q482520": {
+   "name_ko": "홀러데이",
+   "name_en": "Holladay",
+   "lat": 40.656388888889,
+   "lon": -111.81944444444,
+   "country_qid": "Q30"
+  },
+  "Q482657": {
+   "name_ko": "로건",
+   "name_en": "Logan",
+   "lat": 41.737777777778,
+   "lon": -111.83083333333,
+   "country_qid": "Q30"
+  },
+  "Q48320": {
+   "name_ko": "고베시",
+   "name_en": "Kobe",
+   "lat": 34.69016666666667,
+   "lon": 135.19544444444443,
+   "country_qid": "Q17"
+  },
+  "Q489197": {
+   "name_ko": "토런스",
+   "name_en": "Torrance",
+   "lat": 33.8358492,
+   "lon": -118.3406288,
+   "country_qid": "Q30"
+  },
+  "Q48958": {
+   "name_ko": "뇌이쉬르센",
+   "name_en": "Neuilly-sur-Seine",
+   "lat": 48.887222222222,
+   "lon": 2.2675,
+   "country_qid": "Q142"
+  },
+  "Q489902": {
+   "name_ko": "뇌르틀링겐",
+   "name_en": "Nördlingen",
+   "lat": 48.85,
+   "lon": 10.5,
+   "country_qid": "Q183"
+  },
+  "Q490": {
+   "name_ko": "밀라노",
+   "name_en": "Milan",
+   "lat": 45.466944444444,
+   "lon": 9.19,
+   "country_qid": "Q38"
+  },
+  "Q490434": {
+   "name_ko": "벤투라",
+   "name_en": "Ventura",
+   "lat": 34.26778,
+   "lon": -119.254206,
+   "country_qid": "Q30"
+  },
+  "Q490592": {
+   "name_ko": "덴노지구",
+   "name_en": "Tennōji Ward",
+   "lat": 34.657777777778,
+   "lon": 135.51944444444,
+   "country_qid": "Q17"
+  },
+  "Q491066": {
+   "name_ko": "종로",
+   "name_en": "Jong-ro",
+   "lat": 37.57295,
+   "lon": 126.979358,
+   "country_qid": "Q884"
+  },
+  "Q491099": {
+   "name_ko": "칼즈배드",
+   "name_en": "Carlsbad",
+   "lat": 33.158267,
+   "lon": -117.350996,
+   "country_qid": "Q30"
+  },
+  "Q49147": {
+   "name_ko": "뉴베드퍼드",
+   "name_en": "New Bedford",
+   "lat": 41.636111111111,
+   "lon": -70.934722222222,
+   "country_qid": "Q30"
+  },
+  "Q49169": {
+   "name_ko": "스탬퍼드",
+   "name_en": "Stamford",
+   "lat": 41.096666666667,
+   "lon": -73.552222222222,
+   "country_qid": "Q30"
+  },
+  "Q49219": {
+   "name_ko": "어바인",
+   "name_en": "Irvine",
+   "lat": 33.684166666667,
+   "lon": -117.7925,
+   "country_qid": "Q30"
+  },
+  "Q49227": {
+   "name_ko": "윈스턴세일럼",
+   "name_en": "Winston-Salem",
+   "lat": 36.1025,
+   "lon": -80.260555555556,
+   "country_qid": "Q30"
+  },
+  "Q49238": {
+   "name_ko": "그린즈버러",
+   "name_en": "Greensboro",
+   "lat": 36.0725,
+   "lon": -79.79027777777777,
+   "country_qid": "Q30"
+  },
+  "Q49247": {
+   "name_ko": "애너하임",
+   "name_en": "Anaheim",
+   "lat": 33.836111111111,
+   "lon": -117.88972222222,
+   "country_qid": "Q30"
+  },
+  "Q49266": {
+   "name_ko": "위치토",
+   "name_en": "Wichita",
+   "lat": 37.688888888889,
+   "lon": -97.336111111111,
+   "country_qid": "Q30"
+  },
+  "Q49267": {
+   "name_ko": "헨더슨",
+   "name_en": "Henderson",
+   "lat": 36.031666666667,
+   "lon": -114.98138888889,
+   "country_qid": "Q30"
+  },
+  "Q493378": {
+   "name_ko": "컬버시티",
+   "name_en": "Culver City",
+   "lat": 34.008055555556,
+   "lon": -118.40138888889,
+   "country_qid": "Q30"
+  },
+  "Q494707": {
+   "name_ko": "코로나",
+   "name_en": "Corona",
+   "lat": 33.866666666667,
+   "lon": -117.56666666667,
+   "country_qid": "Q30"
+  },
+  "Q4949934": {
+   "name_ko": "",
+   "name_en": "Boundary Estate",
+   "lat": 51.5259,
+   "lon": -0.0748,
+   "country_qid": "Q145"
+  },
+  "Q495": {
+   "name_ko": "토리노",
+   "name_en": "Turin",
+   "lat": 45.079166666666666,
+   "lon": 7.676111111111111,
+   "country_qid": "Q38"
+  },
+  "Q495377": {
+   "name_ko": "리치먼드",
+   "name_en": "Richmond",
+   "lat": 37.935833333333,
+   "lon": -122.34777777778,
+   "country_qid": "Q30"
+  },
+  "Q499196": {
+   "name_ko": "코스타메사",
+   "name_en": "Costa Mesa",
+   "lat": 33.67,
+   "lon": -117.91,
+   "country_qid": "Q30"
+  },
+  "Q50192": {
+   "name_ko": "강서구",
+   "name_en": "Gangseo District",
+   "lat": 37.550983,
+   "lon": 126.849548,
+   "country_qid": "Q884"
+  },
+  "Q502767": {
+   "name_ko": "",
+   "name_en": "Gersthofen",
+   "lat": 48.416666666667,
+   "lon": 10.866666666667,
+   "country_qid": "Q183"
+  },
+  "Q50397": {
+   "name_ko": "분당구",
+   "name_en": "Bundang",
+   "lat": 37.382780555556,
+   "lon": 127.11890555556,
+   "country_qid": "Q884"
+  },
+  "Q50411": {
+   "name_ko": "성동구",
+   "name_en": "Seongdong District",
+   "lat": 37.563375,
+   "lon": 127.037033,
+   "country_qid": "Q884"
+  },
+  "Q505002": {
+   "name_ko": "",
+   "name_en": "Bindlach",
+   "lat": 49.981111111111,
+   "lon": 11.611388888889,
+   "country_qid": "Q183"
+  },
+  "Q506323": {
+   "name_ko": "",
+   "name_en": "Tettnang",
+   "lat": 47.670833333333,
+   "lon": 9.5875,
+   "country_qid": "Q183"
+  },
+  "Q5083": {
+   "name_ko": "시애틀",
+   "name_en": "Seattle",
+   "lat": 47.605,
+   "lon": -122.33,
+   "country_qid": "Q30"
+  },
+  "Q5092": {
+   "name_ko": "볼티모어",
+   "name_en": "Baltimore",
+   "lat": 39.286388888889,
+   "lon": -76.615,
+   "country_qid": "Q30"
+  },
+  "Q509676": {
+   "name_ko": "",
+   "name_en": "Schwabmünchen",
+   "lat": 48.178888888889,
+   "lon": 10.755,
+   "country_qid": "Q183"
+  },
+  "Q512640": {
+   "name_ko": "",
+   "name_en": "Rastede",
+   "lat": 53.25,
+   "lon": 8.2,
+   "country_qid": "Q183"
+  },
+  "Q51376": {
+   "name_ko": "펜네",
+   "name_en": "Penne",
+   "lat": 42.45,
+   "lon": 13.916666666666666,
+   "country_qid": "Q38"
+  },
+  "Q51689": {
+   "name_ko": "플레이노",
+   "name_en": "Plano",
+   "lat": 33.05,
+   "lon": -96.75,
+   "country_qid": "Q30"
+  },
+  "Q517708": {
+   "name_ko": "",
+   "name_en": "Sunderland",
+   "lat": 43.0712553,
+   "lon": -73.0690183,
+   "country_qid": "Q30"
+  },
+  "Q52465": {
+   "name_ko": "웨스트밸리시티",
+   "name_en": "West Valley City",
+   "lat": 40.689166666667,
+   "lon": -111.99388888889,
+   "country_qid": "Q30"
+  },
+  "Q525659": {
+   "name_ko": "이트슈타인",
+   "name_en": "Idstein",
+   "lat": 50.220555555556,
+   "lon": 8.2691666666667,
+   "country_qid": "Q183"
+  },
+  "Q526524": {
+   "name_ko": "",
+   "name_en": "Vierkirchen",
+   "lat": 48.36594633524949,
+   "lon": 11.460173469944436,
+   "country_qid": "Q183"
+  },
+  "Q532986": {
+   "name_ko": "",
+   "name_en": "Stephanskirchen",
+   "lat": 47.85,
+   "lon": 12.183333333333,
+   "country_qid": "Q183"
+  },
+  "Q54195": {
+   "name_ko": "웨이머스",
+   "name_en": "Weymouth",
+   "lat": 42.220833333333,
+   "lon": -70.940277777778,
+   "country_qid": "Q30"
+  },
+  "Q54217": {
+   "name_ko": "노워크",
+   "name_en": "Norwalk",
+   "lat": 41.093888888889,
+   "lon": -73.419722222222,
+   "country_qid": "Q30"
+  },
+  "Q546": {
+   "name_ko": "트리에스테",
+   "name_en": "Trieste",
+   "lat": 45.65027777777778,
+   "lon": 13.770277777777778,
+   "country_qid": "Q172579"
+  },
+  "Q5475": {
+   "name_ko": "트레비소",
+   "name_en": "Treviso",
+   "lat": 45.66583333333333,
+   "lon": 12.245555555555555,
+   "country_qid": "Q38"
+  },
+  "Q5489": {
+   "name_ko": "트루아",
+   "name_en": "Troyes",
+   "lat": 48.298888888889,
+   "lon": 4.0780555555556,
+   "country_qid": "Q142"
+  },
+  "Q552108": {
+   "name_ko": "",
+   "name_en": "Mulfingen",
+   "lat": 49.333333333333,
+   "lon": 9.8,
+   "country_qid": "Q183"
+  },
+  "Q5628": {
+   "name_ko": "",
+   "name_en": "Schmallenberg",
+   "lat": 51.15361111111111,
+   "lon": 8.285277777777777,
+   "country_qid": "Q183"
+  },
+  "Q565982": {
+   "name_ko": "",
+   "name_en": "Annecy-le-Vieux",
+   "lat": 45.919166666667,
+   "lon": 6.1419444444444,
+   "country_qid": "Q142"
+  },
+  "Q568610": {
+   "name_ko": "맨해튼비치",
+   "name_en": "Manhattan Beach",
+   "lat": 33.888888888889,
+   "lon": -118.40527777778,
+   "country_qid": "Q30"
+  },
+  "Q573945": {
+   "name_ko": "",
+   "name_en": "Weilrod",
+   "lat": 50.345555555556,
+   "lon": 8.3827083333333,
+   "country_qid": "Q183"
+  },
+  "Q574192": {
+   "name_ko": "그린빌",
+   "name_en": "Greenville",
+   "lat": 34.844444444444,
+   "lon": -82.385555555556,
+   "country_qid": "Q30"
+  },
+  "Q574811": {
+   "name_ko": "",
+   "name_en": "Mittenwalde",
+   "lat": 52.266666666667,
+   "lon": 13.533333333333,
+   "country_qid": "Q183"
+  },
+  "Q586528": {
+   "name_ko": "판소 로블스",
+   "name_en": "Paso Robles",
+   "lat": 35.63,
+   "lon": -120.66,
+   "country_qid": "Q30"
+  },
+  "Q587996": {
+   "name_ko": "카우스",
+   "name_en": "Cowes",
+   "lat": 50.7595,
+   "lon": -1.3002,
+   "country_qid": "Q145"
+  },
+  "Q5917": {
+   "name_ko": "헌팅턴비치",
+   "name_en": "Huntington Beach",
+   "lat": 33.692777777778,
+   "lon": -117.99972222222,
+   "country_qid": "Q30"
+  },
+  "Q59297": {
+   "name_ko": "산텔피디오아마레",
+   "name_en": "Sant'Elpidio a Mare",
+   "lat": 43.229488888889,
+   "lon": 13.686125,
+   "country_qid": "Q38"
+  },
+  "Q593039": {
+   "name_ko": "실비치",
+   "name_en": "Seal Beach",
+   "lat": 33.759166666667,
+   "lon": -118.0825,
+   "country_qid": "Q30"
+  },
+  "Q60": {
+   "name_ko": "뉴욕",
+   "name_en": "New York City",
+   "lat": 40.71277777777778,
+   "lon": -74.00611111111111,
+   "country_qid": "Q30"
+  },
+  "Q6106": {
+   "name_ko": "포틀랜드",
+   "name_en": "Portland",
+   "lat": 45.515,
+   "lon": -122.67916666666666,
+   "country_qid": "Q30"
+  },
+  "Q617": {
+   "name_ko": "파도바",
+   "name_en": "Padua",
+   "lat": 45.40777777777778,
+   "lon": 11.873333333333333,
+   "country_qid": "Q38"
+  },
+  "Q61835": {
+   "name_ko": "",
+   "name_en": "Weikersheim",
+   "lat": 49.481666666667,
+   "lon": 9.8991666666667,
+   "country_qid": "Q183"
+  },
+  "Q62": {
+   "name_ko": "샌프란시스코",
+   "name_en": "San Francisco",
+   "lat": 37.775,
+   "lon": -122.41944444444445,
+   "country_qid": "Q30"
+  },
+  "Q622": {
+   "name_ko": "루트비히스부르크",
+   "name_en": "Ludwigsburg",
+   "lat": 48.8975,
+   "lon": 9.1919444444444,
+   "country_qid": "Q183"
+  },
+  "Q6247": {
+   "name_ko": "만토바",
+   "name_en": "Mantua",
+   "lat": 45.156388888889,
+   "lon": 10.791111111111,
+   "country_qid": "Q172579"
+  },
+  "Q625458": {
+   "name_ko": "카멀바이더시",
+   "name_en": "Carmel-by-the-Sea",
+   "lat": 36.555277777778,
+   "lon": -121.92333333333,
+   "country_qid": "Q30"
+  },
+  "Q628": {
+   "name_ko": "베르가모",
+   "name_en": "Bergamo",
+   "lat": 45.695,
+   "lon": 9.67,
+   "country_qid": "Q38"
+  },
+  "Q6285": {
+   "name_ko": "바레세",
+   "name_en": "Varese",
+   "lat": 45.816666666667,
+   "lon": 8.8333333333333,
+   "country_qid": "Q38"
+  },
+  "Q629088": {
+   "name_ko": "칼라바사스",
+   "name_en": "Calabasas",
+   "lat": 34.133333333333,
+   "lon": -118.65,
+   "country_qid": "Q30"
+  },
+  "Q631186": {
+   "name_ko": "토머스빌",
+   "name_en": "Thomasville",
+   "lat": 35.885833333333,
+   "lon": -80.077222222222,
+   "country_qid": "Q30"
+  },
+  "Q6346": {
+   "name_ko": "인디애나폴리스",
+   "name_en": "Indianapolis",
+   "lat": 39.768611111111,
+   "lon": -86.158055555556,
+   "country_qid": "Q30"
+  },
+  "Q636592": {
+   "name_ko": "",
+   "name_en": "Balbigny",
+   "lat": 45.818055555556,
+   "lon": 4.1872222222222,
+   "country_qid": "Q142"
+  },
+  "Q638662": {
+   "name_ko": "",
+   "name_en": "Ardbeg",
+   "lat": 55.640338,
+   "lon": -6.108935,
+   "country_qid": "Q145"
+  },
+  "Q64": {
+   "name_ko": "베를린",
+   "name_en": "Berlin",
+   "lat": 52.516666666667,
+   "lon": 13.383333333333,
+   "country_qid": "Q148499"
+  },
+  "Q641": {
+   "name_ko": "베네치아",
+   "name_en": "Venice",
+   "lat": 45.439722222222,
+   "lon": 12.331944444444,
+   "country_qid": "Q38"
+  },
+  "Q641274": {
+   "name_ko": "서스크",
+   "name_en": "Thirsk",
+   "lat": 54.232730555556,
+   "lon": -1.34205,
+   "country_qid": "Q145"
+  },
+  "Q65": {
+   "name_ko": "로스앤젤레스",
+   "name_en": "Los Angeles",
+   "lat": 34.05223,
+   "lon": -118.24368,
+   "country_qid": "Q30"
+  },
+  "Q6526": {
+   "name_ko": "볼차노",
+   "name_en": "Bolzano",
+   "lat": 46.498113,
+   "lon": 11.35478,
+   "country_qid": "Q38"
+  },
+  "Q6537": {
+   "name_ko": "비첸차",
+   "name_en": "Vicenza",
+   "lat": 45.55,
+   "lon": 11.55,
+   "country_qid": "Q38"
+  },
+  "Q658402": {
+   "name_ko": "",
+   "name_en": "Citrus Heights",
+   "lat": 38.69,
+   "lon": -121.29,
+   "country_qid": "Q30"
+  },
+  "Q665489": {
+   "name_ko": "턴브리지 웰즈",
+   "name_en": "Royal Tunbridge Wells",
+   "lat": 51.132,
+   "lon": 0.263,
+   "country_qid": "Q145"
+  },
+  "Q6696": {
+   "name_ko": "글라스휘테",
+   "name_en": "Glashütte",
+   "lat": 50.85,
+   "lon": 13.783333333333,
+   "country_qid": "Q183"
+  },
+  "Q6730": {
+   "name_ko": "페르피냥",
+   "name_en": "Perpignan",
+   "lat": 42.6975,
+   "lon": 2.8947222222222,
+   "country_qid": "Q142"
+  },
+  "Q675070": {
+   "name_ko": "샌클레멘테",
+   "name_en": "San Clemente",
+   "lat": 33.437777777778,
+   "lon": -117.62027777778,
+   "country_qid": "Q30"
+  },
+  "Q675178": {
+   "name_ko": "",
+   "name_en": "Vallée de Joux",
+   "lat": 46.583333333333,
+   "lon": 6.2166666666667,
+   "country_qid": "Q39"
+  },
+  "Q676583": {
+   "name_ko": "",
+   "name_en": "Neustadt (Wied)",
+   "lat": 50.620833333333,
+   "lon": 7.4288888888889,
+   "country_qid": "Q183"
+  },
+  "Q67760": {
+   "name_ko": "스타비오",
+   "name_en": "Stabio",
+   "lat": 45.85,
+   "lon": 8.9333333333333,
+   "country_qid": "Q39"
+  },
+  "Q6910": {
+   "name_ko": "뒬멘",
+   "name_en": "Dülmen",
+   "lat": 51.830833333333,
+   "lon": 7.2783333333333,
+   "country_qid": "Q183"
+  },
+  "Q69974": {
+   "name_ko": "",
+   "name_en": "Cortébert",
+   "lat": 47.183333333333,
+   "lon": 7.1,
+   "country_qid": "Q39"
+  },
+  "Q71628": {
+   "name_ko": "아르차노",
+   "name_en": "Arzano",
+   "lat": 40.915277777778,
+   "lon": 14.268055555556,
+   "country_qid": "Q38"
+  },
+  "Q7203174": {
+   "name_ko": "",
+   "name_en": "Playa del Rey",
+   "lat": 33.94889,
+   "lon": -118.44472,
+   "country_qid": "Q30"
+  },
+  "Q727": {
+   "name_ko": "암스테르담",
+   "name_en": "Amsterdam",
+   "lat": 52.36666666666667,
+   "lon": 4.883333333333333,
+   "country_qid": "Q55"
+  },
+  "Q727297": {
+   "name_ko": "",
+   "name_en": "Romilly-sur-Seine",
+   "lat": 48.515833333333,
+   "lon": 3.7266666666667,
+   "country_qid": "Q142"
+  },
+  "Q740589": {
+   "name_ko": "",
+   "name_en": "Northville",
+   "lat": 42.433333333333,
+   "lon": -83.483333333333,
+   "country_qid": "Q30"
+  },
+  "Q743535": {
+   "name_ko": "첼시",
+   "name_en": "Chelsea",
+   "lat": 51.4875,
+   "lon": -0.1684,
+   "country_qid": "Q145"
+  },
+  "Q746052": {
+   "name_ko": "긴자",
+   "name_en": "Ginza",
+   "lat": 35.67135555555556,
+   "lon": 139.76562222222222,
+   "country_qid": "Q17"
+  },
+  "Q7473516": {
+   "name_ko": "도쿄",
+   "name_en": "Tokyo",
+   "lat": 35.683889,
+   "lon": 139.774444,
+   "country_qid": "Q17"
+  },
+  "Q748210": {
+   "name_ko": "",
+   "name_en": "",
+   "lat": 44.88554,
+   "lon": 8.6775,
+   "country_qid": "Q38"
+  },
+  "Q752671": {
+   "name_ko": "레이크포리스트",
+   "name_en": "Lake Forest",
+   "lat": 33.641666666667,
+   "lon": -117.69083333333,
+   "country_qid": "Q30"
+  },
+  "Q754478": {
+   "name_ko": "체비체이스",
+   "name_en": "Chevy Chase",
+   "lat": 38.9711,
+   "lon": -77.0764,
+   "country_qid": "Q30"
+  },
+  "Q771": {
+   "name_ko": "매사추세츠주",
+   "name_en": "Massachusetts",
+   "lat": 42.3,
+   "lon": -71.8,
+   "country_qid": "Q30"
+  },
+  "Q773853": {
+   "name_ko": "베니스",
+   "name_en": "Venice",
+   "lat": 33.990833333333335,
+   "lon": -118.45916666666666,
+   "country_qid": "Q30"
+  },
+  "Q783570": {
+   "name_ko": "",
+   "name_en": "Market Harborough",
+   "lat": 52.4775,
+   "lon": -0.9206,
+   "country_qid": "Q145"
+  },
+  "Q79848": {
+   "name_ko": "사우샘프턴",
+   "name_en": "Southampton",
+   "lat": 50.906666666666666,
+   "lon": -1.4044444444444444,
+   "country_qid": "Q145"
+  },
+  "Q81856": {
+   "name_ko": "비버턴",
+   "name_en": "Beaverton",
+   "lat": 45.486944444444,
+   "lon": -122.80361111111,
+   "country_qid": "Q30"
+  },
+  "Q82053": {
+   "name_ko": "",
+   "name_en": "Pfullingen",
+   "lat": 48.465555555556,
+   "lon": 9.2261111111111,
+   "country_qid": "Q183"
+  },
+  "Q823107": {
+   "name_ko": "",
+   "name_en": "Bernardsville",
+   "lat": 40.730555555556,
+   "lon": -74.5925,
+   "country_qid": "Q30"
+  },
+  "Q82616": {
+   "name_ko": "바르베리노디무젤로",
+   "name_en": "Barberino di Mugello",
+   "lat": 44,
+   "lon": 11.233333333333,
+   "country_qid": "Q38"
+  },
+  "Q82636": {
+   "name_ko": "캄피비센치오",
+   "name_en": "Campi Bisenzio",
+   "lat": 43.825555555556,
+   "lon": 11.133333333333,
+   "country_qid": "Q38"
+  },
+  "Q82842": {
+   "name_ko": "스칸디치",
+   "name_en": "Scandicci",
+   "lat": 43.754444444444445,
+   "lon": 11.189444444444444,
+   "country_qid": "Q38"
+  },
+  "Q82881": {
+   "name_ko": "",
+   "name_en": "Metzingen",
+   "lat": 48.536666666667,
+   "lon": 9.2858333333333,
+   "country_qid": "Q183"
+  },
+  "Q82886": {
+   "name_ko": "",
+   "name_en": "Schramberg",
+   "lat": 48.226944444444,
+   "lon": 8.3841666666667,
+   "country_qid": "Q183"
+  },
+  "Q83065": {
+   "name_ko": "레스터",
+   "name_en": "Leicester",
+   "lat": 52.63611111111111,
+   "lon": -1.1330555555555555,
+   "country_qid": "Q145"
+  },
+  "Q837109": {
+   "name_ko": "더블린",
+   "name_en": "Dublin",
+   "lat": 37.714167,
+   "lon": -121.9125,
+   "country_qid": "Q30"
+  },
+  "Q84": {
+   "name_ko": "런던",
+   "name_en": "London",
+   "lat": 51.507222222222,
+   "lon": -0.1275,
+   "country_qid": "Q2277"
+  },
+  "Q841345": {
+   "name_ko": "",
+   "name_en": "Domancy",
+   "lat": 45.913611111111,
+   "lon": 6.6483333333333,
+   "country_qid": "Q142"
+  },
+  "Q844008": {
+   "name_ko": "켄트",
+   "name_en": "Kent",
+   "lat": 47.382777777778,
+   "lon": -122.22694444444,
+   "country_qid": "Q30"
+  },
+  "Q846044": {
+   "name_ko": "카니",
+   "name_en": "Kearney",
+   "lat": 40.7,
+   "lon": -99.083333333333,
+   "country_qid": "Q30"
+  },
+  "Q846402": {
+   "name_ko": "유니언시티",
+   "name_en": "Union City",
+   "lat": 37.596388888889,
+   "lon": -122.04833333333,
+   "country_qid": "Q30"
+  },
+  "Q852684": {
+   "name_ko": "매리에타",
+   "name_en": "Marietta",
+   "lat": 33.953333333333,
+   "lon": -84.540555555556,
+   "country_qid": "Q30"
+  },
+  "Q862727": {
+   "name_ko": "레드윙",
+   "name_en": "Red Wing",
+   "lat": 44.565555555556,
+   "lon": -92.534722222222,
+   "country_qid": "Q30"
+  },
+  "Q863563": {
+   "name_ko": "",
+   "name_en": "Anneyron",
+   "lat": 45.271111111111,
+   "lon": 4.8877777777778,
+   "country_qid": "Q142"
+  },
+  "Q8646": {
+   "name_ko": "홍콩",
+   "name_en": "Hong Kong",
+   "lat": 22.278333333333,
+   "lon": 114.15861111111,
+   "country_qid": "Q148"
+  },
+  "Q8652": {
+   "name_ko": "마이애미",
+   "name_en": "Miami",
+   "lat": 25.774166666666666,
+   "lon": -80.19361111111111,
+   "country_qid": "Q30"
+  },
+  "Q8684": {
+   "name_ko": "서울특별시",
+   "name_en": "Seoul",
+   "lat": 37.56,
+   "lon": 126.99,
+   "country_qid": "Q884"
+  },
+  "Q868772": {
+   "name_ko": "트럼프 타워",
+   "name_en": "Trump Tower",
+   "lat": 40.7625,
+   "lon": -73.974166666667,
+   "country_qid": "Q30"
+  },
+  "Q889888": {
+   "name_ko": "보드민",
+   "name_en": "Bodmin",
+   "lat": 50.466,
+   "lon": -4.718,
+   "country_qid": "Q145"
+  },
+  "Q90": {
+   "name_ko": "파리",
+   "name_en": "Paris",
+   "lat": 48.85666666666667,
+   "lon": 2.352222222222222,
+   "country_qid": "Q142"
+  },
+  "Q9193221": {
+   "name_ko": "",
+   "name_en": "Cleator",
+   "lat": 54.5063,
+   "lon": -3.52272,
+   "country_qid": "Q145"
+  },
+  "Q920381": {
+   "name_ko": "노샐러턴",
+   "name_en": "Northallerton",
+   "lat": 54.3378,
+   "lon": -1.4285,
+   "country_qid": "Q145"
+  },
+  "Q929667": {
+   "name_ko": "렉싱턴",
+   "name_en": "Lexington",
+   "lat": 42.4475,
+   "lon": -71.2275,
+   "country_qid": "Q30"
+  },
+  "Q934111": {
+   "name_ko": "버넌",
+   "name_en": "Vernon",
+   "lat": 34.001111111111,
+   "lon": -118.21111111111,
+   "country_qid": "Q30"
+  },
+  "Q936741": {
+   "name_ko": "오슈코시",
+   "name_en": "Oshkosh",
+   "lat": 44.024166666667,
+   "lon": -88.561111111111,
+   "country_qid": "Q30"
+  },
+  "Q948231": {
+   "name_ko": "",
+   "name_en": "Aliso Viejo",
+   "lat": 33.616191666667,
+   "lon": -117.74442777778,
+   "country_qid": "Q30"
+  },
+  "Q94876": {
+   "name_ko": "",
+   "name_en": "Gaggio Montano",
+   "lat": 44.2,
+   "lon": 10.933333333333,
+   "country_qid": "Q38"
+  },
+  "Q94978": {
+   "name_ko": "",
+   "name_en": "Tolentino",
+   "lat": 43.208611111111,
+   "lon": 13.2841,
+   "country_qid": "Q38"
+  },
+  "Q966516": {
+   "name_ko": "",
+   "name_en": "Sidney",
+   "lat": 41.1394,
+   "lon": -102.978,
+   "country_qid": "Q30"
+  },
+  "Q966922": {
+   "name_ko": "",
+   "name_en": "Clayton",
+   "lat": 38.645277777778,
+   "lon": -90.331944444444,
+   "country_qid": "Q30"
+  },
+  "Q973864": {
+   "name_ko": "",
+   "name_en": "Nocona",
+   "lat": 33.7883,
+   "lon": -97.7264,
+   "country_qid": "Q30"
+  },
+  "Q975": {
+   "name_ko": "샌안토니오",
+   "name_en": "San Antonio",
+   "lat": 29.425,
+   "lon": -98.49388888888889,
+   "country_qid": "Q30"
+  },
+  "Q983840": {
+   "name_ko": "골레타",
+   "name_en": "Goleta",
+   "lat": 34.440555555556,
+   "lon": -119.81361111111,
+   "country_qid": "Q30"
+  },
+  "Q983859": {
+   "name_ko": "엘 세군도",
+   "name_en": "El Segundo",
+   "lat": 33.919147222222,
+   "lon": -118.41553611111,
+   "country_qid": "Q30"
+  },
+  "Q984613": {
+   "name_ko": "케터링",
+   "name_en": "Kettering",
+   "lat": 52.4,
+   "lon": -0.73333333333333,
+   "country_qid": "Q145"
+  },
+  "Q984797": {
+   "name_ko": "",
+   "name_en": "Colonia Del Valle",
+   "lat": 19.38611,
+   "lon": -99.16204,
+   "country_qid": "Q96"
+  },
+  "Q985266": {
+   "name_ko": "",
+   "name_en": "Corte Madera",
+   "lat": 37.925555555556,
+   "lon": -122.5275,
+   "country_qid": "Q30"
+  },
+  "Q986376": {
+   "name_ko": "그린우드",
+   "name_en": "Greenwood",
+   "lat": 33.5186,
+   "lon": -90.1839,
+   "country_qid": "Q30"
+  },
+  "Q9879": {
+   "name_ko": "",
+   "name_en": "Waalwijk",
+   "lat": 51.6825,
+   "lon": 5.0694,
+   "country_qid": "Q55"
+  },
+  "Q988283": {
+   "name_ko": "롱먼트",
+   "name_en": "Longmont",
+   "lat": 40.171666666667,
+   "lon": -105.10916666667,
+   "country_qid": "Q30"
+  },
+  "Q988688": {
+   "name_ko": "",
+   "name_en": "Inca",
+   "lat": 39.716666666667,
+   "lon": 2.9166666666667,
+   "country_qid": "Q29"
+  },
+  "Q99": {
+   "name_ko": "캘리포니아주",
+   "name_en": "California",
+   "lat": 37,
+   "lon": -120,
+   "country_qid": "Q30"
+  },
+  "Q996161": {
+   "name_ko": "아르테이쇼",
+   "name_en": "Arteixo",
+   "lat": 43.3,
+   "lon": -8.5,
+   "country_qid": "Q29"
+  },
+  "Q996616": {
+   "name_ko": "컴버놀드",
+   "name_en": "Cumbernauld",
+   "lat": 55.94,
+   "lon": -3.98,
+   "country_qid": "Q145"
+  },
+  "Q998468": {
+   "name_ko": "",
+   "name_en": "Nelsonville",
+   "lat": 39.4553,
+   "lon": -82.2256,
+   "country_qid": "Q30"
+  },
+  "Q99954": {
+   "name_ko": "",
+   "name_en": "San Mauro Pascoli",
+   "lat": 44.1,
+   "lon": 12.416666666667,
+   "country_qid": "Q38"
+  }
+ },
+ "brand_city": {
+  "Q546542": "Q142",
+  "Q107394262": "Q90",
+  "Q408861": "Q160506",
+  "Q2851087": "Q231720",
+  "Q72162919": "Q90",
+  "Q1385309": "Q90",
+  "Q2658878": "Q90",
+  "Q821969": "Q90",
+  "Q848553": "Q90",
+  "Q661205": "Q675178",
+  "Q576316": "Q90",
+  "Q1423925": "Q90",
+  "Q538587": "Q2974798",
+  "Q948531": "Q90",
+  "Q2672003": "Q142",
+  "Q1056200": "Q90",
+  "Q1330945": "Q41876",
+  "Q980908": "Q205537",
+  "Q218115": "Q48958",
+  "Q2961310": "Q90",
+  "Q2961620": "Q90",
+  "Q1075391": "Q90",
+  "Q1090764": "Q373969",
+  "Q1093004": "Q90",
+  "Q2975619": "Q201352",
+  "Q1114853": "Q90",
+  "Q2998607": "Q90",
+  "Q16544736": "Q90",
+  "Q1139471": "Q90",
+  "Q542767": "Q90",
+  "Q29770": "Q142",
+  "Q1227345": "Q90",
+  "Q3040471": "Q636592",
+  "Q3041774": "Q90",
+  "Q16966916": "Q90",
+  "Q3067421": "Q142",
+  "Q1399212": "Q33959",
+  "Q759210": "Q90",
+  "Q3112837": "Q90",
+  "Q1553251": "Q90",
+  "Q18330623": "Q382095",
+  "Q1229287": "Q285",
+  "Q843887": "Q90",
+  "Q5745049": "Q90",
+  "Q16908664": "Q142",
+  "Q3144602": "Q90",
+  "Q15263093": "Q90",
+  "Q3153914": "Q90",
+  "Q2399832": "Q45656",
+  "Q931207": "Q90",
+  "Q3196356": "Q185066",
+  "Q3200337": "Q142",
+  "Q6455604": "Q90",
+  "Q504998": "Q90",
+  "Q1540740": "Q34001",
+  "Q1583780": "Q90",
+  "Q309031": "Q90",
+  "Q3216134": "Q863563",
+  "Q866899": "Q90",
+  "Q142348": "Q142",
+  "Q14594793": "Q90",
+  "Q1869471": "Q90",
+  "Q191485": "Q90",
+  "Q3278692": "Q90",
+  "Q917561": "Q90",
+  "Q53131479": "Q90",
+  "Q1726925": "Q90",
+  "Q17011854": "Q90",
+  "Q1320295": "Q90",
+  "Q138543842": "Q90",
+  "Q3305167": "Q90",
+  "Q3314326": "Q565982",
+  "Q3327023": "Q142",
+  "Q699529": "Q205537",
+  "Q1439858": "Q90",
+  "Q14900217": "Q90",
+  "Q3365052": "Q270230",
+  "Q3365053": "Q142",
+  "Q3365049": "Q166640",
+  "Q3368657": "Q47465",
+  "Q3173864": "Q90",
+  "Q7154824": "Q90",
+  "Q2401562": "Q205537",
+  "Q3377090": "Q5489",
+  "Q21427779": "Q90",
+  "Q1758066": "Q43295",
+  "Q1061081": "Q205537",
+  "Q3410757": "Q135265",
+  "Q5161882": "Q8646",
+  "Q2759606": "Q841345",
+  "Q1578717": "Q90",
+  "Q1806967": "Q205537",
+  "Q1345059": "Q90",
+  "Q697958": "Q285",
+  "Q17629435": "Q90",
+  "Q494137": "Q21997",
+  "Q2120822": "Q1515",
+  "Q3472022": "Q90",
+  "Q107835110": "Q90",
+  "Q2408041": "Q48958",
+  "Q2708181": "Q161741",
+  "Q3555267": "Q163948",
+  "Q610350": "Q41876",
+  "Q2736392": "Q490",
+  "Q3563740": "Q90",
+  "Q2282172": "Q90",
+  "Q3574548": "Q142",
+  "Q1066156": "Q727297",
+  "Q3049319": "Q565982",
+  "Q404391": "Q172455",
+  "Q3173870": "Q90",
+  "Q162245": "Q1615401",
+  "Q278880": "Q6696",
+  "Q3895": "Q1615401",
+  "Q4839613": "Q84",
+  "Q648458": "Q676583",
+  "Q836807": "Q573945",
+  "Q323161": "Q502767",
+  "Q980030": "Q41180389",
+  "Q600986": "Q1726",
+  "Q532746": "Q3791",
+  "Q1394122": "Q5628",
+  "Q873447": "Q225774",
+  "Q651928": "Q6696",
+  "Q1535978": "Q3042",
+  "Q652507": "Q2773",
+  "Q1584049": "Q526524",
+  "Q491627": "Q82881",
+  "Q536133": "Q525659",
+  "Q560976": "Q82886",
+  "Q883965": "Q10938",
+  "Q835487": "Q1726",
+  "Q94247850": "Q64",
+  "Q1892752": "Q532986",
+  "Q35989": "Q1022",
+  "Q142691": "Q1055",
+  "Q927272": "Q505002",
+  "Q706421": "Q2773",
+  "Q883395": "Q6696",
+  "Q268878": "Q1726",
+  "Q1534581": "Q622",
+  "Q157064": "Q1615401",
+  "Q19882879": "Q44500",
+  "Q1287437": "Q365",
+  "Q24911613": "Q1020362",
+  "Q2234831": "Q16113",
+  "Q1518935": "Q509676",
+  "Q2312239": "Q61835",
+  "Q156391": "Q1055",
+  "Q1341990": "Q239815",
+  "Q2355880": "Q489902",
+  "Q367205": "Q365",
+  "Q47542267": "Q1632",
+  "Q2003244": "Q574811",
+  "Q571206": "Q1055",
+  "Q2475146": "Q512640",
+  "Q322238": "Q506323",
+  "Q871242": "Q2758",
+  "Q1483424": "Q1055",
+  "Q694506": "Q6910",
+  "Q15630642": "Q16857783",
+  "Q1371521": "Q1726",
+  "Q1354574": "Q82053",
+  "Q265066": "Q16015",
+  "Q567630": "Q552108",
+  "Q136570": "Q64",
+  "Q2056628": "Q490",
+  "Q26921": "Q495",
+  "Q751488": "Q29371",
+  "Q24206414": "Q220",
+  "Q4770013": "Q2044",
+  "Q635484": "Q490",
+  "Q1070672": "Q495",
+  "Q4833573": "Q47638",
+  "Q4836300": "Q2044",
+  "Q3633272": "Q99954",
+  "Q817139": "Q5475",
+  "Q3641225": "Q100041",
+  "Q93451035": "Q490",
+  "Q16844422": "Q36376",
+  "Q593680": "Q748210",
+  "Q18070575": "Q2044",
+  "Q894874": "Q6537",
+  "Q3643368": "Q82842",
+  "Q14755374": "Q490",
+  "Q849724": "Q51376",
+  "Q3645582": "Q20421",
+  "Q15994135": "Q490",
+  "Q752515": "Q220",
+  "Q429204": "Q38",
+  "Q5031079": "Q39395",
+  "Q5037568": "Q220",
+  "Q140657729": "Q30030049",
+  "Q30898624": "Q40170",
+  "Q2272490": "Q2634",
+  "Q2967663": "Q192240",
+  "Q25057895": "Q628",
+  "Q5171196": "Q6247",
+  "Q3900150": "Q69974",
+  "Q1136537": "Q490",
+  "Q5212365": "Q17689",
+  "Q1208130": "Q46634",
+  "Q158285": "Q46357",
+  "Q1061931": "Q18486873",
+  "Q214480": "Q490",
+  "Q5322052": "Q2634",
+  "Q54157115": "Q40553",
+  "Q3661184": "Q2044",
+  "Q1361595": "Q100959",
+  "Q1371677": "Q490",
+  "Q907959": "Q13146",
+  "Q926575": "Q220",
+  "Q3743192": "Q495",
+  "Q482539": "Q8684",
+  "Q17461060": "Q5475",
+  "Q1089081": "Q490",
+  "Q18338213": "Q18112",
+  "Q3382168": "Q18144",
+  "Q5503228": "Q490",
+  "Q3073195": "Q1891",
+  "Q3758885": "Q490",
+  "Q3759869": "Q490",
+  "Q588001": "Q46806",
+  "Q68383080": "Q490",
+  "Q3771768": "Q2044",
+  "Q3108205": "Q42446",
+  "Q28224724": "Q490",
+  "Q178516": "Q2044",
+  "Q2603072": "Q111937",
+  "Q969999": "Q546",
+  "Q305404": "Q2197823",
+  "Q3073404": "Q495",
+  "Q1674581": "Q490",
+  "Q17101930": "Q490",
+  "Q735873": "Q495",
+  "Q3197595": "Q71628",
+  "Q373219": "Q1891",
+  "Q3821214": "Q198320",
+  "Q3217150": "Q48062",
+  "Q3826920": "Q18021",
+  "Q6488848": "Q124029",
+  "Q1343270": "Q36471",
+  "Q3835099": "Q100041",
+  "Q1686544": "Q25179",
+  "Q850307": "Q46235",
+  "Q1878364": "Q490",
+  "Q3282274": "Q82636",
+  "Q2349550": "Q13360",
+  "Q1151774": "Q13360",
+  "Q241295": "Q13138",
+  "Q1400977": "Q490",
+  "Q552230": "Q490",
+  "Q1548951": "Q490",
+  "Q1575018": "Q47094",
+  "Q659863": "Q490",
+  "Q2782017": "Q67760",
+  "Q1505331": "Q5475",
+  "Q5508324": "Q34621",
+  "Q2042514": "Q641",
+  "Q53472173": "Q490",
+  "Q1027874": "Q47614",
+  "Q1475590": "Q490",
+  "Q12331072": "Q6285",
+  "Q2313845": "Q39899",
+  "Q3905555": "Q94876",
+  "Q97274318": "Q30030049",
+  "Q1477785": "Q94978",
+  "Q3907789": "Q490",
+  "Q193136": "Q490",
+  "Q25410725": "Q18184",
+  "Q3427299": "Q38",
+  "Q7333248": "Q82616",
+  "Q3938666": "Q1992560",
+  "Q640754": "Q46634",
+  "Q30646926": "Q2634",
+  "Q950766": "Q617",
+  "Q3946053": "Q2044",
+  "Q121536350": "Q38",
+  "Q7430184": "Q984797",
+  "Q3943471": "Q29371",
+  "Q264141": "Q490",
+  "Q7505898": "Q641",
+  "Q3459588": "Q47420",
+  "Q3961093": "Q34535",
+  "Q3965055": "Q220",
+  "Q950042": "Q100089",
+  "Q3073822": "Q495",
+  "Q1658959": "Q46634",
+  "Q3984170": "Q111650",
+  "Q16613263": "Q641",
+  "Q7755360": "Q490",
+  "Q7784524": "Q42890",
+  "Q1342350": "Q59297",
+  "Q2456630": "Q490",
+  "Q649646": "Q490",
+  "Q17102372": "Q490",
+  "Q696376": "Q490",
+  "Q17149715": "Q490",
+  "Q1305019": "Q40962",
+  "Q7935670": "Q2044",
+  "Q1355904": "Q490",
+  "Q1050061": "Q490",
+  "Q653941": "Q490",
+  "Q551889": "Q6526",
+  "Q17100478": "Q2044",
+  "Q1439645": "Q15528921",
+  "Q1770347": "Q1891",
+  "Q53310085": "Q490",
+  "Q2214283": "Q6526",
+  "Q2263500": "Q3437",
+  "Q300324": "Q1490",
+  "Q11188787": "Q193638",
+  "Q17192252": "Q1490",
+  "Q775716": "Q1490",
+  "Q327247": "Q48320",
+  "Q11283586": "Q1490",
+  "Q4876226": "Q1490",
+  "Q2719846": "Q1490",
+  "Q1115170": "Q7473516",
+  "Q11320384": "Q490592",
+  "Q5346176": "Q1490",
+  "Q3274777": "Q35765",
+  "Q5512642": "Q2861159",
+  "Q11300325": "Q1490",
+  "Q11513060": "Q1012064",
+  "Q6330843": "Q1490",
+  "Q6849827": "Q1490",
+  "Q17211574": "Q11616509",
+  "Q1156731": "Q35765",
+  "Q708789": "Q236680",
+  "Q7157642": "Q1490",
+  "Q7408750": "Q3317048",
+  "Q11358279": "Q1490",
+  "Q322601": "Q746052",
+  "Q728185": "Q746052",
+  "Q26070": "Q1150357",
+  "Q10853153": "Q1490",
+  "Q18395584": "Q1490",
+  "Q909522": "Q120730",
+  "Q11110816": "Q1490",
+  "Q11344780": "Q11597815",
+  "Q3270114": "Q1490",
+  "Q949610": "Q193428",
+  "Q7758173": "Q11453414",
+  "Q17191383": "Q1490",
+  "Q107394133": "Q8684",
+  "Q55730526": "Q8684",
+  "Q497706": "Q491066",
+  "Q18577819": "Q60",
+  "Q26286443": "Q8684",
+  "Q5324709": "Q8684",
+  "Q131189556": "Q8684",
+  "Q492569": "Q8684",
+  "Q12581437": "Q8684",
+  "Q20086554": "Q8684",
+  "Q7520322": "Q8684",
+  "Q17146251": "Q8684",
+  "Q21178775": "Q8684",
+  "Q42303266": "Q8684",
+  "Q3569879": "Q8684",
+  "Q31179052": "Q8684",
+  "Q55731260": "Q8684",
+  "Q17157823": "Q8684",
+  "Q131188507": "Q8684",
+  "Q16243459": "Q8684",
+  "Q65250382": "Q8684",
+  "Q139846329": "Q50411",
+  "Q4836865": "Q8684",
+  "Q499194": "Q20395",
+  "Q16183193": "Q8684",
+  "Q55731247": "Q8684",
+  "Q55731273": "Q8684",
+  "Q12603781": "Q8684",
+  "Q16164493": "Q8684",
+  "Q12605361": "Q8684",
+  "Q131189332": "Q16520",
+  "Q18998034": "Q8684",
+  "Q12607409": "Q20937",
+  "Q18230610": "Q8684",
+  "Q131189595": "Q20934",
+  "Q17487463": "Q8684",
+  "Q16159823": "Q8684",
+  "Q131188308": "Q50411",
+  "Q97340021": "Q8684",
+  "Q18142409": "Q50192",
+  "Q122986880": "Q50397",
+  "Q7837967": "Q16520",
+  "Q12598116": "Q8684",
+  "Q131188825": "Q8684",
+  "Q7250716": "Q8684",
+  "Q12624097": "Q20398",
+  "Q18142504": "Q8684",
+  "Q55736022": "Q20934",
+  "Q1530892": "Q90",
+  "Q827258": "Q12596",
+  "Q101200013": "Q2807",
+  "Q1030922": "Q988688",
+  "Q18285689": "Q2807",
+  "Q83750": "Q1492",
+  "Q1051799": "Q1445321",
+  "Q966905": "Q2807",
+  "Q136503": "Q13926",
+  "Q788231": "Q996161",
+  "Q2076935": "Q15942",
+  "Q3327046": "Q12596",
+  "Q426992": "Q1492",
+  "Q3410623": "Q15470",
+  "Q691029": "Q996161",
+  "Q123989946": "Q2807",
+  "Q3322945": "Q13922",
+  "Q753089": "Q2807",
+  "Q3328552": "Q12596",
+  "Q8042500": "Q11974",
+  "Q147662": "Q6730",
+  "Q44504": "Q996161",
+  "Q1353057": "Q10509",
+  "Q211951": "Q84",
+  "Q114554699": "Q84",
+  "Q4683720": "Q18125",
+  "Q13882231": "Q84",
+  "Q1784995": "Q84",
+  "Q4728473": "Q84",
+  "Q16242765": "Q84",
+  "Q10411220": "Q84",
+  "Q579524": "Q1996975",
+  "Q278948": "Q84",
+  "Q3271455": "Q1001626",
+  "Q4787403": "Q84",
+  "Q274": "Q638662",
+  "Q16150622": "Q84",
+  "Q14516046": "Q84",
+  "Q4823255": "Q641274",
+  "Q182399": "Q279000",
+  "Q18636787": "Q2256",
+  "Q20313239": "Q2483346",
+  "Q4884223": "Q743535",
+  "Q4045977": "Q84",
+  "Q18169875": "Q131491",
+  "Q819721": "Q1280897",
+  "Q4899271": "Q84",
+  "Q4902942": "Q288781",
+  "Q66781938": "Q84",
+  "Q4923333": "Q47822",
+  "Q4936481": "Q84",
+  "Q16966770": "Q84",
+  "Q4936979": "Q84",
+  "Q15710123": "Q84",
+  "Q4942800": "Q21665571",
+  "Q390107": "Q84",
+  "Q3371149": "Q17549063",
+  "Q5016214": "Q84",
+  "Q98142473": "Q18125",
+  "Q924963": "Q84",
+  "Q106670902": "Q84",
+  "Q5093464": "Q1631609",
+  "Q18954534": "Q665489",
+  "Q1095857": "Q1249656",
+  "Q118378321": "Q188313",
+  "Q5175738": "Q445058",
+  "Q17064276": "Q84",
+  "Q5187569": "Q39121",
+  "Q730587": "Q79848",
+  "Q5196735": "Q84",
+  "Q5196885": "Q84",
+  "Q5204244": "Q84",
+  "Q471891": "Q84",
+  "Q5273711": "Q84",
+  "Q5298588": "Q84",
+  "Q1126126": "Q2276908",
+  "Q5311259": "Q84",
+  "Q5315461": "Q2345424",
+  "Q5322171": "Q84",
+  "Q3048535": "Q192240",
+  "Q5515124": "Q84",
+  "Q5415877": "Q145",
+  "Q5443007": "Q84",
+  "Q22350730": "Q84",
+  "Q5450370": "Q1025776",
+  "Q5461899": "Q84",
+  "Q498563": "Q84",
+  "Q4038967": "Q84",
+  "Q306457": "Q84",
+  "Q5506157": "Q84",
+  "Q19873421": "Q84",
+  "Q1494435": "Q84",
+  "Q5533884": "Q84",
+  "Q5559841": "Q1631609",
+  "Q5617118": "Q889888",
+  "Q56246099": "Q397343",
+  "Q20711728": "Q84",
+  "Q1136426": "Q84",
+  "Q110264089": "Q23436",
+  "Q5656550": "Q84",
+  "Q16841180": "Q34932",
+  "Q12019314": "Q84",
+  "Q16842374": "Q84",
+  "Q16993916": "Q18125",
+  "Q4994188": "Q18125",
+  "Q16257527": "Q84",
+  "Q3408814": "Q84",
+  "Q39072123": "Q84",
+  "Q1617132": "Q727",
+  "Q3135297": "Q22905",
+  "Q110085230": "Q84",
+  "Q5914926": "Q84",
+  "Q3143350": "Q23436",
+  "Q18358283": "Q84",
+  "Q18208283": "Q84",
+  "Q29015034": "Q84",
+  "Q6115814": "Q84",
+  "Q6120929": "Q84",
+  "Q3160437": "Q84",
+  "Q877460": "Q84",
+  "Q5213855": "Q84",
+  "Q20724743": "Q84",
+  "Q641722": "Q84",
+  "Q6280747": "Q84",
+  "Q25351738": "Q783570",
+  "Q6456292": "Q84",
+  "Q20065175": "Q84",
+  "Q6536222": "Q920381",
+  "Q16996223": "Q84",
+  "Q107313639": "Q84",
+  "Q22336859": "Q984613",
+  "Q579334": "Q84",
+  "Q135959963": "Q996616",
+  "Q6786255": "Q84",
+  "Q6794503": "Q1814654",
+  "Q21008552": "Q84",
+  "Q2976003": "Q84",
+  "Q610918": "Q24639",
+  "Q104867916": "Q24639",
+  "Q6929414": "Q84",
+  "Q3866987": "Q2081109",
+  "Q19654538": "Q1869886",
+  "Q246655": "Q83065",
+  "Q7060569": "Q1631609",
+  "Q28401395": "Q84",
+  "Q3374732": "Q84",
+  "Q17020730": "Q84",
+  "Q2110490": "Q8646",
+  "Q7272413": "Q84",
+  "Q7278452": "Q2591872",
+  "Q7288307": "Q84",
+  "Q21008600": "Q84",
+  "Q7305361": "Q84",
+  "Q7305826": "Q587996",
+  "Q9305279": "Q18125",
+  "Q7310479": "Q84",
+  "Q7326811": "Q84",
+  "Q2670328": "Q84",
+  "Q18636282": "Q288781",
+  "Q17025822": "Q204234",
+  "Q6150863": "Q1865",
+  "Q17020209": "Q22889",
+  "Q17016743": "Q4949934",
+  "Q5509540": "Q84",
+  "Q3489596": "Q23115",
+  "Q1425519": "Q41262",
+  "Q30325491": "Q189288",
+  "Q7601224": "Q130191",
+  "Q7602464": "Q130191",
+  "Q124350667": "Q84",
+  "Q1684445": "Q206988",
+  "Q16933607": "Q84",
+  "Q7687782": "Q84",
+  "Q2913458": "Q84",
+  "Q21008560": "Q84",
+  "Q1137991": "Q84",
+  "Q7798081": "Q84",
+  "Q17035733": "Q4093",
+  "Q1986392": "Q84",
+  "Q1130409": "Q23204",
+  "Q7937938": "Q9879",
+  "Q105474129": "Q84",
+  "Q17066138": "Q84",
+  "Q20714209": "Q84",
+  "Q8049257": "Q84",
+  "Q8073417": "Q84",
+  "Q714491": "Q39121",
+  "Q2855977": "Q2345424",
+  "Q652047": "Q18125",
+  "Q1918981": "Q84",
+  "Q3192653": "Q9193221",
+  "Q1893576": "Q84",
+  "Q60963734": "Q145",
+  "Q307894": "Q60",
+  "Q4631016": "Q43668",
+  "Q16158685": "Q49219",
+  "Q4641742": "Q60",
+  "Q270013": "Q65",
+  "Q4647227": "Q30",
+  "Q4651707": "Q472675",
+  "Q26924": "Q948231",
+  "Q319344": "Q2372892",
+  "Q16974174": "Q60",
+  "Q4674563": "Q36091",
+  "Q20165030": "Q60",
+  "Q409335": "Q41057",
+  "Q2832297": "Q340",
+  "Q30591057": "Q62",
+  "Q123700068": "Q127856",
+  "Q25245639": "Q16552",
+  "Q16824942": "Q482657",
+  "Q463378": "Q65",
+  "Q2842931": "Q1342",
+  "Q4120731": "Q34006",
+  "Q4757877": "Q11259",
+  "Q4773903": "Q1345",
+  "Q4790264": "Q846402",
+  "Q4806211": "Q491099",
+  "Q4810309": "Q60",
+  "Q4383376": "Q16552",
+  "Q17004742": "Q60",
+  "Q3504397": "Q823107",
+  "Q794565": "Q60",
+  "Q19866929": "Q1345",
+  "Q4839592": "Q52465",
+  "Q806085": "Q62",
+  "Q808324": "Q167155",
+  "Q59465": "Q60",
+  "Q4867953": "Q135615",
+  "Q16983879": "Q47164",
+  "Q4876759": "Q658402",
+  "Q4885517": "Q62",
+  "Q2895769": "Q62",
+  "Q28135150": "Q2028342",
+  "Q16840733": "Q127856",
+  "Q4908172": "Q60",
+  "Q2905359": "Q482520",
+  "Q4924064": "Q1184834",
+  "Q4935172": "Q30",
+  "Q929722": "Q60",
+  "Q670764": "Q5083",
+  "Q48770898": "Q773853",
+  "Q16985582": "Q1297",
+  "Q4983306": "Q846044",
+  "Q2793714": "Q966516",
+  "Q115491009": "Q174224",
+  "Q4112833": "Q966922",
+  "Q1027181": "Q491099",
+  "Q1068628": "Q60",
+  "Q5028425": "Q1635175",
+  "Q55146336": "Q60",
+  "Q3656806": "Q1082888",
+  "Q527877": "Q430464",
+  "Q5047083": "Q23556",
+  "Q17118880": "Q1590880",
+  "Q5076743": "Q493378",
+  "Q5086126": "Q16552",
+  "Q16829286": "Q16555",
+  "Q19903212": "Q65",
+  "Q5113774": "Q99",
+  "Q978919": "Q675070",
+  "Q4035633": "Q1034",
+  "Q2979949": "Q60",
+  "Q727697": "Q60",
+  "Q1104769": "Q491099",
+  "Q5142575": "Q2305817",
+  "Q4356504": "Q2417079",
+  "Q430230": "Q49266",
+  "Q1112588": "Q2785870",
+  "Q319515": "Q100",
+  "Q869084": "Q30",
+  "Q5183248": "Q18094",
+  "Q926699": "Q988283",
+  "Q30297867": "Q18419",
+  "Q118874904": "Q60",
+  "Q1130577": "Q5917",
+  "Q3011150": "Q65",
+  "Q938773": "Q60",
+  "Q2022655": "Q30",
+  "Q5214686": "Q60",
+  "Q5204836": "Q60",
+  "Q538792": "Q62",
+  "Q5289274": "Q1384",
+  "Q18636520": "Q62",
+  "Q5297166": "Q54217",
+  "Q5323491": "Q65",
+  "Q1281935": "Q1086351",
+  "Q842174": "Q214164",
+  "Q1327775": "Q23556",
+  "Q5364549": "Q65",
+  "Q39058850": "Q65",
+  "Q651470": "Q752671",
+  "Q5418533": "Q203263",
+  "Q1384784": "Q16567",
+  "Q24189134": "Q60",
+  "Q16992933": "Q65",
+  "Q663571": "Q491099",
+  "Q51135597": "Q2545137",
+  "Q5449211": "Q5083",
+  "Q63335": "Q60",
+  "Q1060537": "Q65",
+  "Q356212": "Q128375",
+  "Q85761879": "Q65",
+  "Q72982331": "Q16555",
+  "Q5499945": "Q1345",
+  "Q5506939": "Q16552",
+  "Q5511932": "Q1384",
+  "Q1493667": "Q1754",
+  "Q420822": "Q62",
+  "Q5523730": "Q60",
+  "Q5562449": "Q2372892",
+  "Q25047966": "Q65",
+  "Q2470307": "Q65",
+  "Q60744479": "Q60",
+  "Q5628035": "Q128069",
+  "Q1573565": "Q1034",
+  "Q3127942": "Q60",
+  "Q5675052": "Q1297",
+  "Q5691370": "Q2597644",
+  "Q16937339": "Q16559",
+  "Q5734924": "Q1384",
+  "Q5879530": "Q6106",
+  "Q1257477": "Q2372892",
+  "Q1828588": "Q1590880",
+  "Q7577140": "Q60",
+  "Q5984003": "Q1898562",
+  "Q5986662": "Q60",
+  "Q48965929": "Q49219",
+  "Q6083051": "Q163749",
+  "Q17152556": "Q60",
+  "Q6106802": "Q60",
+  "Q5370765": "Q264439",
+  "Q3356778": "Q1754",
+  "Q16851394": "Q30",
+  "Q920037": "Q51689",
+  "Q6108567": "Q65",
+  "Q18153652": "Q1384",
+  "Q6178559": "Q30",
+  "Q21520455": "Q1370207",
+  "Q6261838": "Q60",
+  "Q6266538": "Q54195",
+  "Q6268615": "Q23197",
+  "Q6276279": "Q60",
+  "Q18754925": "Q60",
+  "Q6296854": "Q65",
+  "Q1568588": "Q2841135",
+  "Q1422386": "Q474655",
+  "Q1723726": "Q38022",
+  "Q6372645": "Q100",
+  "Q753521": "Q60",
+  "Q6375797": "Q60",
+  "Q2630615": "Q1590880",
+  "Q6389988": "Q60",
+  "Q6414100": "Q3460878",
+  "Q931354": "Q16567",
+  "Q2223659": "Q99",
+  "Q6456805": "Q65",
+  "Q6131944": "Q1453617",
+  "Q3480338": "Q65",
+  "Q839555": "Q1013664",
+  "Q29469190": "Q60",
+  "Q6507768": "Q60",
+  "Q11349637": "Q60",
+  "Q6508282": "Q65",
+  "Q1632681": "Q2597644",
+  "Q127962": "Q62",
+  "Q19841609": "Q6346",
+  "Q1798310": "Q49219",
+  "Q22080855": "Q1345",
+  "Q6666247": "Q1384",
+  "Q6666622": "Q109849",
+  "Q39058119": "Q65",
+  "Q1365013": "Q12439",
+  "Q30589369": "Q494707",
+  "Q6697865": "Q934111",
+  "Q20657228": "Q60",
+  "Q1878258": "Q1814972",
+  "Q3274119": "Q491099",
+  "Q3278330": "Q60",
+  "Q1236521": "Q19483",
+  "Q6755357": "Q30",
+  "Q6756978": "Q60",
+  "Q1517756": "Q6346",
+  "Q1902277": "Q212991",
+  "Q60742322": "Q60",
+  "Q6786960": "Q184587",
+  "Q6792377": "Q233129",
+  "Q17080812": "Q60",
+  "Q6819959": "Q371112",
+  "Q1921997": "Q1590880",
+  "Q3307229": "Q491099",
+  "Q16961621": "Q60",
+  "Q18151544": "Q100",
+  "Q6881113": "Q1345",
+  "Q6908133": "Q60",
+  "Q6908680": "Q1013267",
+  "Q17107723": "Q49219",
+  "Q15839340": "Q1994673",
+  "Q6924968": "Q495377",
+  "Q6981479": "Q60",
+  "Q743497": "Q16557",
+  "Q113270869": "Q16557",
+  "Q742988": "Q100",
+  "Q483915": "Q81856",
+  "Q7038456": "Q462177",
+  "Q5949868": "Q491099",
+  "Q7046398": "Q973864",
+  "Q22910099": "Q49219",
+  "Q7527": "Q17042",
+  "Q7076031": "Q49219",
+  "Q2735242": "Q62",
+  "Q39079077": "Q60",
+  "Q3885836": "Q60",
+  "Q7105269": "Q517708",
+  "Q1417347": "Q936741",
+  "Q2654262": "Q491099",
+  "Q7107393": "Q1012688",
+  "Q7111938": "Q5083",
+  "Q54953968": "Q60",
+  "Q7115778": "Q1297",
+  "Q17144185": "Q100",
+  "Q1132272": "Q60",
+  "Q7121857": "Q49247",
+  "Q2046417": "Q12439",
+  "Q1660552": "Q490434",
+  "Q17063153": "Q60",
+  "Q23681288": "Q49267",
+  "Q1783748": "Q37320",
+  "Q7162649": "Q771",
+  "Q7169774": "Q1784180",
+  "Q1732153": "Q60",
+  "Q40978": "Q40435",
+  "Q7197359": "Q62",
+  "Q7228459": "Q60",
+  "Q60787150": "Q491099",
+  "Q7240330": "Q6346",
+  "Q2550716": "Q1089251",
+  "Q1130841": "Q60",
+  "Q25052459": "Q60",
+  "Q3414933": "Q844008",
+  "Q7316207": "Q985266",
+  "Q17149315": "Q8652",
+  "Q7282768": "Q60",
+  "Q137794084": "Q62",
+  "Q630917": "Q1058775",
+  "Q1641437": "Q60",
+  "Q466183": "Q100",
+  "Q7306788": "Q491099",
+  "Q18390679": "Q60",
+  "Q109981424": "Q625458",
+  "Q7193265": "Q1013249",
+  "Q7354757": "Q30",
+  "Q4048384": "Q2429670",
+  "Q7355744": "Q998468",
+  "Q7374504": "Q37320",
+  "Q916889": "Q2372892",
+  "Q46540": "Q60",
+  "Q7385139": "Q49219",
+  "Q7388815": "Q975",
+  "Q28207010": "Q65",
+  "Q30597742": "Q237896",
+  "Q1687798": "Q929667",
+  "Q7437585": "Q1519069",
+  "Q3476844": "Q1590880",
+  "Q7456144": "Q159232",
+  "Q25052228": "Q60",
+  "Q40887740": "Q12439",
+  "Q7499960": "Q983859",
+  "Q7503595": "Q62",
+  "Q7511598": "Q39042",
+  "Q2945643": "Q568610",
+  "Q41436551": "Q60",
+  "Q604377": "Q128261",
+  "Q7552015": "Q1190597",
+  "Q7558956": "Q5083",
+  "Q16950738": "Q574192",
+  "Q7576421": "Q929667",
+  "Q9079349": "Q1297",
+  "Q3493536": "Q16562",
+  "Q275837": "Q60",
+  "Q1748393": "Q192517",
+  "Q7588866": "Q49219",
+  "Q7600438": "Q60",
+  "Q7601504": "Q30",
+  "Q25352034": "Q1190597",
+  "Q7615452": "Q1650454",
+  "Q18168384": "Q1297",
+  "Q3319259": "Q65",
+  "Q7629175": "Q49219",
+  "Q7630594": "Q43788",
+  "Q28401216": "Q62",
+  "Q1659229": "Q60",
+  "Q138318202": "Q65",
+  "Q17090456": "Q852684",
+  "Q3494959": "Q593039",
+  "Q1380797": "Q491099",
+  "Q6315705": "Q65",
+  "Q112939496": "Q65",
+  "Q7694497": "Q65",
+  "Q478214": "Q47265",
+  "Q18636419": "Q65",
+  "Q7740985": "Q65",
+  "Q7743141": "Q65",
+  "Q834396": "Q60",
+  "Q152784": "Q16554",
+  "Q782200": "Q754478",
+  "Q25351941": "Q60",
+  "Q2462124": "Q868772",
+  "Q7795618": "Q631186",
+  "Q7798025": "Q60",
+  "Q1066858": "Q60",
+  "Q1539185": "Q2417239",
+  "Q17085964": "Q16552",
+  "Q3531299": "Q5083",
+  "Q634881": "Q727",
+  "Q7820400": "Q7203174",
+  "Q7825762": "Q18094",
+  "Q19988222": "Q60",
+  "Q7840301": "Q16552",
+  "Q18636658": "Q62",
+  "Q2456205": "Q983859",
+  "Q1138480": "Q983840",
+  "Q28406808": "Q2847502",
+  "Q2031485": "Q5092",
+  "Q3552193": "Q1345",
+  "Q7907427": "Q65",
+  "Q1135366": "Q499196",
+  "Q17090933": "Q1936603",
+  "Q7921163": "Q60",
+  "Q7929477": "Q986376",
+  "Q7907025": "Q60",
+  "Q7932495": "Q49169",
+  "Q2021416": "Q499196",
+  "Q17091130": "Q65",
+  "Q7969661": "Q109926",
+  "Q998257": "Q90",
+  "Q6379433": "Q586528",
+  "Q2640137": "Q16739",
+  "Q8002432": "Q60",
+  "Q2593287": "Q1891",
+  "Q1445358": "Q49238",
+  "Q96415681": "Q740589",
+  "Q16968110": "Q192517",
+  "Q21178946": "Q65",
+  "Q96791543": "Q629088",
+  "Q96657862": "Q1297",
+  "Q8061115": "Q60",
+  "Q1966442": "Q60",
+  "Q114913": "Q16558",
+  "Q3216440": "Q489197",
+  "Q934096": "Q862727",
+  "Q3442791": "Q837109",
+  "Q6737693": "Q1056542",
+  "Q1932886": "Q23556",
+  "Q1203426": "Q32",
+  "Q344839": "Q49147",
+  "Q1787354": "Q328451",
+  "Q2043372": "Q62",
+  "Q534235": "Q462161",
+  "Q2948688": "Q49227",
+  "Q1329463": "Q5917",
+  "Q5647768": "Q49227"
+ }
+}
